@@ -1,0 +1,86 @@
+{
+ "job": "ft-2026-11-28",
+ "kind": "fulltime",
+ "name": "ND-2026-11-28-ft",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-11-28T22:11:22+00:00",
+ "run_id": "46195161509",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46195161509",
+ "files": {
+  "assets/video/ft-2026-11-28.mp4": {
+   "bytes": 1282851,
+   "md5": "d233749b63d3c0b4dde17549d32152c7",
+   "sha256": "c2e73fcc170cb8c5c2aa6503f1fd7fbd4d63bc1487a79f6894acc28fd5da3939"
+  },
+  "assets/video/ft-2026-11-28-thumb.png": {
+   "bytes": 42811,
+   "md5": "747cb745216cf57f387380eeca1e2b8b",
+   "sha256": "9a6908afc312e8b29c307d1eaf80fe457b444f2dcedee41ff31c3b2b4fd0da81"
+  },
+  "assets/video/ft-2026-11-28-thumb-9x16.png": {
+   "bytes": 58422,
+   "md5": "d12bfd14c0b17a029adb8b9b3cde06a9",
+   "sha256": "87a78c6b4d4ec70bd3ebbdcf83b3e359b2825b28b1425a6e51dd474694c4e0d4"
+  },
+  "data/tiktok-ft-2026-11-28.json": {
+   "bytes": 679,
+   "md5": "b9c5e02ec926993d54d653109d501f3b",
+   "sha256": "f4c6a736476c81681fa2ab4555b0ff70eaf57de5edf992c68225a5a379d0c5ea"
+  },
+  "data/youtube-ft-2026-11-28.json": {
+   "bytes": 1191,
+   "md5": "4f075012b57500881ab4ef3140b73a0e",
+   "sha256": "1812e402f06d369003afc2384e9d46fec30b0580814cd754b900115665ddd00f"
+  },
+  "assets/qc/match-contact.jpg": {
+   "bytes": 121217,
+   "md5": "b4a02197f6d5b34becc17c07878fcbb7",
+   "sha256": "f1998e09e345c19250a6c88a44806b4c3615f7fa011843c423fd9513a4e51a63"
+  }
+ },
+ "seconds": 31.79,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "31.766667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.790000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-11-28-ft-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-11-28-ft-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-11-28-ft-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 819781,
+  "md5": "d23ef85f0c7ff2ef8a13ef006bcf6f65",
+  "sha256": "4b575a22134889caf6bda73cc7d5cedeceb14f01a2125ed7960837fdeceb7225"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.79
+ },
+ "voice_log_tail": "01-stance: voice 4.48s → beat 4.91s\n02-result: voice 4.89s → beat 5.34s\n03-our-take: voice 4.35s → beat 4.87s\n04-turn: voice 4.97s → beat 5.36s\n05-fixture: voice 4.03s → beat 4.48s\n06-end: voice 5.40s → beat 5.83s\nPLAN OK build/beats.voiced.json — 6 beats, 30.79s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-11-28-ft.mp4 — 30.77s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-11-28-ft-thumb-9x16.png, ND-2026-11-28-ft-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-11-28-ft-voiced.mp4 — 31.79s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.0 dBFS\n"
+}

@@ -1,0 +1,127 @@
+{
+ "n": 88,
+ "date": "2026-11-28",
+ "slug": "ft-genoa-home",
+ "name": "ND-2026-11-28-ft",
+ "thumbnail": {
+  "style": "split",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "4-0",
+   "lines_a": [
+    "INTER",
+    "BEAT GENOA"
+   ]
+  },
+  "top": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "INTER 4",
+    "GENOA 0"
+   ]
+  },
+  "bottom": {
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "PROVEDEL",
+    "WON IT"
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 4.91,
+   "eyebrow": "EDITION NO. 88 · FULL TIME",
+   "lines": [
+    "INTER'S 4–0",
+    "WAS WON BY",
+    "PROVEDEL."
+   ],
+   "vo": "[Inter]'s four nothing was won by [Provedel] before anyone scored."
+  },
+  {
+   "id": "02-result",
+   "kind": "result",
+   "duration": 5.34,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT MATCH REPORT",
+   "home": "INTER",
+   "away": "GENOA",
+   "score_home": 4,
+   "score_away": 0,
+   "inter": "home",
+   "sub": [
+    "LAUTARO 30' · THURAM 40', 54'",
+    "SUČIĆ 45+3' PEN"
+   ],
+   "vo": "Four nothing at [San Siro]. [Lautaro], [Thuram] twice, and [Sučić] from the spot."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 4.87,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "THE SCORE",
+    "FLATTERS THE",
+    "FIRST HALF HOUR."
+   ],
+   "vo": "Our take: four nothing flatters the first half hour. [Genoa] could have led."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 5.36,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · 23', 25'",
+   "lines": [
+    "PROVEDEL",
+    "DENIES OSMAJIC",
+    "TWICE."
+   ],
+   "sub": [
+    "TWO HEADERS · AT 0–0"
+   ],
+   "vo": "Before the goals, [Ivan Provedel] stopped two [Osmajic] headers, two minutes apart."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 4.48,
+   "register": "NEUTRAL",
+   "kicker": "NEXT · COPPA ITALIA",
+   "lines": [
+    "GENOA AGAIN"
+   ],
+   "sub_top": "HOME · TUESDAY, DECEMBER 1",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET"
+   ],
+   "vo": "Next, [Genoa] again, in the [Coppa Italia], Tuesday at three Eastern."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 5.83,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Was this [Provedel]'s win, or [Thuram]'s? Tell me, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.79
+ }
+}
