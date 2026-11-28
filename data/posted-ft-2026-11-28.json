@@ -3,6 +3,6 @@
  "opponent": "Genoa",
  "competition": "Serie A",
  "score": "Inter 4-0 Genoa",
- "tiktok": {"post_id": "cmx0yvlvp0gp0mv076wvqd2q4", "posted_at_utc": "2026-11-28T22:13:30Z", "state": "SUBMITTED"},
- "youtube": {"post_id": "cmx0yvz080giiqv07tlpss9do", "posted_at_utc": "2026-11-28T22:14:00Z", "state": "SUBMITTED"}
+ "tiktok": {"post_id": "cmx0yvlvp0gp0mv076wvqd2q4", "posted_at_utc": "2026-11-28T22:13:30Z", "state": "PUBLISHED", "verified_at_utc": "2026-11-28T22:17:00Z"},
+ "youtube": {"post_id": "cmx0yvz080giiqv07tlpss9do", "posted_at_utc": "2026-11-28T22:14:00Z", "state": "PUBLISHED", "verified_at_utc": "2026-11-28T22:17:00Z", "video_id": null, "privacy_status": null, "note": "YOUTUBE_LIST_PLAYLIST_ITEMS returned 403 quotaExceeded at 22:17 UTC; video id not read"}
 }
