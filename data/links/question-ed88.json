@@ -1,0 +1,20 @@
+{
+ "n": 88,
+ "date": "2026-11-28",
+ "question": "Who should replace Bastoni tonight against Genoa?",
+ "channels": {
+  "facebook": {
+   "state": "PUBLISHED",
+   "route": "postiz",
+   "post_id": "cmx0o143k0czymv077fvq3bhn",
+   "posted_at_utc": "2026-11-28T17:09:00Z"
+  },
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3f6zjfonf2q",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3f6zjfonf2q",
+   "posted_at_utc": "2026-11-28T17:09:59Z"
+  }
+ }
+}
