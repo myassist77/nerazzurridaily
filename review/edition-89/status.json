@@ -1,0 +1,161 @@
+{
+ "n": 89,
+ "built_at_utc": "2026-11-29T10:46:58+00:00",
+ "run_id": "46253935552",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46253935552",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-89/index.html": "b4801debdaa7e3e6a4ca038566146727",
+  "assets/mast/edition-89.png": "38f2e00f34e3d12772755cc813a90993",
+  "data/edition-89.json": "3aa60d6c5da6e63c704f0050fbc94b23",
+  "index.html": "02a7d67faeee498f9cdf06113b65a954",
+  "subscribe/index.html": "2f463402f7ae703c75206479e5fba43b",
+  "fixtures/index.html": "2926e80ee6242e2066872c6ce816f5fb",
+  "feed.xml": "2a8d0ca1af4e7bdaa30ab3ebaf77b1f9",
+  "sitemap.xml": "49f9534b81c23375a8a8b78085e978f0"
+ },
+ "title": "Lautaro and Thuram lead Inter past Genoa, 4–0",
+ "date": "2026-11-29",
+ "masthead": {
+  "bytes": 5989,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 89,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 33 words: “Lautaro and Thuram lead Inter past Genoa, 4–0 Inter beat Genoa 4–0 at San Siro on Saturday night, with goals f…”",
+   "sentences: 37 words: ““The most important thing is for Inter to win.” Cristian Chivu, the head coach, said Inter are “una squadra da…”"
+  ],
+  "info": {
+   "prose_words": 365,
+   "read_seconds": 92,
+   "avg_sentence_words": 18.2,
+   "flesch_reading_ease": 58.7,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "November 29"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.adnkronos.com/sport/serie-a-inter-poker-genoa-classifica_6RwOQWJhBGZPBWp3cYKwu7",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/rassegna/i-gds-i-inter-coppa-italia-provare-lavelli-1-1024304",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/chivu-inter-genoa-interview-serie-a-2026-27",
+    "https://www.inter.it/en/news/coppa-italia-2026-2027-bracket",
+    "https://www.inter.it/en/news/inter-genoa-serie-a-2026-27",
+    "https://www.inter.it/en/news/lautaro-goal-interview-inter-4-0-genoa-serie-a-26-27",
+    "https://www.inter.it/it/notizie/inter-genoa-serie-a-2026-27",
+    "https://www.inter.it/it/notizie/intervista-chivu-inter-genoa-serie-a-2026-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=89",
+    "https://www.nerazzurridaily.com/go/email/?ed=89&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=89",
+    "https://www.nerazzurridaily.com/go/vote/?ed=89&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=89&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-89/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "cde56cac7bf63cfd45f8335368729cad",
+  "chars": 22549,
+  "bytes": 22710
+ }
+}
