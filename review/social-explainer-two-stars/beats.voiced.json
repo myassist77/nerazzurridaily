@@ -1,0 +1,136 @@
+{
+ "n": 0,
+ "date": "2026-12-03",
+ "slug": "two-stars-explainer",
+ "thumbnail": {
+  "style": "number",
+  "top": {
+   "register": "NEUTRAL",
+   "kicker": "EXPLAINED",
+   "lines": [
+    "INTER'S",
+    "TWO STARS"
+   ]
+  },
+  "bottom": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "ONE STAR",
+    "PER TEN."
+   ],
+   "sub": "21 SERIE A TITLES"
+  },
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "21",
+   "lines_a": [
+    "SERIE A",
+    "TITLES."
+   ],
+   "lines_b": [
+    "SO INTER",
+    "WEARS TWO."
+   ],
+   "pill": "ONE STAR PER TEN TITLES",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 3.84,
+   "eyebrow": "INTER · EXPLAINED",
+   "lines": [
+    "INTER'S TWO STARS:",
+    "WHAT DO THEY MEAN?"
+   ],
+   "vo": "What do the two stars on the [Inter] shirt actually mean?"
+  },
+  {
+   "id": "02-claim",
+   "kind": "stat",
+   "duration": 6.3,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · MAY 3, 2026",
+   "number": "21",
+   "lines": [
+    "SERIE A TITLES.",
+    "ONE STAR PER TEN."
+   ],
+   "sub": [
+    "NO. 21 CLINCHED VS PARMA"
+   ],
+   "vo": "In Italy, every ten league titles earns a star. [Inter] has twenty-one, the club confirms."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 4.4,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "NINE MORE",
+    "TITLES FOR",
+    "STAR NUMBER 3."
+   ],
+   "sub": [
+    "TITLE 30 STITCHES IT ON."
+   ],
+   "vo": "Our take: nine more titles, and a third star goes on the shirt."
+  },
+  {
+   "id": "04-turn",
+   "kind": "result",
+   "duration": 5.78,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · APR 22, 2024",
+   "home": "MILAN",
+   "away": "INTER",
+   "score_home": 1,
+   "score_away": 2,
+   "inter": "away",
+   "sub": [
+    "TITLE 20 = STAR 2",
+    "WON IN THE DERBY"
+   ],
+   "vo": "Star two came in a derby: two to one over [Milan] for title twenty, the club says."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 3.91,
+   "register": "NEUTRAL",
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "FROSINONE"
+   ],
+   "sub_top": "AWAY · SATURDAY, DECEMBER 5",
+   "big": "12 PM ET",
+   "sub": [
+    "18:00 CET"
+   ],
+   "vo": "Next up: [Frosinone] away, Saturday, at noon Eastern."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 5.48,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "First star or second: which meant more? Tell me, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 29.71
+ },
+ "name": "explainer-two-stars"
+}
