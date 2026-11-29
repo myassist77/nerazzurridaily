@@ -1,0 +1,20 @@
+{
+ "n": 89,
+ "date": "2026-11-29",
+ "question": "Of this week's open reports, which one comes true next?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3hphhmo6x2x",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3hphhmo6x2x",
+   "posted_at_utc": "2026-11-29T17:09:26Z"
+  },
+  "facebook": {
+   "state": "PUBLISHED",
+   "route": "postiz",
+   "post_id": "cmx23g9s206nzo4071itp6jwe",
+   "posted_at_utc": "2026-11-29T17:09:00Z"
+  }
+ }
+}
