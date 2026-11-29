@@ -4,9 +4,10 @@
   "youtube": {
     "post_id": "cmx21p52405ghnw079d6g0yg9",
     "posted_at_utc": "2026-11-29T16:20:30Z",
-    "state": "SUBMITTED",
-    "video_id": null,
-    "url": null
+    "state": "PUBLISHED",
+    "video_id": "-AK6mZ22y1g",
+    "url": "https://www.youtube.com/watch?v=-AK6mZ22y1g",
+    "privacy_status": "public"
   },
-  "updated_at_utc": "2026-11-29T16:20:30Z"
+  "updated_at_utc": "2026-11-29T16:23:21Z"
 }
