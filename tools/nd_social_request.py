@@ -17,6 +17,10 @@ ed{n}-thumb-9x16.png; qc assets/qc/latest-contact.jpg + latest-thumb-9x16.png + 
 post files data/tiktok-ed{n}.json and data/youtube-ed{n}.json. Debate (kind=debate, --name required):
 outputs assets/video/{name}.mp4, {name}-thumb.png, {name}-thumb-9x16.png; qc assets/qc/debate-contact.jpg;
 post files data/tiktok-{name}.json and data/youtube-{name}.json when given.
+Explainer (kind=explainer, --name required, added Nov 28, 2026): an evergreen one-off short in the daily look, rendered by
+social_motion.py exactly like a daily (six beats, number/split thumbnail) but named by --name, so it never touches an
+edition's files: outputs assets/video/{name}.mp4 / -thumb.png / -thumb-9x16.png, qc assets/qc/explainer-contact.jpg,
+post files data/tiktok-{name}.json and data/youtube-{name}.json (both required), posted record data/posted-{job}.json.
 The tiktok / youtube JSON files are the post files EXACTLY as the task prompt specifies them, except that
 "seconds", "beats" and "created_at_utc" may be null — the workflow fills those from the file it built.
 Validation here is the same the workflow applies, so a request that passes here will not fail there on shape.
@@ -24,7 +28,7 @@ Validation here is the same the workflow applies, so a request that passes here 
 import argparse, json, os, re, sys
 
 AP = argparse.ArgumentParser()
-AP.add_argument("--job", required=True); AP.add_argument("--kind", choices=["daily", "fulltime", "debate", "weekly"], required=True)
+AP.add_argument("--job", required=True); AP.add_argument("--kind", choices=["daily", "fulltime", "debate", "explainer", "weekly"], required=True)
 AP.add_argument("--n", type=int); AP.add_argument("--date"); AP.add_argument("--slug"); AP.add_argument("--name")
 AP.add_argument("--beats"); AP.add_argument("--tiktok"); AP.add_argument("--youtube")
 AP.add_argument("--captions"); AP.add_argument("--manifest"); AP.add_argument("--index-row"); AP.add_argument("--weekly-end", type=int)
@@ -62,6 +66,13 @@ elif A.kind == "debate":
     r["name"] = A.name
     r["outputs"] = {"mp4": f"assets/video/{A.name}.mp4", "thumb16": f"assets/video/{A.name}-thumb.png", "thumb9": f"assets/video/{A.name}-thumb-9x16.png"}
     r["qc"] = {"contact": "assets/qc/debate-contact.jpg"}
+elif A.kind == "explainer":
+    if not A.name: die("explainer needs --name (e.g. explainer-two-stars)")
+    if not re.match(r"^explainer-[a-z0-9]+(-[a-z0-9]+){0,4}$", A.name): die("explainer --name is explainer-<two to five lowercase hyphenated words>")
+    if A.job != A.name: die(f"explainer job is its name, {A.name}")
+    r["name"] = A.name
+    r["outputs"] = {"mp4": f"assets/video/{A.name}.mp4", "thumb16": f"assets/video/{A.name}-thumb.png", "thumb9": f"assets/video/{A.name}-thumb-9x16.png"}
+    r["qc"] = {"contact": "assets/qc/explainer-contact.jpg"}
 else:
     if not A.weekly_end: die("weekly needs --weekly-end N")
     r["name"] = A.name or f"weekly-ed{A.weekly_end}"; r["weekly"] = {"end": A.weekly_end}
@@ -81,9 +92,9 @@ if A.kind != "weekly":
         if not isinstance(vo, str) or not vo.strip(): die(f"beat {x.get('id')}: no vo line")
         if re.search(r"\d", vo): die(f"beat {x.get('id')}: a digit in the vo line — write numbers as words")
         if not isinstance(x.get("duration"), (int, float)) or x["duration"] <= 0: die(f"beat {x.get('id')}: duration")
-    if A.kind in ("daily", "fulltime") and not b.get("sunday_scorecard") and len(beats) != 6: die(f"a daily video has exactly six beats, this has {len(beats)}")
+    if A.kind in ("daily", "fulltime", "explainer") and not b.get("sunday_scorecard") and len(beats) != 6: die(f"a daily video has exactly six beats, this has {len(beats)}")
     if A.kind == "daily" and len(beats) > 7: die("at most seven beats with the voice")
-    if A.kind in ("daily", "fulltime") and (b.get("thumbnail") or {}).get("style") not in ("number", "split"): die('thumbnail.style must be "number" (or "split" on a day with no figure)')
+    if A.kind in ("daily", "fulltime", "explainer") and (b.get("thumbnail") or {}).get("style") not in ("number", "split"): die('thumbnail.style must be "number" (or "split" on a day with no figure)')
     if b.get("voice"):
         total = sum(x["duration"] for x in beats)
         if not 20.0 <= total <= 39.0: die(f"voiced beats sum to {total:.2f}s, outside 20–39 s")
@@ -114,7 +125,7 @@ if A.kind != "weekly":
         if not isinstance(y["tags"], list) or any(not isinstance(s, str) or s.startswith("#") for s in y["tags"]): die("youtube tags is a list of strings without #")
         if not isinstance(y["comment"], str) or not y["comment"].strip(): die("youtube comment is the pinned-comment text")
         r["post_files"][yt_path] = y
-    if A.kind in ("daily", "fulltime") and set(r["post_files"]) != {tt_path, yt_path}: die("a daily or full-time request needs both --tiktok and --youtube")
+    if A.kind in ("daily", "fulltime", "explainer") and set(r["post_files"]) != {tt_path, yt_path}: die("a daily, full-time or explainer request needs both --tiktok and --youtube")
 if A.captions: r["captions"] = open(A.captions, encoding="utf-8").read()
 if A.manifest: r["manifest"] = load(A.manifest)
 if A.index_row: r["index_row"] = load(A.index_row)
