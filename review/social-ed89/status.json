@@ -1,0 +1,96 @@
+{
+ "job": "ed89",
+ "kind": "daily",
+ "name": "ND-2026-11-29-ed89-papers-scorecard",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-11-29T11:54:31+00:00",
+ "run_id": "46259356690",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46259356690",
+ "files": {
+  "assets/video/ed89.mp4": {
+   "bytes": 1581962,
+   "md5": "7aa7ab64d0e4941b660c615fa7ecccf5",
+   "sha256": "dde742f61a52b2fb304c82d0c942bdc1082e1f3a83588370e822a802746ec7ba"
+  },
+  "assets/video/ed89-thumb.png": {
+   "bytes": 53571,
+   "md5": "55659b0451a030a0e05de5fa398a4771",
+   "sha256": "3a25c32968aa75964c7bfb66a388d8df43e240ac2a699a7af4390b2fa02bd035"
+  },
+  "assets/video/ed89-thumb-9x16.png": {
+   "bytes": 73660,
+   "md5": "21e18b0c73b376a9008617e1a1d1c972",
+   "sha256": "e56401c0c131f7e18929515a715f7d8cd3e74f67b231d5452021f9aad10f00c6"
+  },
+  "data/tiktok-ed89.json": {
+   "bytes": 789,
+   "md5": "4bbf6d225e38a0fb27f59bb6dad7e478",
+   "sha256": "32976dc147fef767e09d3f444e899d389b61e85fe86a94adffbac8bd3566a893"
+  },
+  "data/youtube-ed89.json": {
+   "bytes": 1655,
+   "md5": "f038f0f993ff3c8b24dc62c4711ee838",
+   "sha256": "d22cb7305dda308659b5f9f2f640190c30e8b8c1a08ce59a5f9b94c89787d10b"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 157158,
+   "md5": "a41e26a8dc3912b7cc89c39b82f6b631",
+   "sha256": "606e5f4837ddc16e3e41c314c935fa877d7ecff192fc89ff2357127be3a1a0e0"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 73660,
+   "md5": "21e18b0c73b376a9008617e1a1d1c972",
+   "sha256": "e56401c0c131f7e18929515a715f7d8cd3e74f67b231d5452021f9aad10f00c6"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 53571,
+   "md5": "55659b0451a030a0e05de5fa398a4771",
+   "sha256": "3a25c32968aa75964c7bfb66a388d8df43e240ac2a699a7af4390b2fa02bd035"
+  }
+ },
+ "seconds": 35.97,
+ "beats": 7,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "35.966667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.950000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-11-29-ed89-papers-scorecard-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-11-29-ed89-papers-scorecard-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-11-29-ed89-papers-scorecard-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 1055260,
+  "md5": "b1b015a7b81693438582069425004e61",
+  "sha256": "0908648884ad3f857620fbc0aad19129a5c1ce15dd9c98177cb970cc6956e954"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.95
+ },
+ "voice_log_tail": "cover: voice 4.20s → beat 4.65s\ncalha: voice 5.55s → beat 6.08s\nbastoni: voice 4.59s → beat 5.04s\nlavelli: voice 4.74s → beat 5.16s\ntally: voice 4.03s → beat 4.46s\nnext: voice 3.84s → beat 4.29s\nend: voice 4.82s → beat 5.27s\nPLAN OK build/beats.voiced.json — 7 beats, 34.95s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-11-29-ed89-papers-scorecard.mp4 — 34.97s, 7 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-11-29-ed89-papers-scorecard-thumb-9x16.png, ND-2026-11-29-ed89-papers-scorecard-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-11-29-ed89-papers-scorecard-voiced.mp4 — 35.97s, AAC 48 kHz stereo, I: -16.2 LUFS Peak: -4.0 dBFS\n"
+}

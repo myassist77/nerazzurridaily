@@ -1,0 +1,139 @@
+{
+ "n": 89,
+ "date": "2026-11-29",
+ "slug": "papers-scorecard",
+ "sunday_scorecard": true,
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "3",
+   "lines_a": [
+    "OF 10 PRESS",
+    "REPORTS HELD UP"
+   ],
+   "lines_b": [
+    "SEVEN STILL OPEN"
+   ],
+   "pill": "REPORTED · LAVELLI START",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.65,
+   "eyebrow": "EDITION NO. 89 · NOVEMBER 29",
+   "lines": [
+    "TEN INTER REPORTS.",
+    "THREE HELD UP."
+   ],
+   "vo": "The papers printed ten [Inter] reports this week. Three came true."
+  },
+  {
+   "id": "calha",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 6.08,
+   "kicker": "CONFIRMED · INTER.IT · NOV 24",
+   "lines": [
+    "ÇALHANOĞLU HURT",
+    "HIS THIGH.",
+    "CONFIRMED."
+   ],
+   "sub": [
+    "SPORTMEDIASET, NOV 22: BACK OF RIGHT THIGH",
+    "INTER.IT, NOV 24: A FLEXOR STRAIN"
+   ],
+   "vo": "[Tuttosport] and [Sportmediaset] said [Çalhanoğlu] hurt his thigh. The club confirmed a strain."
+  },
+  {
+   "id": "bastoni",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 5.04,
+   "kicker": "CONFIRMED · INTER.IT · NOV 27",
+   "lines": [
+    "BASTONI'S THIGH.",
+    "SKY CALLED IT."
+   ],
+   "sub": [
+    "SKY SPORT ITALIA, NOV 25: QUADRICEPS",
+    "INTER.IT, NOV 27: LEFT QUADRICEPS"
+   ],
+   "vo": "Sky Sport [Italia] said [Bastoni] hurt his left thigh. The club confirmed it."
+  },
+  {
+   "id": "lavelli",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.16,
+   "kicker": "REPORTED · GAZZETTA · NOV 29",
+   "lines": [
+    "LAVELLI TO START",
+    "IN THE CUP?",
+    "STILL OPEN."
+   ],
+   "sub": [
+    "VIA FCINTERNEWS · TUESDAY VS GENOA",
+    "THE CLUB HAS NOT SAID"
+   ],
+   "vo": "[La Gazzetta dello Sport] says [Matteo Lavelli] could start in the cup. Still open."
+  },
+  {
+   "id": "tally",
+   "kind": "stat",
+   "register": "NEUTRAL",
+   "duration": 4.46,
+   "kicker": "THE WEEK IN REPORTS",
+   "number": 3,
+   "suffix": "/10",
+   "lines": [
+    "PRESS REPORTS",
+    "CONFIRMED"
+   ],
+   "sub": [
+    "SEVEN STILL OPEN · NONE DENIED",
+    "EDITIONS NO. 83 TO NO. 89"
+   ],
+   "vo": "Ten reports. Three confirmed, seven still open, none denied."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.29,
+   "kicker": "NEXT UP",
+   "lines": [
+    "GENOA",
+    "HOME"
+   ],
+   "sub_top": "TUE, DEC 1 · COPPA ITALIA · ROUND OF 16",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: NOT YET PUBLISHED"
+   ],
+   "vo": "[Inter] host [Genoa] again in the cup on Tuesday, three Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 5.27,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Which comes true next? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.95
+ }
+}

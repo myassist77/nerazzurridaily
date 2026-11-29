@@ -1,0 +1,188 @@
+{
+ "edition": 89,
+ "date": "2026-11-29",
+ "slug": "papers-scorecard",
+ "format": "sunday_scorecard",
+ "hook": "Ten Inter reports. Three held up.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-89/",
+ "edition_json_sha256": "7ca8d93ba9bbdd5c2e2b30b8a4d4759e18b706b5f0a4eb0111e5d7b7903bb39f",
+ "week_editions": [
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89
+ ],
+ "brevo": {
+  "campaign_id": 78,
+  "status": "sent",
+  "sent": "2026-11-29T06:00:01-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-11-29-ed89-papers-scorecard-voiced.mp4",
+  "seconds": 35.97,
+  "beats": 7,
+  "bytes": 1688107,
+  "md5": "8399d3ebccb7db31f3ce94771cf5af69",
+  "sha256": "50378e812458f18afcf97ded8cb9c49b6b45586e214110fd46beaa8e92ce01de",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.950000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.95
+  }
+ },
+ "stories": [
+  {
+   "story": "Çalhanoğlu thigh injury",
+   "final_status": "CONFIRMED",
+   "origin": "Tuttosport · Sportmediaset · Nov 22",
+   "confirmed_by": "Inter.it · Nov 24"
+  },
+  {
+   "story": "Bastoni left-thigh (quadriceps) problem",
+   "final_status": "CONFIRMED",
+   "origin": "Sky Sport Italia · Nov 25",
+   "confirmed_by": "Inter.it · Nov 27"
+  },
+  {
+   "story": "Lavelli to start in the Coppa Italia",
+   "final_status": "STILL OPEN",
+   "origin": "Gazzetta dello Sport via FCInterNews · Nov 29"
+  }
+ ],
+ "all_reported_items": [
+  [
+   "83",
+   "Çalhanoğlu hamstring/thigh injury — Tuttosport, Sportmediaset, Nov 22",
+   "CONFIRMED (ed 85, Inter.it Nov 24)"
+  ],
+  [
+   "84",
+   "Çalhanoğlu to miss Stuttgart and both Genoa games — Sportmediaset, Nov 24",
+   "STILL OPEN"
+  ],
+  [
+   "84",
+   "Çalhanoğlu contract talks — Tuttosport, Nov 22",
+   "STILL OPEN"
+  ],
+  [
+   "85",
+   "Sučić to replace Çalhanoğlu — Sky Sport Italia, Nov 24",
+   "STILL OPEN"
+  ],
+  [
+   "85",
+   "Mkhitaryan in Tuttosport's lineup — Tuttosport, Nov 25",
+   "STILL OPEN"
+  ],
+  [
+   "86",
+   "Bastoni a doubt, quadriceps soreness — Sky Sport Italia, Nov 25",
+   "CONFIRMED (ed 88, Inter.it Nov 27)"
+  ],
+  [
+   "87",
+   "Bastoni's scans today — Gazzetta dello Sport via FCInterNews, Nov 26",
+   "CONFIRMED (ed 88, Inter.it Nov 27)"
+  ],
+  [
+   "87",
+   "Zieliński and Bonny train apart — FCInterNews, Nov 26",
+   "STILL OPEN"
+  ],
+  [
+   "88",
+   "Who covers for Bastoni — Corriere dello Sport, Nov 27",
+   "STILL OPEN"
+  ],
+  [
+   "89",
+   "Lavelli start in the cup — Gazzetta dello Sport via FCInterNews, Nov 29",
+   "STILL OPEN"
+  ]
+ ],
+ "tally": {
+  "reported_items": 10,
+  "confirmed": 3,
+  "denied": 0,
+  "still_open": 7
+ },
+ "youtube_title": "Inter: 10 Press Reports This Week, 3 Held Up | Nerazzurri Daily",
+ "pinned_question": "Of this week's open reports, which one comes true next?",
+ "next_fixture": "Genoa (home) · Tue, Dec 1 · Coppa Italia round of 16 · 3:00 PM ET · 21:00 CET · US TV: not yet published",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "thumbnail_style": "number",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46259356690",
+  "built_at_utc": "2026-11-29T11:54:31+00:00",
+  "seconds": 35.97,
+  "beats": 7,
+  "files": {
+   "assets/video/ed89.mp4": {
+    "bytes": 1581962,
+    "md5": "7aa7ab64d0e4941b660c615fa7ecccf5",
+    "sha256": "dde742f61a52b2fb304c82d0c942bdc1082e1f3a83588370e822a802746ec7ba"
+   },
+   "assets/video/ed89-thumb.png": {
+    "bytes": 53571,
+    "md5": "55659b0451a030a0e05de5fa398a4771",
+    "sha256": "3a25c32968aa75964c7bfb66a388d8df43e240ac2a699a7af4390b2fa02bd035"
+   },
+   "assets/video/ed89-thumb-9x16.png": {
+    "bytes": 73660,
+    "md5": "21e18b0c73b376a9008617e1a1d1c972",
+    "sha256": "e56401c0c131f7e18929515a715f7d8cd3e74f67b231d5452021f9aad10f00c6"
+   },
+   "data/tiktok-ed89.json": {
+    "bytes": 789,
+    "md5": "4bbf6d225e38a0fb27f59bb6dad7e478",
+    "sha256": "32976dc147fef767e09d3f444e899d389b61e85fe86a94adffbac8bd3566a893"
+   },
+   "data/youtube-ed89.json": {
+    "bytes": 1655,
+    "md5": "f038f0f993ff3c8b24dc62c4711ee838",
+    "sha256": "d22cb7305dda308659b5f9f2f640190c30e8b8c1a08ce59a5f9b94c89787d10b"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 157158,
+    "md5": "a41e26a8dc3912b7cc89c39b82f6b631",
+    "sha256": "606e5f4837ddc16e3e41c314c935fa877d7ecff192fc89ff2357127be3a1a0e0"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 73660,
+    "md5": "21e18b0c73b376a9008617e1a1d1c972",
+    "sha256": "e56401c0c131f7e18929515a715f7d8cd3e74f67b231d5452021f9aad10f00c6"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 53571,
+    "md5": "55659b0451a030a0e05de5fa398a4771",
+    "sha256": "3a25c32968aa75964c7bfb66a388d8df43e240ac2a699a7af4390b2fa02bd035"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.95
+  },
+  "passed": true
+ }
+}
