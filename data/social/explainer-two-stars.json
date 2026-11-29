@@ -1,0 +1,182 @@
+{
+ "job": "explainer-two-stars",
+ "kind": "explainer",
+ "name": "explainer-two-stars",
+ "outputs": {
+  "mp4": "assets/video/explainer-two-stars.mp4",
+  "thumb16": "assets/video/explainer-two-stars-thumb.png",
+  "thumb9": "assets/video/explainer-two-stars-thumb-9x16.png"
+ },
+ "qc": {
+  "contact": "assets/qc/explainer-contact.jpg"
+ },
+ "beats": {
+  "n": 0,
+  "date": "2026-12-03",
+  "slug": "two-stars-explainer",
+  "thumbnail": {
+   "style": "number",
+   "top": {
+    "register": "NEUTRAL",
+    "kicker": "EXPLAINED",
+    "lines": [
+     "INTER'S",
+     "TWO STARS"
+    ]
+   },
+   "bottom": {
+    "register": "CONFIRMED",
+    "kicker": "CONFIRMED \u00b7 INTER.IT",
+    "lines": [
+     "ONE STAR",
+     "PER TEN."
+    ],
+    "sub": "21 SERIE A TITLES"
+   },
+   "number": {
+    "register": "CONFIRMED",
+    "kicker": "CONFIRMED \u00b7 INTER.IT",
+    "big": "21",
+    "lines_a": [
+     "SERIE A",
+     "TITLES."
+    ],
+    "lines_b": [
+     "SO INTER",
+     "WEARS TWO."
+    ],
+    "pill": "ONE STAR PER TEN TITLES",
+    "pill_register": "CONFIRMED"
+   }
+  },
+  "beats": [
+   {
+    "id": "01-stance",
+    "kind": "cover",
+    "duration": 3.84,
+    "eyebrow": "INTER \u00b7 EXPLAINED",
+    "lines": [
+     "INTER'S TWO STARS:",
+     "WHAT DO THEY MEAN?"
+    ],
+    "vo": "What do the two stars on the [Inter] shirt actually mean?"
+   },
+   {
+    "id": "02-claim",
+    "kind": "stat",
+    "duration": 6.3,
+    "register": "CONFIRMED",
+    "kicker": "CONFIRMED \u00b7 INTER.IT \u00b7 MAY 3, 2026",
+    "number": "21",
+    "lines": [
+     "SERIE A TITLES.",
+     "ONE STAR PER TEN."
+    ],
+    "sub": [
+     "NO. 21 CLINCHED VS PARMA"
+    ],
+    "vo": "In Italy, every ten league titles earns a star. [Inter] has twenty-one, the club confirms."
+   },
+   {
+    "id": "03-our-take",
+    "kind": "item",
+    "duration": 4.4,
+    "register": "NEUTRAL",
+    "kicker": "OUR TAKE",
+    "lines": [
+     "NINE MORE",
+     "TITLES FOR",
+     "STAR NUMBER 3."
+    ],
+    "sub": [
+     "TITLE 30 STITCHES IT ON."
+    ],
+    "vo": "Our take: nine more titles, and a third star goes on the shirt."
+   },
+   {
+    "id": "04-turn",
+    "kind": "result",
+    "duration": 5.78,
+    "register": "CONFIRMED",
+    "kicker": "CONFIRMED \u00b7 INTER.IT \u00b7 APR 22, 2024",
+    "home": "MILAN",
+    "away": "INTER",
+    "score_home": 1,
+    "score_away": 2,
+    "inter": "away",
+    "sub": [
+     "TITLE 20 = STAR 2",
+     "WON IN THE DERBY"
+    ],
+    "vo": "Star two came in a derby: two to one over [Milan] for title twenty, the club says."
+   },
+   {
+    "id": "05-fixture",
+    "kind": "fixture",
+    "duration": 3.91,
+    "register": "NEUTRAL",
+    "kicker": "NEXT UP \u00b7 SERIE A",
+    "lines": [
+     "FROSINONE"
+    ],
+    "sub_top": "AWAY \u00b7 SATURDAY, DECEMBER 5",
+    "big": "12 PM ET",
+    "sub": [
+     "18:00 CET"
+    ],
+    "vo": "Next up: [Frosinone] away, Saturday, at noon Eastern."
+   },
+   {
+    "id": "06-end",
+    "kind": "end",
+    "duration": 5.48,
+    "sub": [
+     "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+    ],
+    "vo": "First star or second: which meant more? Tell me, at [Nerazzurri] Daily dot com."
+   }
+  ],
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 29.71
+  },
+  "name": "explainer-two-stars"
+ },
+ "post_files": {
+  "data/tiktok-explainer-two-stars.json": {
+   "n": 0,
+   "date": "2026-12-03",
+   "slug": "two-stars-explainer",
+   "mp4": "assets/video/explainer-two-stars.mp4",
+   "title": "Inter's two stars, explained",
+   "caption": "Inter's two stars explained: one star for every ten Serie A titles, and Inter now have 21, per Inter.it. Star two came with a 2-1 derby win over AC Milan on April 22, 2024. Blue means the club said it.\n\nFree daily digest in English: https://www.nerazzurridaily.com/go/tt/?v=two-stars\n\n#Inter #SerieA #Scudetto #ForzaInter",
+   "seconds": null,
+   "created_at_utc": null
+  },
+  "data/youtube-explainer-two-stars.json": {
+   "n": 0,
+   "date": "2026-12-03",
+   "slug": "two-stars-explainer",
+   "mp4": "assets/video/explainer-two-stars.mp4",
+   "thumb": "assets/video/explainer-two-stars-thumb-9x16.png",
+   "title": "Inter's Two Stars Explained: What They Mean | Nerazzurri Daily",
+   "description": "What do the two stars on the Inter shirt mean? One star for every ten Serie A titles, and Inter now have 21.\nFree daily digest in English: https://www.nerazzurridaily.com/go/yt/?v=two-stars\n\nBlue means the club said it.\n\nCONFIRMED \u2014 Inter won their 21st Scudetto on May 3, 2026, beating Parma 2-0 at San Siro (Inter.it).\nCONFIRMED \u2014 The second star came with title 20, clinched by a 2-1 derby win over AC Milan on April 22, 2024 (Inter.it).\nNEXT \u2014 Frosinone vs Inter, Sat, Dec 5, 12:00 PM ET, 18:00 CET, Serie A.\n\nFan-made \u2014 not affiliated with FC Internazionale Milano.\n\n#Inter #SerieA #Scudetto #ForzaInter #Shorts",
+   "tags": [
+    "Inter",
+    "SerieA",
+    "Scudetto",
+    "InterMilan",
+    "ForzaInter"
+   ],
+   "comment": "First star or second: which one meant more to you? Reply in the comments. https://www.nerazzurridaily.com/go/yt/?v=two-stars-pinned",
+   "seconds": null,
+   "beats": null,
+   "created_at_utc": null
+  }
+ },
+ "captions": "NERAZZURRI DAILY \u2014 EVERGREEN EXPLAINER: INTER'S TWO STARS\nBuilt: Nov 28, 2026 \u00b7 edition ed0 (evergreen, not tied to an edition) \u00b7 slug two-stars-explainer \u00b7 30.7 s\nSuggested post: Thursday, Dec 3, 2026, 12:30 PM ET (no match, no Wednesday debate, away from the 7:30 AM daily post; the fixture beat stays true until Dec 5)\nAudio: voiceover only, no music.\n\n== YOUTUBE SHORTS ==\nTitle: Inter's Two Stars Explained: What They Mean | Nerazzurri Daily #Shorts\nDescription:\nWhat do the two stars on the Inter shirt mean? One star for every ten Serie A titles, and Inter now has 21.\nFree daily Inter digest in English: https://www.nerazzurridaily.com/go/yt/?v=two-stars\n\nBlue means the club said it.\n\nCONFIRMED: Inter won their 21st Scudetto on May 3, 2026, beating Parma 2-0 at San Siro (Inter.it).\nCONFIRMED: The second star came with title 20, clinched by a 2-1 derby win over AC Milan on April 22, 2024 (Inter.it).\nNEXT: Frosinone vs Inter, Sat, Dec 5, 12:00 PM ET, 18:00 CET, Serie A.\n\nAudio: voiceover only, no music.\nFan-made. Not affiliated with FC Internazionale Milano.\n#Inter #SerieA #Scudetto #ForzaInter #Shorts\nTags: Inter, SerieA, Scudetto, InterMilan, ForzaInter\nComment: First star or second: which one meant more to you? Reply in the comments. https://www.nerazzurridaily.com/go/yt/?v=two-stars-pinned\n\n== TIKTOK ==\nTitle: Inter's two stars, explained\nCaption: Inter's two stars explained: one star for every ten Serie A titles, and Inter now has 21 (Inter.it). Star two came with a derby win over Milan. Which star meant more to you?\n\nFree daily digest in English: https://www.nerazzurridaily.com/go/tt/?v=two-stars\n\n#Inter #SerieA #Scudetto #ForzaInter\nAudio: voiceover only, no music.\n\n== BEAT TABLE ==\n0.0\u20131.0   cover frame (9:16 thumbnail)\n1.0\u20134.8   cover / \u2014          INTER'S TWO STARS: WHAT DO THEY MEAN?      \"What do the two stars on the Inter shirt actually mean?\"\n4.8\u201311.1  stat / CONFIRMED   21 \u00b7 SERIE A TITLES. ONE STAR PER TEN.     \"In Italy, every ten league titles earns a star. Inter has twenty-one, the club confirms.\"   inter.it, May 3, 2026\n11.1\u201315.5 item / OUR TAKE    NINE MORE TITLES FOR STAR NUMBER 3.        \"Our take: nine more titles, and a third star goes on the shirt.\"\n15.5\u201321.3 result / CONFIRMED MILAN 1-2 INTER \u00b7 TITLE 20 = STAR 2        \"Star two came in a derby: two to one over Milan for title twenty, the club says.\"   inter.it, Apr 22, 2024\n21.3\u201325.2 fixture / NEUTRAL  FROSINONE \u00b7 AWAY \u00b7 SAT DEC 5 \u00b7 12 PM ET    \"Next up: Frosinone away, Saturday, at noon Eastern.\"   inter.it/en/matches\n25.2\u201330.7 end                NERAZZURRIDAILY.COM                        \"First star or second: which meant more? Tell me, at Nerazzurri Daily dot com.\"\n\n== VERIFIED ==\nhttps://www.inter.it/it/notizie/inter-parma-serie-a-2025-2026 \u2014 Inter champions, Scudetto no. 21, May 3, 2026, Parma beaten (Thuram, Mkhitaryan)\nhttps://www.inter.it/en/news/scudetto-second-star-one-year-ago-22-april-2024 \u2014 Apr 22, 2024, AC Milan 1-2 Inter, 20th title, the Second Star\nhttps://www.inter.it/it/club/palmares/serie-a \u2014 21 titles, 1965/66 is the 10th\nhttps://www.inter.it/en/matches \u2014 Frosinone vs Inter, Dec 5, 2026, 17:00 UTC = 12:00 PM ET / 18:00 CET\n\n== ALTERNATIVES ==\nFollow-on evergreen explainers: why Inter are \"La Beneamata\"; what \"Nerazzurri\" means; how Serie A, Coppa Italia and the Champions League differ for US fans.\n"
+}
