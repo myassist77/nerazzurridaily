@@ -1,0 +1,159 @@
+{
+ "n": 90,
+ "built_at_utc": "2026-11-30T10:45:28+00:00",
+ "run_id": "46402855715",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46402855715",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-90/index.html": "ba3dba87992283fff3432ca4a0ce591c",
+  "assets/mast/edition-90.png": "696b18c09e884e83e059632f8c421005",
+  "data/edition-90.json": "9b1d1430ce5bfb5b6c077baf6c7ddf5e",
+  "index.html": "2826bcab23a236e3728546bcc3ee1f0f",
+  "subscribe/index.html": "45fc6b4182777edb28db79b114e693ef",
+  "fixtures/index.html": "031e0ee7e93f003711bbffd51a43ff0c",
+  "feed.xml": "a57ba3bda01b80a6dc9319b9a1273f98",
+  "sitemap.xml": "9affdfc3e92e643489f84b8877ac0160"
+ },
+ "title": "Papers expect Stanković to start against Genoa",
+ "date": "2026-11-30",
+ "masthead": {
+  "bytes": 6105,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 90,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 33 words: “LAUTARO 30′ · THURAM 40′ · SUČIĆ 45+3′ PEN · THURAM 54′ Genoa  HOME Frosinone  AWAY Borussia Dortmund  AWAY To…”",
+   "flesch: reading ease 54 (target ≥ 55)"
+  ],
+  "info": {
+   "prose_words": 327,
+   "read_seconds": 82,
+   "avg_sentence_words": 18.1,
+   "flesch_reading_ease": 54.1,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "November 30"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/copertina/i-cds-i-rilancia-idea-hermoso-zero-l-inter-penso-fa-1024310",
+    "https://www.fcinternews.it/focus/i-gds-i-inter-genoa-occasione-stankovic-sucic-cambia-posto-1024369",
+    "https://www.fcinternews.it/rassegna/i-cds-i-stankovic-novita-casa-inter-coppa-italia-1024373",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/barletta-inter-u23-serie-c-2026-27",
+    "https://www.inter.it/en/news/coppa-italia-2026-2027-bracket",
+    "https://www.inter.it/en/news/inter-genoa-serie-a-2026-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=90",
+    "https://www.nerazzurridaily.com/go/email/?ed=90&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=90",
+    "https://www.nerazzurridaily.com/go/vote/?ed=90&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=90&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-90/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "33a7f55262f14845afb4f3c2c2b91c9a",
+  "chars": 20918,
+  "bytes": 21036
+ }
+}
