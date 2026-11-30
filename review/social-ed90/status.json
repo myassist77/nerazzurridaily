@@ -1,0 +1,96 @@
+{
+ "job": "ed90",
+ "kind": "daily",
+ "name": "ND-2026-11-30-ed90-stankovic-genoa-cup",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-11-30T11:57:02+00:00",
+ "run_id": "46413578493",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46413578493",
+ "files": {
+  "assets/video/ed90.mp4": {
+   "bytes": 1385601,
+   "md5": "fbd83e93ec238f87e2523e2cb4fff25f",
+   "sha256": "c006a391590992f7d05f63c68a17dbd452b00af2187180bb0a0fa4a7a9884c5a"
+  },
+  "assets/video/ed90-thumb.png": {
+   "bytes": 64261,
+   "md5": "45fcd285d5a8b4ebb0adc7300fa0a7b3",
+   "sha256": "ec1eebd050da43d8562b96b4c5ee19bfadc755d88669617716f1eb8c22d1cf28"
+  },
+  "assets/video/ed90-thumb-9x16.png": {
+   "bytes": 84078,
+   "md5": "ad06acc81ebef5711fa4ab67330a0233",
+   "sha256": "4f6532a4b22c87433926fb6b06e1034e6f19b9561f1fb6be0cc9c73ee6bcd34e"
+  },
+  "data/tiktok-ed90.json": {
+   "bytes": 790,
+   "md5": "e958f0011c338b5a63b1c8952d54de41",
+   "sha256": "4de9f7d46a7df5f841d52b03bb2b3aa50b8a4f553d69aedaae7d17417d76230e"
+  },
+  "data/youtube-ed90.json": {
+   "bytes": 1729,
+   "md5": "fde5ba5d762ebafb7b607c8f510230de",
+   "sha256": "8e5db8f9668892d90e82a373b82a090002f5e0d1ffe27f21f7cd7b72d736d95f"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 121103,
+   "md5": "12dd29d239810edc29e22228782905eb",
+   "sha256": "971c39d3dbc008fb76e08f9a5c6ca85ca511fc8451020559011eae3e48876a99"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 84078,
+   "md5": "ad06acc81ebef5711fa4ab67330a0233",
+   "sha256": "4f6532a4b22c87433926fb6b06e1034e6f19b9561f1fb6be0cc9c73ee6bcd34e"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 64261,
+   "md5": "45fcd285d5a8b4ebb0adc7300fa0a7b3",
+   "sha256": "ec1eebd050da43d8562b96b4c5ee19bfadc755d88669617716f1eb8c22d1cf28"
+  }
+ },
+ "seconds": 34.7,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "34.700000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "34.690000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-11-30-ed90-stankovic-genoa-cup-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-11-30-ed90-stankovic-genoa-cup-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-11-30-ed90-stankovic-genoa-cup-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 862041,
+  "md5": "38a75fe1ed449bbd8cbc3ef1ce8a9ac6",
+  "sha256": "0697f6763adf0f9053c858ce763a58f6f2e19740da2a1e5c1dac76dbe059b87b"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.69
+ },
+ "voice_log_tail": "01-stance: voice 3.71s → beat 4.25s\n02-claim: voice 7.45s → beat 7.81s\n03-our-take: voice 3.58s → beat 3.97s\n04-turn: voice 8.17s → beat 8.64s\n05-fixture: voice 3.11s → beat 3.56s\n06-end: voice 5.01s → beat 5.46s\nPLAN OK build/beats.voiced.json — 6 beats, 33.69s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-11-30-ed90-stankovic-genoa-cup.mp4 — 33.70s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-11-30-ed90-stankovic-genoa-cup-thumb-9x16.png, ND-2026-11-30-ed90-stankovic-genoa-cup-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-11-30-ed90-stankovic-genoa-cup-voiced.mp4 — 34.70s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.0 dBFS\n"
+}

@@ -1,0 +1,132 @@
+{
+ "edition": 90,
+ "date": "2026-11-30",
+ "slug": "stankovic-genoa-cup",
+ "format": "daily",
+ "hook": "Inter should start Stanković tomorrow.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-90/",
+ "edition_json_sha256": "cc295c5ef6283ddeb0385db5b40ac8a799a152b5201e5f441bd2e7954dbe443e",
+ "brevo": {
+  "campaign_id": 79,
+  "status": "sent",
+  "sent": "2026-11-30T05:57:20-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-11-30-ed90-stankovic-genoa-cup-voiced.mp4",
+  "seconds": 34.7,
+  "beats": 6,
+  "bytes": 1508454,
+  "md5": "17a00ba49fd9fb2e67784fa32c0a2119",
+  "sha256": "0ac443afc5057a949b29c1471a2528e68b6bc9cd9e407d25601e6ed497dbde2b",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "34.690000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.69
+  }
+ },
+ "stories": [
+  {
+   "story": "Stanković to start vs Genoa, Barella makes way",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport and Gazzetta dello Sport via FCInterNews",
+   "date": "Nov 30",
+   "beat": "02-claim"
+  },
+  {
+   "story": "Thuram rests, Pio Esposito starts next to Lautaro",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport via FCInterNews",
+   "date": "Nov 30",
+   "beat": "04-turn"
+  },
+  {
+   "story": "Hermoso idea revived",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport via FCInterNews",
+   "date": "Nov 29",
+   "beat": null
+  },
+  {
+   "story": "U23 drew 0–0 at Barletta",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Nov 29",
+   "beat": null
+  }
+ ],
+ "youtube_title": "Inter vs Genoa: Stanković to Start in the Coppa Italia? | Nerazzurri Daily",
+ "pinned_question": "Should Stanković start against Genoa tomorrow — yes or no?",
+ "next_fixture": "Genoa (home) · Tue, Dec 1 · Coppa Italia round of 16 · 3:00 PM ET · 21:00 CET · US TV: not yet published",
+ "drafts": {
+  "facebook": true,
+  "reddit": true
+ },
+ "thumbnail_style": "number",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46413578493",
+  "built_at_utc": "2026-11-30T11:57:02+00:00",
+  "seconds": 34.7,
+  "beats": 6,
+  "files": {
+   "assets/video/ed90.mp4": {
+    "bytes": 1385601,
+    "md5": "fbd83e93ec238f87e2523e2cb4fff25f",
+    "sha256": "c006a391590992f7d05f63c68a17dbd452b00af2187180bb0a0fa4a7a9884c5a"
+   },
+   "assets/video/ed90-thumb.png": {
+    "bytes": 64261,
+    "md5": "45fcd285d5a8b4ebb0adc7300fa0a7b3",
+    "sha256": "ec1eebd050da43d8562b96b4c5ee19bfadc755d88669617716f1eb8c22d1cf28"
+   },
+   "assets/video/ed90-thumb-9x16.png": {
+    "bytes": 84078,
+    "md5": "ad06acc81ebef5711fa4ab67330a0233",
+    "sha256": "4f6532a4b22c87433926fb6b06e1034e6f19b9561f1fb6be0cc9c73ee6bcd34e"
+   },
+   "data/tiktok-ed90.json": {
+    "bytes": 790,
+    "md5": "e958f0011c338b5a63b1c8952d54de41",
+    "sha256": "4de9f7d46a7df5f841d52b03bb2b3aa50b8a4f553d69aedaae7d17417d76230e"
+   },
+   "data/youtube-ed90.json": {
+    "bytes": 1729,
+    "md5": "fde5ba5d762ebafb7b607c8f510230de",
+    "sha256": "8e5db8f9668892d90e82a373b82a090002f5e0d1ffe27f21f7cd7b72d736d95f"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 121103,
+    "md5": "12dd29d239810edc29e22228782905eb",
+    "sha256": "971c39d3dbc008fb76e08f9a5c6ca85ca511fc8451020559011eae3e48876a99"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 84078,
+    "md5": "ad06acc81ebef5711fa4ab67330a0233",
+    "sha256": "4f6532a4b22c87433926fb6b06e1034e6f19b9561f1fb6be0cc9c73ee6bcd34e"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 64261,
+    "md5": "45fcd285d5a8b4ebb0adc7300fa0a7b3",
+    "sha256": "ec1eebd050da43d8562b96b4c5ee19bfadc755d88669617716f1eb8c22d1cf28"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.69
+  },
+  "passed": true
+ }
+}
