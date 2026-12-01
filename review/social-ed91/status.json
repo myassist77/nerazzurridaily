@@ -1,0 +1,96 @@
+{
+ "job": "ed91",
+ "kind": "daily",
+ "name": "ND-2026-12-01-ed91-stones-genoa-cup",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-01T11:55:07+00:00",
+ "run_id": "46640652758",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46640652758",
+ "files": {
+  "assets/video/ed91.mp4": {
+   "bytes": 1265682,
+   "md5": "ac5d07e85c8bb00d928c5fd3e3e586ec",
+   "sha256": "9babcd9efbb0aeddb5338681616e8ce1bfb1927c79b156b52e9b812c3733d635"
+  },
+  "assets/video/ed91-thumb.png": {
+   "bytes": 56189,
+   "md5": "3d9ea78c854f4fbd926443c47dc7dddc",
+   "sha256": "37bcbdde778537acd7c79cec3a424f062c8d74578844f6dcae126a967c615f55"
+  },
+  "assets/video/ed91-thumb-9x16.png": {
+   "bytes": 79122,
+   "md5": "3de3fcc8265cc96bd90b5f5c51da21cb",
+   "sha256": "cfe55a9419d29067bba26fa9323964c440e2cb4978590e4b6719f6ea6e00c11d"
+  },
+  "data/tiktok-ed91.json": {
+   "bytes": 839,
+   "md5": "4d47788fd6a2b93d166cd649487d008d",
+   "sha256": "9d10eb601e8cbb8da54f979d3e64ff50c82a919db34a3b55bf2f10b9d1e2434b"
+  },
+  "data/youtube-ed91.json": {
+   "bytes": 1718,
+   "md5": "79425f39a0e2e7adb998cfbdc0cfcb8f",
+   "sha256": "e214e0bbb291feb09c1a964af0644c204eaa465baaeca9206a293393a95ee012"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 120802,
+   "md5": "33b1cf0f1d9edb2b1718d5e4279dff62",
+   "sha256": "6bfd6bada1a0763cb64f350e2d7fd64c0b088265c67d5c71a9de5e5c43e2b871"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 79122,
+   "md5": "3de3fcc8265cc96bd90b5f5c51da21cb",
+   "sha256": "cfe55a9419d29067bba26fa9323964c440e2cb4978590e4b6719f6ea6e00c11d"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 56189,
+   "md5": "3d9ea78c854f4fbd926443c47dc7dddc",
+   "sha256": "37bcbdde778537acd7c79cec3a424f062c8d74578844f6dcae126a967c615f55"
+  }
+ },
+ "seconds": 30.37,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "30.366667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "30.370000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-01-ed91-stones-genoa-cup-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-01-ed91-stones-genoa-cup-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-01-ed91-stones-genoa-cup-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 809206,
+  "md5": "9b7c49bc108412b0e96fc0e1e9299f98",
+  "sha256": "e6de4917e98a66ce420c297bda99bef734aac158752ad0f1b803bc3a3d0286ba"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 29.37
+ },
+ "voice_log_tail": "01-stance: voice 3.24s → beat 3.63s\n02-claim: voice 5.12s → beat 5.51s\n03-our-take: voice 3.01s → beat 3.37s\n04-turn: voice 7.47s → beat 7.9s\n05-fixture: voice 2.86s → beat 3.39s\n06-end: voice 5.06s → beat 5.57s\nPLAN OK build/beats.voiced.json — 6 beats, 29.37s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-01-ed91-stones-genoa-cup.mp4 — 29.37s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-01-ed91-stones-genoa-cup-thumb-9x16.png, ND-2026-12-01-ed91-stones-genoa-cup-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-01-ed91-stones-genoa-cup-voiced.mp4 — 30.37s, AAC 48 kHz stereo, I: -16.4 LUFS Peak: -3.6 dBFS\n"
+}
