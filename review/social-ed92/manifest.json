@@ -1,0 +1,139 @@
+{
+ "edition": 92,
+ "date": "2026-12-02",
+ "slug": "provedel-saves-genoa",
+ "format": "daily",
+ "hook": "Provedel, not Pavard, won it.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-92/",
+ "edition_json_sha256": "76f2e4dd6fa6d58c9e6d9d39a1464c72e9ae2aca419eb555f8d2ec575086224d",
+ "brevo": {
+  "campaign_id": 81,
+  "status": "sent",
+  "sent": "2026-12-02T05:59:35-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-02-ed92-provedel-saves-genoa-voiced.mp4",
+  "seconds": 33.83,
+  "beats": 6,
+  "bytes": 1505213,
+  "md5": "5b72723c7c331d66827196a602e3ecd1",
+  "sha256": "b31761884610ac18f313e01e4e7ad1a84dbd30934b5a1a54fbe4cf88846c7192",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "33.800000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.8
+  }
+ },
+ "stories": [
+  {
+   "story": "Inter 1–0 Genoa, Pavard 33′ — into the Coppa Italia quarterfinals",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 1",
+   "beat": "02-claim"
+  },
+  {
+   "story": "Provedel saves stoppage-time penalty; Pavard: 'Credit goes to Ivan'",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 1",
+   "beat": "04-turn"
+  },
+  {
+   "story": "Bologna or Palermo in the quarterfinals",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 1",
+   "beat": null
+  },
+  {
+   "story": "Inter vs Juventus tickets on sale",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 1",
+   "beat": null
+  },
+  {
+   "story": "Stanković's future to be settled in January",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport and Corriere dello Sport via FCInterNews",
+   "date": "Dec 1",
+   "beat": "thumbnail pill"
+  }
+ ],
+ "youtube_title": "Inter 1-0 Genoa: Provedel's Late Penalty Save Sends Inter Into the Last Eight",
+ "pinned_question": "Who won this tie for Inter — Provedel or Pavard?",
+ "next_fixture": "Frosinone (away) · Sat, Dec 5 · Serie A matchday 14 · 12:00 PM ET · 18:00 CET · US TV: Paramount+",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "thumbnail_style": "number",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46875361409",
+  "built_at_utc": "2026-12-02T11:54:20+00:00",
+  "seconds": 33.83,
+  "beats": 6,
+  "files": {
+   "assets/video/ed92.mp4": {
+    "bytes": 1373470,
+    "md5": "0de13e6bbacdecb84ff604ebe3ce15b5",
+    "sha256": "534f197714a90040cf0814cfec1ab17675670b902bec0d0a95cdfa040d4accde"
+   },
+   "assets/video/ed92-thumb.png": {
+    "bytes": 55215,
+    "md5": "2971cadcf4d1e6faa8817fd7b8666fb0",
+    "sha256": "a69c92f2188326f8fac3844871844d6ba4afd196aa10745f161acf892b506cc0"
+   },
+   "assets/video/ed92-thumb-9x16.png": {
+    "bytes": 76172,
+    "md5": "46685c4f06d7e43e7b02e5e6d06d945f",
+    "sha256": "6e3eb2dbc41b7d06b961d0bccdae0858f8ae37810cafa34ca21ceecb7ae583a0"
+   },
+   "data/tiktok-ed92.json": {
+    "bytes": 852,
+    "md5": "6a5b79fd029a11eda099ac472fc7536d",
+    "sha256": "67b897656040cbd1d6de0cccd7fd447720638982baafa7e6115069ebf760638c"
+   },
+   "data/youtube-ed92.json": {
+    "bytes": 1883,
+    "md5": "351555f59f4f501517b3eb8e4a0c0340",
+    "sha256": "f798dc10c6ae5551296f1d5c3b88d8b18937947cf7d80e110c6f16602d1388bf"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 112470,
+    "md5": "607b0dea51fe20f7d7d9269d30fbb433",
+    "sha256": "f892a0ebb1c015d3a9a7622bbd3c76c776a2eb600851a45eabc25a8bfab38adf"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 76172,
+    "md5": "46685c4f06d7e43e7b02e5e6d06d945f",
+    "sha256": "6e3eb2dbc41b7d06b961d0bccdae0858f8ae37810cafa34ca21ceecb7ae583a0"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 55215,
+    "md5": "2971cadcf4d1e6faa8817fd7b8666fb0",
+    "sha256": "a69c92f2188326f8fac3844871844d6ba4afd196aa10745f161acf892b506cc0"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.8
+  },
+  "passed": true
+ }
+}

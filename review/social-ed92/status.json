@@ -1,0 +1,96 @@
+{
+ "job": "ed92",
+ "kind": "daily",
+ "name": "ND-2026-12-02-ed92-provedel-saves-genoa",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-02T11:54:20+00:00",
+ "run_id": "46875361409",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46875361409",
+ "files": {
+  "assets/video/ed92.mp4": {
+   "bytes": 1373470,
+   "md5": "0de13e6bbacdecb84ff604ebe3ce15b5",
+   "sha256": "534f197714a90040cf0814cfec1ab17675670b902bec0d0a95cdfa040d4accde"
+  },
+  "assets/video/ed92-thumb.png": {
+   "bytes": 55215,
+   "md5": "2971cadcf4d1e6faa8817fd7b8666fb0",
+   "sha256": "a69c92f2188326f8fac3844871844d6ba4afd196aa10745f161acf892b506cc0"
+  },
+  "assets/video/ed92-thumb-9x16.png": {
+   "bytes": 76172,
+   "md5": "46685c4f06d7e43e7b02e5e6d06d945f",
+   "sha256": "6e3eb2dbc41b7d06b961d0bccdae0858f8ae37810cafa34ca21ceecb7ae583a0"
+  },
+  "data/tiktok-ed92.json": {
+   "bytes": 852,
+   "md5": "6a5b79fd029a11eda099ac472fc7536d",
+   "sha256": "67b897656040cbd1d6de0cccd7fd447720638982baafa7e6115069ebf760638c"
+  },
+  "data/youtube-ed92.json": {
+   "bytes": 1883,
+   "md5": "351555f59f4f501517b3eb8e4a0c0340",
+   "sha256": "f798dc10c6ae5551296f1d5c3b88d8b18937947cf7d80e110c6f16602d1388bf"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 112470,
+   "md5": "607b0dea51fe20f7d7d9269d30fbb433",
+   "sha256": "f892a0ebb1c015d3a9a7622bbd3c76c776a2eb600851a45eabc25a8bfab38adf"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 76172,
+   "md5": "46685c4f06d7e43e7b02e5e6d06d945f",
+   "sha256": "6e3eb2dbc41b7d06b961d0bccdae0858f8ae37810cafa34ca21ceecb7ae583a0"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 55215,
+   "md5": "2971cadcf4d1e6faa8817fd7b8666fb0",
+   "sha256": "a69c92f2188326f8fac3844871844d6ba4afd196aa10745f161acf892b506cc0"
+  }
+ },
+ "seconds": 33.83,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "33.833333"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "33.800000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-02-ed92-provedel-saves-genoa-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-02-ed92-provedel-saves-genoa-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-02-ed92-provedel-saves-genoa-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 869327,
+  "md5": "06d77b8979250a386e78a4a117728727",
+  "sha256": "32bca69158cd01b3caef19a6e41777640f1a408bc1c754f0dcc1b1f441c07e14"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 32.8
+ },
+ "voice_log_tail": "01-stance: voice 4.44s → beat 4.97s\n02-claim: voice 6.74s → beat 7.23s\n03-our-take: voice 3.18s → beat 3.65s\n04-turn: voice 5.95s → beat 6.36s\n05-fixture: voice 3.43s → beat 3.93s\n06-end: voice 6.19s → beat 6.66s\nPLAN OK build/beats.voiced.json — 6 beats, 32.8s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-02-ed92-provedel-saves-genoa.mp4 — 32.83s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-02-ed92-provedel-saves-genoa-thumb-9x16.png, ND-2026-12-02-ed92-provedel-saves-genoa-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-02-ed92-provedel-saves-genoa-voiced.mp4 — 33.83s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -3.6 dBFS\n"
+}
