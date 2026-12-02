@@ -1,0 +1,168 @@
+{
+ "thumbnail": {
+  "lines": [
+   "RONALDO: WHAT IF?"
+  ],
+  "left": {
+   "name": "RONALDO",
+   "era": "1997–2002 · 59 goals"
+  },
+  "right": {
+   "name": "ADRIANO",
+   "era": "2001–09 · 74 goals"
+  }
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "kind": "hook",
+   "eyebrow": "THE DEBATE · NO. 11",
+   "lines": [
+    "RONALDO:",
+    "THE GREAT",
+    "WHAT-IF?"
+   ],
+   "sub": "Inter's biggest what-if ever",
+   "duration": 3.95,
+   "vo": "[Ronaldo] at [Inter]: the greatest what-if in club history?"
+  },
+  {
+   "id": "b2",
+   "kind": "lineup",
+   "kicker": "THE WHAT-IFS · GAMES FOR INTER",
+   "rows": [
+    {
+     "name": "Ronaldo",
+     "era": "1997–2002 · 99"
+    },
+    {
+     "name": "Adriano",
+     "era": "2001–09 · 177"
+    },
+    {
+     "name": "Vieri",
+     "era": "1999–2005 · 190"
+    },
+    {
+     "name": "Recoba",
+     "era": "1997–2008 · 261"
+    },
+    {
+     "name": "Baggio",
+     "era": "1998–2000 · 59"
+    },
+    {
+     "name": "Coutinho",
+     "era": "2010–13 · 47"
+    }
+   ],
+   "duration": 3.46,
+   "vo": "Six careers that left [Inter] fans asking what if."
+  },
+  {
+   "id": "b3",
+   "kind": "card",
+   "kicker": "THE CASE · RONALDO",
+   "number": 52,
+   "suffix": "",
+   "label": "goals in 82 games, pre-injury",
+   "name": "Ronaldo",
+   "facts": [
+    "Ballon d'Or 1997 · UEFA Cup 1998",
+    "25 Serie A goals in 1997–98",
+    "After the knee: 7 goals in 17 games"
+   ],
+   "source": "inter.it · Wikipedia",
+   "duration": 6.89,
+   "vo": "Fifty-two goals in eighty-two games, a [Ballon d'Or]. Then the knee: seven goals in seventeen."
+  },
+  {
+   "id": "b4",
+   "kind": "card",
+   "kicker": "THE COUNTER · ADRIANO",
+   "number": 74,
+   "suffix": "",
+   "label": "goals in 177 games for Inter",
+   "name": "Adriano",
+   "facts": [
+    "28 goals in 2004–05 alone",
+    "3 Scudetti · 2 Coppa Italia",
+    "Left Inter in April 2009, aged 27"
+   ],
+   "source": "inter.it · Wikipedia",
+   "duration": 4.99,
+   "vo": "The counter: [Adriano]. Seventy-four goals, three [Scudetti]. Then it faded."
+  },
+  {
+   "id": "b5",
+   "kind": "versus",
+   "left": {
+    "name": "RONALDO",
+    "era": "1997–2002 · 99 GAMES"
+   },
+   "right": {
+    "name": "ADRIANO",
+    "era": "2001–09 · 177 GAMES"
+   },
+   "rows": [
+    {
+     "label": "Goals for Inter",
+     "l": 59,
+     "r": 74,
+     "win": "r"
+    },
+    {
+     "label": "Games for Inter",
+     "l": 99,
+     "r": 177,
+     "win": "r"
+    },
+    {
+     "label": "Scudetti",
+     "l": 0,
+     "r": 3,
+     "win": "r"
+    },
+    {
+     "label": "Ballon d'Or at Inter",
+     "l": 1,
+     "r": 0,
+     "win": "l"
+    }
+   ],
+   "duration": 4.1,
+   "vo": "[Adriano] wins the table. [Ronaldo] wins the argument."
+  },
+  {
+   "id": "b6",
+   "kind": "verdict",
+   "stamp": "OUR PICK",
+   "name": "Ronaldo",
+   "lines": [
+    "The world's best player at 23 —",
+    "Inter never got him back"
+   ],
+   "duration": 5.53,
+   "vo": "Our pick: [Ronaldo]. The world's best at twenty-three, and [Inter] never got him back."
+  },
+  {
+   "id": "b7",
+   "kind": "end",
+   "lines": [
+    "YOUR",
+    "PICK?"
+   ],
+   "ask": "reply in the comments",
+   "duration": 5.98,
+   "vo": "Your pick? Reply below. [Inter] press in English at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.9
+ }
+}

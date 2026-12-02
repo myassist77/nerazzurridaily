@@ -1,0 +1,86 @@
+{
+ "job": "debate-2026-12-02-ronaldo-what-if",
+ "kind": "debate",
+ "name": "debate-2026-12-02-ronaldo-what-if",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-02T17:28:28+00:00",
+ "run_id": "46933274958",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/46933274958",
+ "files": {
+  "assets/video/debate-2026-12-02-ronaldo-what-if.mp4": {
+   "bytes": 2644006,
+   "md5": "cc6a9649aecc096681f6e37c2f85a46e",
+   "sha256": "358bcfcb93e8469f3993c044e8bf55c6e2ec73b52a55f037e9ffa7b828b6c466"
+  },
+  "assets/video/debate-2026-12-02-ronaldo-what-if-thumb.png": {
+   "bytes": 310047,
+   "md5": "76e6de0a239e80929bc7206b04985b2f",
+   "sha256": "7d7fcb376d11c0f4e37207a5918a8b29ddb22a7183c555b883d29fd742884079"
+  },
+  "assets/video/debate-2026-12-02-ronaldo-what-if-thumb-9x16.png": {
+   "bytes": 624215,
+   "md5": "e81c99eac1a7a57d25dc030dd24e08c2",
+   "sha256": "94ea1fd23253947cbef1572af755585277e064291d1449b3583121e132e74008"
+  },
+  "data/tiktok-debate-2026-12-02-ronaldo-what-if.json": {
+   "bytes": 712,
+   "md5": "91bb171dc2b3d8aea29b5cbeb2fccc59",
+   "sha256": "9d71cb4d0caeaec0d515b5b18ec86c0d2cc60a38fbc1ca75f0e5a80f5b241e7b"
+  },
+  "data/youtube-debate-2026-12-02-ronaldo-what-if.json": {
+   "bytes": 1845,
+   "md5": "452f49a423ea955b78e48a3d8e9c7c0e",
+   "sha256": "bbf78a8daf11a73a42f50c4929c3bbd81c96e776621fb793577804fe47dcfa12"
+  },
+  "assets/qc/debate-contact.jpg": {
+   "bytes": 156815,
+   "md5": "bb8ed34d1d6a01e24b3a303ea6bf80a9",
+   "sha256": "b65411aa2c6828c754c8134666a7d192db9c044ffda8ffef420b72714334f654"
+  }
+ },
+ "seconds": 35.9,
+ "beats": 7,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "35.900000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.900000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/debate-2026-12-02-ronaldo-what-if-voiced.mp4",
+  "thumb16": "build/pack/debate-2026-12-02-ronaldo-what-if-thumb-16x9.png",
+  "thumb9": "build/pack/debate-2026-12-02-ronaldo-what-if-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 2053871,
+  "md5": "d0d909fb334a3d7d9c705a624899e40f",
+  "sha256": "358dc78e15fd0696a731ef027c99c84c21edc1867d4b5c9ec1f2c2d7f6d89e1f"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.9
+ },
+ "voice_log_tail": "b1: voice 3.46s → beat 3.95s\nb2: voice 3.01s → beat 3.46s\nb3: voice 6.38s → beat 6.89s\nb4: voice 4.52s → beat 4.99s\nb5: voice 3.67s → beat 4.1s\nb6: voice 4.99s → beat 5.53s\nb7: voice 5.50s → beat 5.98s\nPLAN OK build/beats.voiced.json — 7 beats, 34.9s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/debate-2026-12-02-ronaldo-what-if.mp4 — 34.90s, 7 beats, silent (voice is mixed on by nd_voice.py); stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: debate-2026-12-02-ronaldo-what-if-thumb-9x16.png, debate-2026-12-02-ronaldo-what-if-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/debate-2026-12-02-ronaldo-what-if-voiced.mp4 — 35.90s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.2 dBFS\n"
+}
