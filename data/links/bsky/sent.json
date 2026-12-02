@@ -292,5 +292,12 @@
   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3pavasos422",
   "posted_at_utc": "2026-12-02T17:10:01Z",
   "attempts": 1
+ },
+ "ed92-debate": {
+  "state": "PUBLISHED",
+  "uri": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3pipfsspx2y",
+  "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3pipfsspx2y",
+  "posted_at_utc": "2026-12-02T19:29:56Z",
+  "attempts": 1
  }
 }
