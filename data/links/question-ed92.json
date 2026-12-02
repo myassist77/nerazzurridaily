@@ -1,0 +1,20 @@
+{
+ "n": 92,
+ "date": "2026-12-02",
+ "question": "Who won this tie for Inter — Provedel or Pavard?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3pavasos422",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3pavasos422",
+   "posted_at_utc": "2026-12-02T17:10:01Z"
+  },
+  "facebook": {
+   "state": "PUBLISHED",
+   "route": "postiz",
+   "post_id": "cmx6dse69092krs072vmdq259",
+   "posted_at_utc": "2026-12-02T17:09:00Z"
+  }
+ }
+}
