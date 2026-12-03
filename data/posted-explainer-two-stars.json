@@ -1,0 +1,20 @@
+{
+  "job": "explainer-two-stars",
+  "posted_at_utc": "2026-12-03T17:32:00Z",
+  "platforms": {
+    "tiktok": {
+      "state": "SUBMITTED",
+      "post_id": "cmx7u0lbm0abfmf07ehch0i4s",
+      "url": null,
+      "error": null
+    },
+    "youtube": {
+      "state": "SUBMITTED",
+      "post_id": "cmx7u0rc80bc1qe075p8bxcjc",
+      "video_id": null,
+      "url": null,
+      "comment_state": null,
+      "error": null
+    }
+  }
+}
