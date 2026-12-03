@@ -1,0 +1,119 @@
+{
+ "n": 93,
+ "date": "2026-12-03",
+ "slug": "bonny-back-in-part",
+ "name": "ND-2026-12-03-ed93-bonny-back-in-part",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · SKY SPORT ITALIA",
+   "big": "3",
+   "lines_a": [
+    "DAYS TO",
+    "FROSINONE"
+   ],
+   "lines_b": [
+    "BONNY BACK",
+    "IN PART"
+   ],
+   "pill": "CONFIRMED · SUPER CUP TICKETS ON SALE",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 4.33,
+   "eyebrow": "EDITION NO. 93 · DECEMBER 3",
+   "lines": [
+    "BONNY SHOULD",
+    "WAIT FOR",
+    "DORTMUND."
+   ],
+   "vo": "[Bonny] is back in part, and [Inter] should still wait for [Dortmund]."
+  },
+  {
+   "id": "02-claim",
+   "kind": "item",
+   "duration": 6.47,
+   "register": "REPORTED",
+   "kicker": "REPORTED · SKY SPORT ITALIA · DEC 2",
+   "lines": [
+    "BONNY TRAINED",
+    "PARTLY WITH",
+    "THE GROUP"
+   ],
+   "sub": [
+    "OUT SINCE NOV 8 · RIGHT THIGH",
+    "RETURN MAY WAIT FOR DORTMUND"
+   ],
+   "vo": "[Sky Sport Italia] says [Bonny] trained partly with the group, and his return may wait for [Dortmund]."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 3.63,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "DON'T RUSH HIM.",
+    "DORTMUND",
+    "NEEDS HIM MORE."
+   ],
+   "vo": "Don't rush him. [Dortmund] is the game that needs him."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 4.8,
+   "register": "REPORTED",
+   "kicker": "REPORTED · FCINTER1908 · DEC 2",
+   "lines": [
+    "BUT BONNY",
+    "TRAVELS TO",
+    "FROSINONE"
+   ],
+   "sub": [
+    "ÇALHANOĞLU AND BASTONI",
+    "SHOULD MISS THE GAME"
+   ],
+   "vo": "But F C [Inter] nineteen-oh-eight says [Bonny] will travel to [Frosinone]."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 3.93,
+   "register": "NEUTRAL",
+   "kicker": "NEXT · SERIE A",
+   "lines": [
+    "FROSINONE"
+   ],
+   "sub_top": "AWAY · SAT, DEC 5 · MATCHDAY 14",
+   "big": "12:00 PM ET",
+   "sub": [
+    "18:00 CET",
+    "US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Frosinone] away on Saturday, at noon Eastern."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 6.83,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "[Bonny] back for [Frosinone], or for [Dortmund]? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 29.99
+ }
+}

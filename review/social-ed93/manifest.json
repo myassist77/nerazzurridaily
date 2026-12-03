@@ -1,0 +1,132 @@
+{
+ "edition": 93,
+ "date": "2026-12-03",
+ "slug": "bonny-back-in-part",
+ "format": "daily",
+ "hook": "Bonny should wait for Dortmund.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-93/",
+ "edition_json_sha256": "1cb38a4b7f5bf85402d85492070ea10c0e9e022b689268be7c718b3909d32d20",
+ "brevo": {
+  "campaign_id": 82,
+  "status": "sent",
+  "sent": "2026-12-03T06:00:08-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-03-ed93-bonny-back-in-part-voiced.mp4",
+  "seconds": 31.0,
+  "beats": 6,
+  "bytes": 1464821,
+  "md5": "c4a4005d29143d9d119428d2cc2d2c7d",
+  "sha256": "4449568a3fd288669a0571a9f3e2b701fb3ab386bef4951e047ae8c14f8d397b",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "30.990000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 29.99
+  }
+ },
+ "stories": [
+  {
+   "story": "Bonny trained partly with the group; return may wait for Dortmund",
+   "register": "REPORTED",
+   "source": "Sky Sport Italia",
+   "date": "Dec 2",
+   "beat": "02-claim"
+  },
+  {
+   "story": "Bonny to travel to Frosinone; Çalhanoğlu and Bastoni should miss it",
+   "register": "REPORTED",
+   "source": "FCInter1908",
+   "date": "Dec 2",
+   "beat": "04-turn"
+  },
+  {
+   "story": "Super Cup tickets (Inter vs Lazio) on general sale with every payment method",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 2",
+   "beat": "thumbnail pill"
+  },
+  {
+   "story": "Bugeja wins Serie A Women's U23 award for November",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 2",
+   "beat": null
+  }
+ ],
+ "youtube_title": "Inter: Bonny Back in Training — Should He Wait for Dortmund?",
+ "pinned_question": "Bonny back for Frosinone or for Dortmund — which one?",
+ "next_fixture": "Frosinone (away) · Sat, Dec 5 · Serie A matchday 14 · 12:00 PM ET · 18:00 CET · US TV: Paramount+",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "thumbnail_style": "number",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47100012046",
+  "built_at_utc": "2026-12-03T11:53:53+00:00",
+  "seconds": 31.0,
+  "beats": 6,
+  "files": {
+   "assets/video/ed93.mp4": {
+    "bytes": 1320882,
+    "md5": "63da526b124c82f1079bf9ef3100076a",
+    "sha256": "73102517578fa14361d025641bbe803ddad82af460f58d8152e0bcc5dc883541"
+   },
+   "assets/video/ed93-thumb.png": {
+    "bytes": 63584,
+    "md5": "197b1fad2c6b2414111c802fa5c0fc00",
+    "sha256": "949c2940980d0cce3419fb7dd35a9d06352b0fd209848a956d812ec845eabe3f"
+   },
+   "assets/video/ed93-thumb-9x16.png": {
+    "bytes": 82891,
+    "md5": "e51e700ae999704455340438ce8fea3a",
+    "sha256": "d08cda235e76b0ad2194bb59cc0a6cfa388c655ff2f8a9839ba591b04ca0d14b"
+   },
+   "data/tiktok-ed93.json": {
+    "bytes": 815,
+    "md5": "f910a5e7647da31d4f5ba605e6351208",
+    "sha256": "2543de48201d87d111e28cc2990e23739d7d5cad4b8481f92ac04d0e8fff8ebb"
+   },
+   "data/youtube-ed93.json": {
+    "bytes": 1843,
+    "md5": "6bd8876f771c3ee37d05e09fb7e8a3eb",
+    "sha256": "86546a431d0908f7947f8fea48243b9e47c3696c666fc96c0cbf0d47189b8063"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 123284,
+    "md5": "6803c323583b42109ea6517b3301fd1d",
+    "sha256": "61dd8d7a52b64311a6df92f740dc132959e75d813c53ca36af3aa22431f43c85"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 82891,
+    "md5": "e51e700ae999704455340438ce8fea3a",
+    "sha256": "d08cda235e76b0ad2194bb59cc0a6cfa388c655ff2f8a9839ba591b04ca0d14b"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 63584,
+    "md5": "197b1fad2c6b2414111c802fa5c0fc00",
+    "sha256": "949c2940980d0cce3419fb7dd35a9d06352b0fd209848a956d812ec845eabe3f"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 29.99
+  },
+  "passed": true
+ }
+}
