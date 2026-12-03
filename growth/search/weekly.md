@@ -98,7 +98,7 @@ Injury searches, all landing on /injuries/. None of these had an impression this
 
 Above position 5 on the same page over the 28 days, and also silent this week: "inter milan injuries" (14 impressions, 3.9), "inter injuries and suspensions" and "inter milan injuries and suspensions" (2 each, 1.0), "inter injury update" (2, 1.0), "inter milan injuries and return dates" (1, 1.0), a Spanish search for injured Inter players (1, 2.0), and a search for one player's injury update (2, 1.5, the page's one click).
 
-What would move them: two things, and only one is ours. Google has to fetch the page again; nothing in the review's reach forces that. And when it does, the page has to answer what these searches ask: a list, by player, with return dates, today, and suspensions. The result still reads "Inter Milan injury news: confirmed and reported" over the description of "a running log". 45 impressions on 16 injury searches in 28 days brought 1 click.
+What would move them: two things, and only one is ours. Google has to fetch the page again; nothing in the review's reach forces that. And when it does, the page has to answer what these searches ask: a list, by player, with return dates, today, and suspensions. The result still reads "Inter Milan injury news: confirmed and reported" over the description of "a running log". 45 impressions on the 15 injury searches listed here brought 1 click in 28 days.
 
 The newsletter's own name and the club's nickname, all landing on the home page:
 
@@ -135,7 +135,7 @@ The same proposal for the third week, and unchanged, so that the Builder can app
 2. Under it, a short "Suspensions" section: the edition items of the last 30 days whose headline or text says a player is suspended, was sent off or is banned, newest first, with source and date, and the matchday-guide lines that say nobody is suspended.
 3. The page title and description are built each morning from the same items, in the words people search: "Inter Milan injuries and suspensions: list by player, updated <date>", and a description that names the players of the newest three items with their labels.
 
-Queries that justify it: the 16 injury searches above (45 impressions and 1 click in 28 days, nine of them at position 4 or better when last shown). Four name what the page lacks: suspensions (two searches at position 1), return dates (two), a list, and "today".
+Queries that justify it: the 15 injury searches above (45 impressions and 1 click in 28 days, seven of them at position 4 or better when last shown). Four name what the page lacks: suspensions (two searches at position 1), return dates (two), a list, and "today".
 
 Built from: the injury items the page already selects from data/edition-*.json (headline, first paragraph, source line, label, edition number, date). On Dec 3 that selection holds 38 items. The newest eight (Nov 12 to Dec 3) are about four players, so today the section would have at least four entries, the newest from this morning's edition. Suspension items come from the same edition blocks, chosen by word. A return date is printed only where an item's own text gives one, in the item's words. Nothing is written by hand and no squad list is needed.
 
