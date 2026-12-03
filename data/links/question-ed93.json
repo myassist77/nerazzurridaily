@@ -1,0 +1,21 @@
+{
+ "n": 93,
+ "date": "2026-12-03",
+ "question": "Bonny back for Frosinone or for Dortmund — which one?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3rre5vhio2z",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3rre5vhio2z",
+   "posted_at_utc": "2026-12-03T17:10:01Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmx7t7x0m09xpmf07rfz3mujc",
+   "posted_at_utc": "2026-12-03T17:09:00Z",
+   "error": "Postiz still shows the post in QUEUE (not PUBLISHED) about 5 minutes after sending"
+  }
+ }
+}
