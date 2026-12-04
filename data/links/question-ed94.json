@@ -1,0 +1,21 @@
+{
+ "n": 94,
+ "date": "2026-12-04",
+ "question": "Should Bonny start at Frosinone — yes or no?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3ubt4nvoc2r",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3ubt4nvoc2r",
+   "posted_at_utc": "2026-12-04T17:10:02Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmx98ntkm07xlle079s2yg2yw",
+   "posted_at_utc": "2026-12-04T17:09:00Z",
+   "error": "Postiz still shows state QUEUE at 17:14 UTC, about five minutes after posting"
+  }
+ }
+}
