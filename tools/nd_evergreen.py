@@ -504,13 +504,49 @@ def _zones(et):
 
 def _result_for(r, res):
     """The printed result of a played match: the opponent's name in the score line, printed within four days after it."""
-    opp = _norm(r['name'])
+    opp = _norm(r['name']); best = None
     for x in res:
         gap = (datetime.date.fromisoformat(x['date']) - r['date']).days
-        if 0 <= gap <= 4 and score(x['h3']) and opp in _norm(re.sub(r'<[^>]+>', '', x['h3'])): return x
-    return None
+        if 0 <= gap <= 4 and score(x['h3']) and opp in _norm(re.sub(r'<[^>]+>', '', x['h3'])):
+            if best is None or gap < best[0]: best = (gap, x)       # two meetings in four days: the nearer printing is this match's
+    return best[1] if best else None
 
-def render_match(R, r, eds, res, inj, count, nxt=None):
+def _other_side(h3):
+    """'Inter 4-0 Genoa' -> 'genoa': the side of a printed score line that is not Inter, normalized; '' when it does not parse."""
+    m = re.match(r'^(.+?) \d+-\d+ (.+)$', _norm(re.sub(r'<[^>]+>', '', h3)))
+    if not m: return ''
+    return m.group(2).strip() if m.group(1).strip() == 'inter' else (m.group(1).strip() if m.group(2).strip() == 'inter' else '')
+
+def _before(r, res, played):
+    """The printed results that came before match r, newest first (growth build, Dec 4, 2026). For a played match: everything
+    printed before its own result. For an upcoming one: every result printed so far. Only lines score() can read."""
+    own = _result_for(r, res) if played else None
+    if own is not None: prior = res[next(i for i, x in enumerate(res) if x is own) + 1:]
+    elif played: prior = [x for x in res if datetime.date.fromisoformat(x['date']) <= r['date']]
+    else: prior = res
+    return [x for x in prior if score(x['h3'])]
+
+def _form_block(R, r, res, played, latest, rows):
+    """'Last five' and 'Earlier this season' for a match page. Each part appears only where the results log holds it."""
+    prior = _before(r, res, played); out = ''
+    def comp(x): return _clean(x['meta']).split('·')[0].strip()
+    def line(x):
+        return (f'<b>{score(x["h3"])}</b> · {re.sub(r"<[^>]+>", "", x["h3"])}' + (f' · {R.esc(comp_name(comp(x)))}' if comp(x) else '')
+                + f' · <a href="/p/edition-{x["n"]}/">No. {x["n"]}</a>')
+    five = [x for x in prior if comp(x).upper() != 'FRIENDLY'][:5]
+    if len(five) == 5:
+        when = 'before this match' if played else f'as of {R.longdate(latest["date"])}'
+        out += (_sec(R, 'Last five', 'NEWEST FIRST') + f'<p class="ev-p">Inter’s last five results {when}, as printed in the editions, newest first: '
+                f'<b>{" ".join(score(x["h3"]) for x in five)}</b>. Friendlies are not counted.</p><p class="ev-p">' + '<br>'.join(line(x) for x in five) + '</p>')
+    opp = _norm(r['name']); prev = next((x for x in prior if _other_side(x['h3']) == opp), None)
+    if prev:
+        q = next((q for q in (rows or []) if q['date'] < r['date'] and _norm(q['name']) == opp and _result_for(q, res) is prev), None)
+        out += (_sec(R, 'Earlier this season', 'THE PREVIOUS MEETING') + f'<p class="ev-p">Inter and {R.esc(r["name"])} have already met this season'
+                + (f', on {_day(q["date"])}' if q else '') + f'.</p><p class="ev-p">{line(prev)}'
+                + (f' · <a href="/{match_path(q)}/">The match page →</a>' if q else '') + '</p>')
+    return out
+
+def render_match(R, r, eds, res, inj, count, nxt=None, rows=None):
     latest = eds[-1]; today = datetime.date.fromisoformat(latest['date']); played = r['date'] < today
     home, away = ('Inter', r['name']) if r['venue'] == 'HOME' else (r['name'], 'Inter')
     pair = f'{home} vs {away}'; comp = comp_name(r['comp']) if r['comp'] else ''; day = _day(r['date'])
@@ -542,10 +578,7 @@ def render_match(R, r, eds, res, inj, count, nxt=None):
                  '<p class="ev-p">This match has been played. <a href="/results/">Every Inter result, with the scorers, is on the results page.</a></p>')
     else:
         rest += _sec(R, 'Where to watch in the US') + f'<p class="ev-p">{R.esc(tv_s)} <a href="/{WATCH}/">How to watch Inter in the USA, match by match →</a></p>'
-    form = [(x, score(x['h3'])) for x in res if score(x['h3']) and (played is False or datetime.date.fromisoformat(x['date']) <= r['date'])][:5]
-    if form and not played:
-        rest += (_sec(R, 'Inter’s recent results', 'NEWEST FIRST') + '<p class="ev-p">'
-                 + '<br>'.join(f'<b>{o}</b> · {re.sub(r"<[^>]+>", "", x["h3"])} · <a href="/p/edition-{x["n"]}/">No. {x["n"]}</a>' for x, o in form) + '</p>')
+    rest += _form_block(R, r, res, played, latest, rows)
     if inj and not played:
         rest += (_sec(R, 'Injury news', 'FROM THE DAILY LOG') + '<p class="ev-p">'
                  + '<br>'.join(('REPORTED' if it['rep'] else 'CONFIRMED') + f' · {re.sub(r"<[^>]+>", "", it["h3"])} · <a href="/p/edition-{it["n"]}/">{R.esc(R.shortdate(it["date"]))}</a>' for it in inj[:3])
@@ -580,7 +613,7 @@ def build_matches(R, count):
     for i, r in enumerate(rows):
         try:
             nxt = next((x for x in rows[i + 1:] if x['date'] >= today and x['date'] > r['date']), None)
-            page = render_match(R, r, eds, res, inj, count, nxt)
+            page = render_match(R, r, eds, res, inj, count, nxt, rows)
             path = match_path(r); os.makedirs(path, exist_ok=True)
             open(f'{path}/index.html', 'w', encoding='utf-8').write(page); made.append(path)
         except Exception as e:
