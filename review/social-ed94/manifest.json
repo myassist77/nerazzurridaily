@@ -1,0 +1,139 @@
+{
+ "edition": 94,
+ "date": "2026-12-04",
+ "slug": "bonny-trains-in-full",
+ "format": "daily",
+ "hook": "Bonny has to start at Frosinone.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-94/",
+ "edition_json_sha256": "367df0773e01bae183c791d58702cafab6bee7b6edc015ad3510d3dbc0790b44",
+ "brevo": {
+  "campaign_id": 83,
+  "status": "sent",
+  "sent": "2026-12-04T05:59:10-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-04-ed94-bonny-trains-in-full-voiced.mp4",
+  "seconds": 30.47,
+  "beats": 6,
+  "bytes": 1434435,
+  "md5": "c20413f836958865c1eb9bb9012372a7",
+  "sha256": "d003f383f342ba175708f640cea973f3da5b1f9ac10a2445e57a729a87bc6071",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "30.460000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 29.46
+  }
+ },
+ "stories": [
+  {
+   "story": "Bonny trained in full with the group; will be available; Çalhanoğlu and Bastoni out",
+   "register": "REPORTED",
+   "source": "ANSA (Sky Sport Italia via FCInterNews)",
+   "date": "Dec 3",
+   "beat": "02-claim"
+  },
+  {
+   "story": "74 lineup changes in Chivu's 19 games; Provedel expected in goal",
+   "register": "REPORTED",
+   "source": "Tuttosport",
+   "date": "Dec 4",
+   "beat": "04-turn"
+  },
+  {
+   "story": "Juventus tickets on sale to INTERISTA loyalty members from today",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 3",
+   "beat": "thumbnail pill"
+  },
+  {
+   "story": "Club preview of Frosinone",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 3",
+   "beat": null
+  },
+  {
+   "story": "Inter U23 host Bari",
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 3",
+   "beat": null
+  }
+ ],
+ "youtube_title": "Inter: Bonny Trains in Full — Should He Start at Frosinone?",
+ "pinned_question": "Should Bonny start at Frosinone — yes or no?",
+ "next_fixture": "Frosinone (away) · Sat, Dec 5 · Serie A matchday 14 · 12:00 PM ET · 18:00 CET · US TV: Paramount+",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "thumbnail_style": "number",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47328890699",
+  "built_at_utc": "2026-12-04T11:53:46+00:00",
+  "seconds": 30.47,
+  "beats": 6,
+  "files": {
+   "assets/video/ed94.mp4": {
+    "bytes": 1286049,
+    "md5": "f4de0ed61098bba0980df2cdee406edd",
+    "sha256": "8c98950b101073bec5f79ff8efe6a8974ebb5cc225c1f7a46035e4d22b1dda6a"
+   },
+   "assets/video/ed94-thumb.png": {
+    "bytes": 48335,
+    "md5": "bd24b0be7af20e15d75222679456ed56",
+    "sha256": "38c62b8c159a213f3782a8b319664f8776670cdf90fddfab949156f35cf6bcb6"
+   },
+   "assets/video/ed94-thumb-9x16.png": {
+    "bytes": 63075,
+    "md5": "10dd2b1da4e742e9c2d6a370c8b28337",
+    "sha256": "4ef38f9d7c939806479cf62dc068b3f5875538c00411e4cdf01da87fa0e20156"
+   },
+   "data/tiktok-ed94.json": {
+    "bytes": 800,
+    "md5": "c3a09263932e0b41a2b4d34348ce7b1a",
+    "sha256": "76b2088235565ae1c871c4f78ecfc77876173ceeab02bb576c5f3badd47bf260"
+   },
+   "data/youtube-ed94.json": {
+    "bytes": 1907,
+    "md5": "82f7d8122ad1ee9f3146d61748092073",
+    "sha256": "2fd1206323974a0e0396572c61a56d938ba8857565d58fe870fba73272984e32"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 122507,
+    "md5": "b70b81ebd313247320b359274441d13c",
+    "sha256": "094926db086a650082e9169b3705dcb1754f46b649a4d6f70ec60cb48d66d199"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 63075,
+    "md5": "10dd2b1da4e742e9c2d6a370c8b28337",
+    "sha256": "4ef38f9d7c939806479cf62dc068b3f5875538c00411e4cdf01da87fa0e20156"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 48335,
+    "md5": "bd24b0be7af20e15d75222679456ed56",
+    "sha256": "38c62b8c159a213f3782a8b319664f8776670cdf90fddfab949156f35cf6bcb6"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 29.46
+  },
+  "passed": true
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "job": "ed94",
+ "kind": "daily",
+ "name": "ND-2026-12-04-ed94-bonny-trains-in-full",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-04T11:53:46+00:00",
+ "run_id": "47328890699",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47328890699",
+ "files": {
+  "assets/video/ed94.mp4": {
+   "bytes": 1286049,
+   "md5": "f4de0ed61098bba0980df2cdee406edd",
+   "sha256": "8c98950b101073bec5f79ff8efe6a8974ebb5cc225c1f7a46035e4d22b1dda6a"
+  },
+  "assets/video/ed94-thumb.png": {
+   "bytes": 48335,
+   "md5": "bd24b0be7af20e15d75222679456ed56",
+   "sha256": "38c62b8c159a213f3782a8b319664f8776670cdf90fddfab949156f35cf6bcb6"
+  },
+  "assets/video/ed94-thumb-9x16.png": {
+   "bytes": 63075,
+   "md5": "10dd2b1da4e742e9c2d6a370c8b28337",
+   "sha256": "4ef38f9d7c939806479cf62dc068b3f5875538c00411e4cdf01da87fa0e20156"
+  },
+  "data/tiktok-ed94.json": {
+   "bytes": 800,
+   "md5": "c3a09263932e0b41a2b4d34348ce7b1a",
+   "sha256": "76b2088235565ae1c871c4f78ecfc77876173ceeab02bb576c5f3badd47bf260"
+  },
+  "data/youtube-ed94.json": {
+   "bytes": 1907,
+   "md5": "82f7d8122ad1ee9f3146d61748092073",
+   "sha256": "2fd1206323974a0e0396572c61a56d938ba8857565d58fe870fba73272984e32"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 122507,
+   "md5": "b70b81ebd313247320b359274441d13c",
+   "sha256": "094926db086a650082e9169b3705dcb1754f46b649a4d6f70ec60cb48d66d199"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 63075,
+   "md5": "10dd2b1da4e742e9c2d6a370c8b28337",
+   "sha256": "4ef38f9d7c939806479cf62dc068b3f5875538c00411e4cdf01da87fa0e20156"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 48335,
+   "md5": "bd24b0be7af20e15d75222679456ed56",
+   "sha256": "38c62b8c159a213f3782a8b319664f8776670cdf90fddfab949156f35cf6bcb6"
+  }
+ },
+ "seconds": 30.47,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "30.466667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "30.460000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-04-ed94-bonny-trains-in-full-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-04-ed94-bonny-trains-in-full-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-04-ed94-bonny-trains-in-full-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 835568,
+  "md5": "64510bab986ae3c82d3e0e3c508f16b1",
+  "sha256": "12f3f2e38164344799ff3f9fba1a66bf538c30185c5baef03e63e7180bdb72b9"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 29.46
+ },
+ "voice_log_tail": "01-stance: voice 3.88s → beat 4.27s\n02-claim: voice 4.82s → beat 5.25s\n03-our-take: voice 3.29s → beat 3.67s\n04-turn: voice 5.25s → beat 5.66s\n05-fixture: voice 3.29s → beat 3.74s\n06-end: voice 6.38s → beat 6.87s\nPLAN OK build/beats.voiced.json — 6 beats, 29.46s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-04-ed94-bonny-trains-in-full.mp4 — 29.47s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-04-ed94-bonny-trains-in-full-thumb-9x16.png, ND-2026-12-04-ed94-bonny-trains-in-full-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-04-ed94-bonny-trains-in-full-voiced.mp4 — 30.47s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.0 dBFS\n"
+}
