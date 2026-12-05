@@ -341,5 +341,12 @@
   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3wsarvrdp2j",
   "posted_at_utc": "2026-12-05T17:09:20Z",
   "attempts": 1
+ },
+ "ed95-ft": {
+  "state": "PUBLISHED",
+  "uri": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3x5y3t74d22",
+  "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3x5y3t74d22",
+  "posted_at_utc": "2026-12-05T20:39:14Z",
+  "attempts": 1
  }
 }
