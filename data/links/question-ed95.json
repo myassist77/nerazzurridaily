@@ -1,0 +1,20 @@
+{
+ "n": 95,
+ "date": "2026-12-05",
+ "question": "Seven from seven at Frosinone today — yes or no?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n3wsarvrdp2j",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3wsarvrdp2j",
+   "posted_at_utc": "2026-12-05T17:09:20Z"
+  },
+  "facebook": {
+   "state": "PUBLISHED",
+   "route": "postiz",
+   "post_id": "cmxao334n09qzl207s8obmf8l",
+   "posted_at_utc": "2026-12-05T17:09:00Z"
+  }
+ }
+}
