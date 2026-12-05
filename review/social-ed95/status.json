@@ -1,0 +1,96 @@
+{
+ "job": "ed95",
+ "kind": "daily",
+ "name": "ND-2026-12-05-ed95-six-wins-at-frosinone",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-05T11:55:16+00:00",
+ "run_id": "47516752454",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47516752454",
+ "files": {
+  "assets/video/ed95.mp4": {
+   "bytes": 1417394,
+   "md5": "62d2c705cf2106d1a9a9fc08e777d48f",
+   "sha256": "fc73844378032e2701de87f26ff2077005ce9e5bed47fe63a6a8d56fecc2ac2e"
+  },
+  "assets/video/ed95-thumb.png": {
+   "bytes": 58212,
+   "md5": "256773f2c05f6baf161348bad620bbce",
+   "sha256": "4e6fd83667a16d312d125381fb4c66bc9c17fdfa22368345ba21b239a245217d"
+  },
+  "assets/video/ed95-thumb-9x16.png": {
+   "bytes": 81721,
+   "md5": "197544861952f638766e0452af718323",
+   "sha256": "68e3b896416e730e7d5c43531bda9a59df0f1fa55a647fd5d94ec6396f54fc0c"
+  },
+  "data/tiktok-ed95.json": {
+   "bytes": 767,
+   "md5": "5575f6667b71c36ac991834c0a51ae23",
+   "sha256": "944eb85e4ac1d7afc9c3b805acd952c8ef66ff20ab2250a7a77f355f864c256b"
+  },
+  "data/youtube-ed95.json": {
+   "bytes": 1716,
+   "md5": "32976abeb7c5f3a9877cb0142aaa4877",
+   "sha256": "42ea9c41e61e744b560d9c964a10cde07053f37fd09da12805f55d10918ee451"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 133520,
+   "md5": "5c09c47cafec135011322cf8b93ae03a",
+   "sha256": "7db373ce1384dc8c4f9c90ee6511d0f035281192a15024d390a64672e54d4a5d"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 81721,
+   "md5": "197544861952f638766e0452af718323",
+   "sha256": "68e3b896416e730e7d5c43531bda9a59df0f1fa55a647fd5d94ec6396f54fc0c"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 58212,
+   "md5": "256773f2c05f6baf161348bad620bbce",
+   "sha256": "4e6fd83667a16d312d125381fb4c66bc9c17fdfa22368345ba21b239a245217d"
+  }
+ },
+ "seconds": 34.07,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "34.066667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "34.070000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-05-ed95-six-wins-at-frosinone-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-05-ed95-six-wins-at-frosinone-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-05-ed95-six-wins-at-frosinone-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 907389,
+  "md5": "1289a4d51fd6acc5c2b7bafed14b2f22",
+  "sha256": "eb2db6801d33ffced703d52c91d3039e1a55a4dea2cb363f588607c32860faab"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.07
+ },
+ "voice_log_tail": "01-stance: voice 3.33s → beat 3.78s\n02-claim: voice 6.49s → beat 6.79s\n03-our-take: voice 4.10s → beat 4.59s\n04-turn: voice 6.51s → beat 7.0s\n05-fixture: voice 3.90s → beat 4.44s\n06-end: voice 5.97s → beat 6.47s\nPLAN OK build/beats.voiced.json — 6 beats, 33.07s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-05-ed95-six-wins-at-frosinone.mp4 — 33.07s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-05-ed95-six-wins-at-frosinone-thumb-9x16.png, ND-2026-12-05-ed95-six-wins-at-frosinone-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-05-ed95-six-wins-at-frosinone-voiced.mp4 — 34.07s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.3 dBFS\n"
+}

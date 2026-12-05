@@ -1,0 +1,118 @@
+{
+ "n": 95,
+ "date": "2026-12-05",
+ "slug": "six-wins-at-frosinone",
+ "name": "ND-2026-12-05-ed95-six-wins-at-frosinone",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "6",
+   "lines_a": [
+    "MEETINGS.",
+    "SIX INTER WINS."
+   ],
+   "lines_b": [
+    "AT FROSINONE",
+    "TODAY"
+   ],
+   "pill": "REPORTED · BISSECK OUT",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 3.78,
+   "eyebrow": "EDITION NO. 95 · DECEMBER 5",
+   "lines": [
+    "INTER MAKE IT",
+    "SEVEN FROM SEVEN",
+    "AT FROSINONE."
+   ],
+   "vo": "[Inter] make it seven from seven at [Frosinone] today."
+  },
+  {
+   "id": "02-claim",
+   "kind": "item",
+   "duration": 6.79,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · DEC 5",
+   "lines": [
+    "SIX MEETINGS.",
+    "SIX INTER WINS."
+   ],
+   "sub": [
+    "18 GOALS SCORED, ONE CONCEDED",
+    "LIVIO MARINELLI REFEREES"
+   ],
+   "vo": "The club's matchday guide says [Inter] have won all six meetings, eighteen goals scored, one conceded."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 4.59,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "SHORT AT THE BACK.",
+    "STILL NO EXCUSES.",
+    "THREE POINTS."
+   ],
+   "vo": "Even short at the back, anything less than three points is a bad day."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 7.0,
+   "register": "REPORTED",
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT · DEC 5",
+   "lines": [
+    "BUT BISSECK",
+    "JOINS BASTONI",
+    "ON THE SIDELINES"
+   ],
+   "sub": [
+    "ANKLE PROBLEM, SAYS GAZZETTA",
+    "ÇALHANOĞLU OUT TOO"
+   ],
+   "vo": "But [La Gazzetta dello Sport] says [Bisseck] is out with an ankle problem, joining [Bastoni] and [Çalhanoğlu]."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 4.44,
+   "register": "NEUTRAL",
+   "kicker": "TODAY · SERIE A",
+   "lines": [
+    "FROSINONE"
+   ],
+   "sub_top": "AWAY · SAT, DEC 5 · MATCHDAY 14",
+   "big": "12:00 PM ET",
+   "sub": [
+    "18:00 CET",
+    "US TV: PARAMOUNT+"
+   ],
+   "vo": "[Frosinone] away today, at noon Eastern, on Paramount Plus."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 6.47,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Seven from seven today, yes or no? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.07
+ }
+}
