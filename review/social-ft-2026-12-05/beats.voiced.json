@@ -1,0 +1,116 @@
+{
+ "date_iso": "2026-12-05",
+ "slug": "ft",
+ "beats": [
+  {
+   "id": "stance",
+   "kind": "cover",
+   "eyebrow": "EDITION NO. 95 · FULL TIME",
+   "lines": [
+    "INTER'S DEFENSE",
+    "NEARLY",
+    "BURIED THEM"
+   ],
+   "vo": "The [Inter] defense nearly buried them in [Frosinone].",
+   "duration": 3.71
+  },
+  {
+   "id": "result",
+   "kind": "result",
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT MATCH REPORT",
+   "home": "FROSINONE",
+   "away": "INTER",
+   "score_home": 4,
+   "score_away": 4,
+   "inter": "away",
+   "sub": [
+    "INTER · THURAM 9' · ESPOSITO 73'",
+    "LUIS HENRIQUE 90' · ESPOSITO 90+1'"
+   ],
+   "vo": "Full time: [Frosinone] four, [Inter] four. [Marcus Thuram], [Luis Henrique] and [Pio Esposito], twice, scored for [Inter].",
+   "duration": 8.49
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "GREAT FIGHT.",
+    "AWFUL",
+    "FIRST HALF."
+   ],
+   "vo": "Great fight. Awful first half. Four conceded before the break.",
+   "duration": 4.59
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "4-1 DOWN",
+    "AT THE BREAK"
+   ],
+   "sub": [
+    "LEVEL BY THE 91ST MINUTE"
+   ],
+   "vo": "The club's report: four one down at half time, level by the ninety-first minute.",
+   "duration": 5.4
+  },
+  {
+   "id": "fixture",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "kicker": "NEXT",
+   "lines": [
+    "DORTMUND",
+    "V INTER"
+   ],
+   "sub_top": "CHAMPIONS LEAGUE · WED DEC 9",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET"
+   ],
+   "vo": "Next: Borussia Dortmund against [Inter], Wednesday, three P M Eastern, in the Champions League.",
+   "duration": 6.42
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Point gained or two dropped? Tell us at [Nerazzurri] Daily dot com.",
+   "duration": 4.93
+  }
+ ],
+ "thumbnail": {
+  "style": "split",
+  "top": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "4-4 AT",
+    "FROSINONE"
+   ]
+  },
+  "bottom": {
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "DEFENSE",
+    "FAILED"
+   ]
+  }
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.54
+ }
+}
