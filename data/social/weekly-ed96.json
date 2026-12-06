@@ -1,0 +1,14 @@
+{
+ "job": "weekly-ed96",
+ "kind": "weekly",
+ "name": "weekly-ed96",
+ "weekly": {
+  "end": 96
+ },
+ "outputs": {
+  "mp4": "assets/video/weekly-ed96.mp4",
+  "thumb16": "assets/video/weekly-ed96-thumb.png",
+  "post": "data/youtube-weekly-ed96.json"
+ },
+ "qc": {}
+}
