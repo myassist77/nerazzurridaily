@@ -1,0 +1,58 @@
+{
+ "job": "weekly-ed96",
+ "kind": "weekly",
+ "name": "weekly-ed96",
+ "passed": true,
+ "steps": {
+  "weekly": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-06T16:17:53+00:00",
+ "run_id": "47671858035",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47671858035",
+ "files": {
+  "assets/video/weekly-ed96.mp4": {
+   "bytes": 8757594,
+   "md5": "1756660bafd8df22098741390afa6f66",
+   "sha256": "8690f8a10cc4f25c153a6b44e366f4175c2e52471f1616a777c593b77f14ed93"
+  },
+  "assets/video/weekly-ed96-thumb.png": {
+   "bytes": 38046,
+   "md5": "bacfb3ac41f1ad883473d4da5e6aebc6",
+   "sha256": "80f5eedd3f8eb4521af6d9005f3a19f2d696d9fe36710eed04daec334b9fb59e"
+  },
+  "data/youtube-weekly-ed96.json": {
+   "bytes": 2869,
+   "md5": "1c44ddcc65f5f4050d4c6a9848504dc2",
+   "sha256": "5e59f3b8ae9467700e7dff651e8ecc00308323f5823f31dec6ad86883b567ffc"
+  }
+ },
+ "seconds": 240.09,
+ "beats": null,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1920,
+   "height": 1080,
+   "duration": "240.033333"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "240.089333"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/weekly-ed96.mp4",
+  "thumb16": "build/pack/weekly-ed96-thumb.png"
+ },
+ "silent_render": {
+  "bytes": 8757594,
+  "md5": "1756660bafd8df22098741390afa6f66",
+  "sha256": "8690f8a10cc4f25c153a6b44e366f4175c2e52471f1616a777c593b77f14ed93"
+ },
+ "render_log_tail": "{\"title\": \"Inter this week in English: Nov 30 – Dec 6 | Nerazzurri Daily\", \"seconds\": 240.09, \"editions\": [90, 91, 92, 93, 94, 95, 96], \"door\": \"https://www.nerazzurridaily.com/go/yt/?ed=96&v=weekly\"}\n"
+}
