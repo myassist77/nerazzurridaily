@@ -1,0 +1,140 @@
+{
+ "n": 96,
+ "date": "2026-12-06",
+ "slug": "papers-scorecard",
+ "sunday_scorecard": true,
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "1",
+   "lines_a": [
+    "OF 12 PRESS",
+    "REPORTS CONFIRMED"
+   ],
+   "lines_b": [
+    "ELEVEN STILL OPEN"
+   ],
+   "pill": "REPORTED · HERMOSO ON A FREE",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.76,
+   "eyebrow": "EDITION NO. 96 · DECEMBER 6",
+   "lines": [
+    "TWELVE INTER REPORTS.",
+    "ONE CONFIRMED."
+   ],
+   "vo": "The papers printed twelve [Inter] reports this week. One is confirmed."
+  },
+  {
+   "id": "provedel",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 5.76,
+   "kicker": "CONFIRMED · INTER.IT · DEC 1",
+   "lines": [
+    "PROVEDEL IN GOAL",
+    "VS GENOA.",
+    "CONFIRMED."
+   ],
+   "sub": [
+    "SKY SPORT ITALIA, NOV 30: PROVEDEL STAYS",
+    "INTER.IT, DEC 1: HE SAVED A PENALTY"
+   ],
+   "vo": "Sky Sport [Italia] said [Provedel] would stay in goal. He did, and saved a penalty."
+  },
+  {
+   "id": "bonny",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.14,
+   "kicker": "REPORTED · ANSA · DEC 3",
+   "lines": [
+    "BONNY BACK",
+    "IN TRAINING?",
+    "STILL OPEN."
+   ],
+   "sub": [
+    "ANSA AND SKY: TRAINED IN FULL, DEC 3",
+    "THE CLUB HAS NOT SAID"
+   ],
+   "vo": "Sky and [ANSA] say [Bonny] is back in full training. The club has not said."
+  },
+  {
+   "id": "hermoso",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.95,
+   "kicker": "REPORTED · CORRIERE · NOV 29",
+   "lines": [
+    "HERMOSO",
+    "ON A FREE?",
+    "STILL OPEN."
+   ],
+   "sub": [
+    "ROMA DEFENDER, CONTRACT RUNNING OUT",
+    "ROMA WORKING ON A NEW DEAL"
+   ],
+   "vo": "[Corriere dello Sport] says [Inter] are thinking about [Mario Hermoso] on a free. Still open."
+  },
+  {
+   "id": "tally",
+   "kind": "stat",
+   "register": "NEUTRAL",
+   "duration": 4.74,
+   "kicker": "THE WEEK IN REPORTS",
+   "number": 1,
+   "suffix": "/12",
+   "lines": [
+    "PRESS REPORTS",
+    "CONFIRMED"
+   ],
+   "sub": [
+    "ELEVEN STILL OPEN · NONE DENIED",
+    "EDITIONS NO. 90 TO NO. 96"
+   ],
+   "vo": "Twelve reports. One confirmed, eleven still open, none denied."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 3.42,
+   "kicker": "NEXT UP",
+   "lines": [
+    "DORTMUND",
+    "AWAY"
+   ],
+   "sub_top": "WED, DEC 9 · CHAMPIONS LEAGUE · MATCHDAY 6",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "[Inter] visit Dortmund on Wednesday, three Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 5.83,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Which report comes true next? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 35.6
+ }
+}
