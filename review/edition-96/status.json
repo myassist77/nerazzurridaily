@@ -1,0 +1,161 @@
+{
+ "n": 96,
+ "built_at_utc": "2026-12-06T10:48:55+00:00",
+ "run_id": "47640375176",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47640375176",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-96/index.html": "edfb7ae007d8421c519a931676c7ee60",
+  "assets/mast/edition-96.png": "9377825a3ae97e226c5f8e06d631be69",
+  "data/edition-96.json": "242e427ba61bd7b0a5b92a39b7ab2024",
+  "index.html": "fd0806bc1d395f015d569dc374f6b3fa",
+  "subscribe/index.html": "a21ac9e346dfd99d1ac31ce953e962a1",
+  "fixtures/index.html": "9c60d6d15f9ca27f68228d0f731403ad",
+  "feed.xml": "3170048fce38bcad638bd917bb81f1c1",
+  "sitemap.xml": "101295720d3f02527d56454441622eca"
+ },
+ "title": "Esposito rescues Inter from 4–1 down at Frosinone",
+ "date": "2026-12-06",
+ "masthead": {
+  "bytes": 5609,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 96,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 35 words: “GHEDJEMIS 2′ · THURAM 9′ · OYONO 23′ · BOBCEK 30′ · ZERBIN 45+2′ · ESPOSITO 73′ · LUIS HENRIQUE 90′ · ESPOSITO…”"
+  ],
+  "info": {
+   "prose_words": 411,
+   "read_seconds": 104,
+   "avg_sentence_words": 16.1,
+   "flesch_reading_ease": 58.8,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 6"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/classifica",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/rassegna/i-ts-i-rimonta-cancella-disastro-difensivo-akanji-stones-azzardo-1024836",
+    "https://www.fcinternews.it/rassegna/moviola-i-cds-i-errore-rimessa-1-0-rosso-cittadini-1024835",
+    "https://www.fcinternews.it/rassegna/moviola-i-gds-i-rimessa-avanzata-gol-1-0-marinelli-vigila-1024831",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/frosinone-inter-serie-a-2026-27",
+    "https://www.inter.it/en/news/inter-u23-bari-serie-c-2026-27",
+    "https://www.inter.it/en/news/interview-chivu-frosinone-inter-serie-a-2026-27",
+    "https://www.inter.it/en/news/player-interviews-frosinone-inter-serie-a-26-27",
+    "https://www.inter.it/en/news/standings-league-phase-inter-fixtures-champions-league-26-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=96",
+    "https://www.nerazzurridaily.com/go/email/?ed=96&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=96",
+    "https://www.nerazzurridaily.com/go/vote/?ed=96&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=96&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-96/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "51c8e9685216f352b48a53db61c739fa",
+  "chars": 25461,
+  "bytes": 25659
+ }
+}
