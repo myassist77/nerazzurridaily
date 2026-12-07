@@ -1,0 +1,118 @@
+{
+ "n": 97,
+ "date": "2026-12-07",
+ "slug": "most-conceded-twelve-years",
+ "name": "ND-2026-12-07-ed97-most-conceded-twelve-years",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · GAZZETTA",
+   "big": "21",
+   "lines_a": [
+    "GOALS CONCEDED.",
+    "MOST IN 12 YEARS."
+   ],
+   "lines_b": [
+    "GAZZETTA WANTS",
+    "NEW SIGNINGS"
+   ],
+   "pill": "CONFIRMED · 12TH IN EUROPE",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 4.2,
+   "eyebrow": "EDITION NO. 97 · DECEMBER 7",
+   "lines": [
+    "INTER CAN'T DEFEND.",
+    "JANUARY MUST",
+    "FIX IT."
+   ],
+   "vo": "[Inter] can't defend right now, and January has to fix it."
+  },
+  {
+   "id": "02-claim",
+   "kind": "item",
+   "duration": 6.0,
+   "register": "REPORTED",
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT · DEC 7",
+   "lines": [
+    "21 GOALS AGAINST.",
+    "MOST IN",
+    "12 YEARS."
+   ],
+   "sub": [
+    "“SERVE IL MERCATO” — THE TEAM",
+    "NEEDS NEW SIGNINGS"
+   ],
+   "vo": "[La Gazzetta dello Sport] says [Inter] have conceded twenty-one, the most in twelve years."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 4.06,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "TOO MANY GOALS.",
+    "FIX IT",
+    "IN JANUARY."
+   ],
+   "vo": "That is too many goals. The fix has to come in January."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 6.34,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · DEC 6",
+   "lines": [
+    "12TH IN EUROPE.",
+    "NINE POINTS."
+   ],
+   "sub": [
+    "THREE LEAGUE-PHASE GAMES LEFT",
+    "DORTMUND · LIVERPOOL · SLOVAN"
+   ],
+   "vo": "And the club's table has [Inter] twelfth in the Champions League, nine points, three games left."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 4.82,
+   "register": "NEUTRAL",
+   "kicker": "NEXT · CHAMPIONS LEAGUE",
+   "lines": [
+    "DORTMUND"
+   ],
+   "sub_top": "AWAY · WED, DEC 9 · MATCHDAY 6",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET",
+    "US TV: PARAMOUNT+"
+   ],
+   "vo": "[Inter] visit Dortmund on Wednesday, three Eastern, on Paramount Plus."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 6.42,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Who should [Inter] sign in January? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.84
+ }
+}

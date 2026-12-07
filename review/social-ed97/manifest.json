@@ -1,0 +1,128 @@
+{
+ "edition": 97,
+ "date": "2026-12-07",
+ "slug": "most-conceded-twelve-years",
+ "hook": "Inter can't defend. January must fix it.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-97/",
+ "edition_json_sha256": "3b92c4f42c479db950d6e12208d703a2b856e43d5a169f202b85fe4ea2c2e3e9",
+ "brevo": {
+  "campaign_id": 86,
+  "status": "sent",
+  "sent": "2026-12-07T05:58:40-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-07-ed97-most-conceded-twelve-years-voiced.mp4",
+  "seconds": 32.87,
+  "beats": 6,
+  "bytes": 1507548,
+  "md5": "5ec93748de2e5398d0d7ec3062e1803e",
+  "sha256": "b8880f484ca3bf9e952c039b3f90a883cb63f076963fa9a41ee023f040bbeae0",
+  "audio": {
+   "note": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.840000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.84
+  }
+ },
+ "stories": [
+  {
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport (via L'Interista and FCInter1908)",
+   "date": "Dec 7",
+   "story": "Most goals conceded in 12 years (21); 'Serve il mercato'; Josep Martínez expected back in goal"
+  },
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 6",
+   "story": "12th in the Champions League, nine points, three games left"
+  },
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 7",
+   "story": "Chivu press conference in Dortmund Tuesday 1:00 PM ET"
+  },
+  {
+   "register": "REPORTED",
+   "source": "Corriere dello Sport (via FCInterNews)",
+   "date": "Dec 7",
+   "story": "Bisseck assessed before travel; Bastoni and Çalhanoğlu need more time"
+  }
+ ],
+ "youtube_title": "Inter Have Conceded 21 — the Most in 12 Years. Who Do They Sign in January?",
+ "pinned_question": "Who should Inter sign in January to fix the defense? Name one player.",
+ "next_fixture": "Borussia Dortmund (away), Wed, Dec 9, 3:00 PM ET · 21:00 CET · Champions League matchday 6 · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "reddit": true,
+  "facebook": true
+ },
+ "format": "daily six-beat",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/47814153177",
+  "built_at_utc": "2026-12-07T11:53:51+00:00",
+  "seconds": 32.87,
+  "beats": 6,
+  "files": {
+   "assets/video/ed97.mp4": {
+    "bytes": 1363343,
+    "md5": "8fb931c4a2cbcdee19e219a3d56cb050",
+    "sha256": "c1bfde8a5c4defaef2edf34f6d7c56c90e2c9d41a99a48af7d1f26bf9bc9f8b1"
+   },
+   "assets/video/ed97-thumb.png": {
+    "bytes": 68284,
+    "md5": "dfc07bd1f35480e1b28ef6c9f632cc80",
+    "sha256": "09677e6e53b86740ef114afea84fa421f3efb4b80b8de45b38a942070a91bb5c"
+   },
+   "assets/video/ed97-thumb-9x16.png": {
+    "bytes": 95771,
+    "md5": "75257999f5b6f3a42ef48b7bdc15adb2",
+    "sha256": "350f3d5c4167860ce65306970011ab2e0581221c0a88299006a2a1597482e204"
+   },
+   "data/tiktok-ed97.json": {
+    "bytes": 790,
+    "md5": "d0ec84105d8d9dc9d1758d85c201ad9d",
+    "sha256": "545fb364c261c6fbf8a14dfa63e9add9699bd1d5c5ef0556e8b086d40a67b998"
+   },
+   "data/youtube-ed97.json": {
+    "bytes": 1887,
+    "md5": "081ed4bd83c272d6c94ca9078bbfc125",
+    "sha256": "2e43b3652b12226018961ae2da3751bd28d62e3870dbfe9dd1391bf783825b73"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 123523,
+    "md5": "6a20896ecff103e9fd2e5eea2cbeb59f",
+    "sha256": "7c926223c2b4afb90c151883559647687bc0cf9235ccf4046b27cf07315a1309"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 95771,
+    "md5": "75257999f5b6f3a42ef48b7bdc15adb2",
+    "sha256": "350f3d5c4167860ce65306970011ab2e0581221c0a88299006a2a1597482e204"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 68284,
+    "md5": "dfc07bd1f35480e1b28ef6c9f632cc80",
+    "sha256": "09677e6e53b86740ef114afea84fa421f3efb4b80b8de45b38a942070a91bb5c"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.84
+  },
+  "passed": true
+ }
+}
