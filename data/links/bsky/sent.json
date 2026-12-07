@@ -362,5 +362,12 @@
   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n3zcoy7f5w2y",
   "posted_at_utc": "2026-12-06T17:08:56Z",
   "attempts": 1
+ },
+ "ed97-video": {
+  "state": "PUBLISHED",
+  "uri": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n43ehh24cc23",
+  "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n43ehh24cc23",
+  "posted_at_utc": "2026-12-07T12:45:50Z",
+  "attempts": 1
  }
 }
