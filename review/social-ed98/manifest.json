@@ -1,0 +1,128 @@
+{
+ "edition": 98,
+ "date": "2026-12-08",
+ "slug": "augusto-calf-strain",
+ "hook": "Inter lose Augusto. Bisseck must step up.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-98/",
+ "edition_json_sha256": "f7fddcef1ac9a20a3584ad1b19057dd9e0f73d94426e074d4e8bb9b432548061",
+ "brevo": {
+  "campaign_id": 87,
+  "status": "sent",
+  "sent": "2026-12-08T05:58:14-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-08-ed98-augusto-calf-strain-voiced.mp4",
+  "seconds": 32.62,
+  "beats": 6,
+  "bytes": 1517874,
+  "md5": "75e30de2d01a412d26c8958c2874d47c",
+  "sha256": "4a7852a62d8c48886ee2435d335fe08ef2d97c4022180fa804c288f0401a5ff5",
+  "audio": {
+   "note": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.620000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.62
+  }
+ },
+ "stories": [
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 7",
+   "story": "Carlos Augusto: mild strain of the right soleus (calf), no return date"
+  },
+  {
+   "register": "REPORTED",
+   "source": "Corriere dello Sport (via FCInter1908)",
+   "date": "Dec 8",
+   "story": "Inter hope to have Augusto back for the Super Cup v Lazio, Dec 22; Bisseck back in full training"
+  },
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 7",
+   "story": "Dortmund top the Bundesliga; 10th in the Champions League, one point above Inter (12th)"
+  },
+  {
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport (via FCInter1908)",
+   "date": "Dec 8",
+   "story": "Josep Martínez in goal; Bisseck, Akanji, Pavard in defense; Stones on the bench; 3-5-2"
+  }
+ ],
+ "youtube_title": "Inter Lose Carlos Augusto to a Calf Strain Before Dortmund — Who Replaces Him?",
+ "pinned_question": "Who should replace Carlos Augusto in Dortmund? Name one player.",
+ "next_fixture": "Borussia Dortmund (away), Wed, Dec 9, 3:00 PM ET · 21:00 CET · Champions League matchday 6 · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "reddit": false,
+  "facebook": true
+ },
+ "format": "daily six-beat",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48053934435",
+  "built_at_utc": "2026-12-08T11:54:32+00:00",
+  "seconds": 32.62,
+  "beats": 6,
+  "files": {
+   "assets/video/ed98.mp4": {
+    "bytes": 1374554,
+    "md5": "854712f5a6f87563f74db686f3199f49",
+    "sha256": "67bd4081bfc622b7031e3c5da323961be08661ec9f801472299c55fb8173c454"
+   },
+   "assets/video/ed98-thumb.png": {
+    "bytes": 70365,
+    "md5": "722cb37948e6e2ea32e72ffd254a9101",
+    "sha256": "e364f656ffedf9339844fcdfd8b093f11dc14b04a83ec3e68346ec2d9b1e94d9"
+   },
+   "assets/video/ed98-thumb-9x16.png": {
+    "bytes": 97695,
+    "md5": "7906ad602ddc6fedaab3f3c00cff94ef",
+    "sha256": "49969b374e83cf1601fec0bcccdcd50b6b32967f3703f91bf033229b0b898025"
+   },
+   "data/tiktok-ed98.json": {
+    "bytes": 821,
+    "md5": "b33aedbdd97339e93efb85b861f94807",
+    "sha256": "6967cbb018115a2dfd54ec89f3cc4281238241c9221408e620ea0c71bb5472a9"
+   },
+   "data/youtube-ed98.json": {
+    "bytes": 1852,
+    "md5": "7f8431895a5983a2cb4f6adcfe59b1e8",
+    "sha256": "be919dc4156ae8703f265afa64d45025cb74eafe6d55c28ec3c2a109148877d7"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 126431,
+    "md5": "675888449de12eef3331ec609f22d121",
+    "sha256": "7e2c089eb07d7d07ad8c457b4496c7f018e42ee9619995b4db57aede75667d6d"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 97695,
+    "md5": "7906ad602ddc6fedaab3f3c00cff94ef",
+    "sha256": "49969b374e83cf1601fec0bcccdcd50b6b32967f3703f91bf033229b0b898025"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 70365,
+    "md5": "722cb37948e6e2ea32e72ffd254a9101",
+    "sha256": "e364f656ffedf9339844fcdfd8b093f11dc14b04a83ec3e68346ec2d9b1e94d9"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.62
+  },
+  "passed": true
+ }
+}
