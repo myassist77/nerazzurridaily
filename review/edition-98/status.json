@@ -1,0 +1,160 @@
+{
+ "n": 98,
+ "built_at_utc": "2026-12-08T10:45:12+00:00",
+ "run_id": "48042776336",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48042776336",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-98/index.html": "8621e17150143ec5c8685ce474626dee",
+  "assets/mast/edition-98.png": "508b3aaf093ab7e4e1e02c8234b9e349",
+  "data/edition-98.json": "b2f23aee7e3c695b3770689de26cdf76",
+  "index.html": "80ac3021f5186247fd137ef6b974c10a",
+  "subscribe/index.html": "b4a3cf934338c975f175470b543119f6",
+  "fixtures/index.html": "a9618834d55f95cb274d06ef5712d541",
+  "feed.xml": "76745c85b47a597273af761cd6905437",
+  "sitemap.xml": "68067b217186ed53a894b119bfe22977"
+ },
+ "title": "Carlos Augusto injured before Inter visit Dortmund",
+ "date": "2026-12-08",
+ "masthead": {
+  "bytes": 5743,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 98,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 35 words: “GHEDJEMIS 2′ · THURAM 9′ · OYONO 23′ · BOBCEK 30′ · ZERBIN 45+2′ · ESPOSITO 73′ · LUIS HENRIQUE 90′ · ESPOSITO…”"
+  ],
+  "info": {
+   "prose_words": 331,
+   "read_seconds": 83,
+   "avg_sentence_words": 17.0,
+   "flesch_reading_ease": 59.7,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 8"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinter1908.it/news/rassegna-stampa/inter-difesa-bisseck-torna-scelta-bovio/",
+    "https://www.fcinter1908.it/news/rassegna-stampa/inter-rebus-difesa-dortmund-bisseck/",
+    "https://www.fcinternews.it/in-primo-piano/i-gds-i-chivu-cambia-dortmund-3-5-2-1024978",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/borussia-dortmund-inter-opposition-analysis-champions-league-2026-27",
+    "https://www.inter.it/en/news/champions-league-borussia-dortmund-inter-pre-match-schedule-26-27",
+    "https://www.inter.it/en/news/frosinone-inter-serie-a-2026-27",
+    "https://www.inter.it/en/news/injury-condition-carlos-augusto-december-2026",
+    "https://www.inter.it/en/news/standings-league-phase-inter-fixtures-champions-league-26-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=98",
+    "https://www.nerazzurridaily.com/go/email/?ed=98&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=98",
+    "https://www.nerazzurridaily.com/go/vote/?ed=98&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=98&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-98/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "1d778046f26b0e690f80ca29883bd4b3",
+  "chars": 23638,
+  "bytes": 23750
+ }
+}
