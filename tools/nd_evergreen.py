@@ -43,6 +43,7 @@ INJ = re.compile(r"\b(injur\w*|hurt|sidelined|out for|muscle|muscular|strain\w*|
                  r"adductors?|surgery|ligament|fracture\w*|lesione|affaticamento)\b", re.I)
 # An edition item is transfer or contract news when its headline uses one of these words, or its text uses two different ones.
 TRF = re.compile(r"\b(transfers?|sign(?:s|ed|ing|ings)?|renew\w*|contracts?|extensions?|fees?|loan\w*|clauses?|bids?|offers?|agents?)\b", re.I)
+AROUND = re.compile(r'^\s*Around Serie A\b', re.I)   # the edition's optional rival item (h3 starts 'Around Serie A: ')
 FOOT_LINKS = ('<a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; '
               f'<a href="/{WATCH}/">Watch in the US</a>')
 EV_CSS = """
@@ -169,6 +170,7 @@ def injury_items(eds, cap=40):
             if b.get('t') != 'item': continue
             h3 = re.sub(r'<[^>]+>', '', b.get('h3') or ''); body = re.sub(r'<[^>]+>', '', ' '.join(b.get('paras') or []))
             if re.match(r'^.+ \d+\s*[‐-―−-]\s*\d+ .+$', _clean(h3)): continue          # a result line, not news
+            if AROUND.match(_clean(h3)): continue          # an 'Around Serie A' item is about a rival, not Inter (Dec 9, 2026)
             words = {w.lower() for w in INJ.findall(body)}
             if INJ.search(h3) or len(words) >= 2:
                 out.append({'h3': b.get('h3') or '', 'para': (b.get('paras') or [''])[0], 'kicker': b.get('kicker') or '',
@@ -377,6 +379,7 @@ def transfer_items(eds, days=21):
             if b.get('t') != 'item': continue
             h3 = re.sub(r'<[^>]+>', '', b.get('h3') or ''); body = re.sub(r'<[^>]+>', '', ' '.join(b.get('paras') or []))
             if re.match(r'^.+ \d+\s*[‐-―−-]\s*\d+ .+$', _clean(h3)): continue          # a result line, not news
+            if AROUND.match(_clean(h3)): continue          # an 'Around Serie A' item is about a rival, not Inter (Dec 9, 2026)
             if TRF.search(h3) or len({w.lower() for w in TRF.findall(body)}) >= 2:
                 out.append({'h3': b.get('h3') or '', 'paras': b.get('paras') or [], 'kicker': b.get('kicker') or '',
                             'rep': bool(b.get('rep')), 'n': d['n'], 'date': d['date']})

@@ -38,6 +38,23 @@ Forza Inter,
 Nerazzurri Daily Support Team
 nerazzurridaily.com
 
+## D. English-language Inter fan channels and podcasts (added Dec 9, 2026, owner's decision)
+Subject: A swap idea from another Inter fan project
+
+Hi {name},
+
+We make Nerazzurri Daily, a free morning email that translates the Italian press on Inter into English and keeps what the club has confirmed apart from what the papers are only reporting.
+
+{one specific line about a recent video or episode of theirs}
+
+An idea: we feature {name} in our edition, linked, and you mention the newsletter once to your audience. No money either way, and no hard feelings if it is not for you.
+
+Today's edition: https://www.nerazzurridaily.com/
+
+Forza Inter,
+Nerazzurri Daily Support Team
+nerazzurridaily.com
+
 ## C. Follow-up (once, five or more days later, only if they have not written back)
 Subject: Re: {original subject}
 
