@@ -6,7 +6,7 @@ or anything outside its own permissions) adds ONE line here in the same run, the
 Never wait for the Monday memo to raise it. Never write an email address or a person's name here.
 
 Format, one line per blocker, newest at the bottom:
-- [OPEN] YYYY-MM-DD | agent | what is blocked and why | options (A/B/...) | recommendation | escalated: no
+    `[OPEN] YYYY-MM-DD | agent | what is blocked and why | options (A/B/...) | recommendation | escalated: no` (template only; real lines go under "## Lines", each starting "- ")
 
 The escalation task (daily, 6:53 PM ET) sends the owner every [OPEN] line with "escalated: no" as one push
 notification the same day, then changes those lines to "escalated: YYYY-MM-DD". A line still [OPEN] three days
