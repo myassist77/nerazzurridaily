@@ -1,0 +1,117 @@
+{
+ "edition": 99,
+ "date": "2026-12-09",
+ "slug": "esposito-start-dortmund",
+ "hook": "Inter must start Esposito in Dortmund.",
+ "format": "daily six-beat",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-99/",
+ "edition_json_sha256": "9685f46693f29597210097487e84445d01ab8acae307f4e318ec6a4e26aa46b3",
+ "brevo": {
+  "campaign_id": 88,
+  "status": "sent",
+  "sentDate": "2026-12-09T05:57:05-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-09-ed99-esposito-start-dortmund-voiced.mp4",
+  "seconds": 30.9,
+  "beats": 6,
+  "bytes": 1477869,
+  "md5": "4c24289fdb38ba560ba74bb10cf18432",
+  "sha256": "7ac6ecbc736241f6e2d9408e6d3df059bfe830957ecaf335581a93aac2d107b6",
+  "audio": {
+   "desc": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 30.9,
+   "voice": {
+    "engine": "kokoro-v1.0-int8",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "lead": 0.15,
+    "tail": 0.3,
+    "total": 29.88
+   }
+  }
+ },
+ "stories": [
+  {
+   "register": "CONFIRMED",
+   "source": "Serie A result card (edition)",
+   "date": "Matchday 14",
+   "text": "Frosinone 4–4 Inter; Esposito 73′, 90+1′ off the bench"
+  },
+  {
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInter1908",
+   "date": "Dec 9",
+   "text": "Chivu picks strikers before kickoff; Esposito pushing Lautaro and Thuram"
+  }
+ ],
+ "youtube_title": "Inter: start Pio Esposito in Dortmund? Two goals off the bench at Frosinone",
+ "pinned_question": "Who partners Lautaro in Dortmund today?",
+ "next_fixture": "Borussia Dortmund (away) · Wed, Dec 9 · Champions League MD6 · 3:00 PM ET · 21:00 CET · Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "static_fallback_used": false,
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48295341667",
+  "built_at_utc": "2026-12-09T11:52:16+00:00",
+  "seconds": 30.9,
+  "beats": 6,
+  "files": {
+   "assets/video/ed99.mp4": {
+    "bytes": 1329130,
+    "md5": "a1209aa5c2b9781782e5f50c24ed487f",
+    "sha256": "353b1900aa7842311fd03a59ce9de8be283e5f93934ad8f30818f0b7fdedd7d6"
+   },
+   "assets/video/ed99-thumb.png": {
+    "bytes": 55424,
+    "md5": "7cd804dfb8204371529f588d0f71957d",
+    "sha256": "87d1507b2c5eda6298cdbfd2f2dd015e161e8e70f111fdd020ac41cb3f83d16c"
+   },
+   "assets/video/ed99-thumb-9x16.png": {
+    "bytes": 74998,
+    "md5": "73f95339f6481f150e4295f9189b3221",
+    "sha256": "0a57d566d6649a45f4baf4d98a8e66d60077be53099a14ecd2748be4a603d703"
+   },
+   "data/tiktok-ed99.json": {
+    "bytes": 569,
+    "md5": "764efa3bb46e322afedc1ec8b35419ef",
+    "sha256": "0a4a03e31d26975230e055e39c16b9fd192e6d72b3389cf4c5461789c02eb384"
+   },
+   "data/youtube-ed99.json": {
+    "bytes": 1411,
+    "md5": "a6d7935150c2d43b1e83168cc404d5fb",
+    "sha256": "a502e690c3cacfb395ea264d9fe392a660a928bb51b4a4685698ae28a3eb7823"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 122329,
+    "md5": "53c541618892166cbeb40da38fd6b0e5",
+    "sha256": "7db015fdd37067f347e702edcaf62fd530a5770c80f9d371e781823ceefad12e"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 74998,
+    "md5": "73f95339f6481f150e4295f9189b3221",
+    "sha256": "0a57d566d6649a45f4baf4d98a8e66d60077be53099a14ecd2748be4a603d703"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 55424,
+    "md5": "7cd804dfb8204371529f588d0f71957d",
+    "sha256": "87d1507b2c5eda6298cdbfd2f2dd015e161e8e70f111fdd020ac41cb3f83d16c"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 29.88
+  },
+  "passed": true
+ }
+}

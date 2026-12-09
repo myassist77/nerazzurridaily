@@ -1,0 +1,96 @@
+{
+ "job": "ed99",
+ "kind": "daily",
+ "name": "ND-2026-12-09-ed99-esposito-start-dortmund",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-09T11:52:16+00:00",
+ "run_id": "48295341667",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48295341667",
+ "files": {
+  "assets/video/ed99.mp4": {
+   "bytes": 1329130,
+   "md5": "a1209aa5c2b9781782e5f50c24ed487f",
+   "sha256": "353b1900aa7842311fd03a59ce9de8be283e5f93934ad8f30818f0b7fdedd7d6"
+  },
+  "assets/video/ed99-thumb.png": {
+   "bytes": 55424,
+   "md5": "7cd804dfb8204371529f588d0f71957d",
+   "sha256": "87d1507b2c5eda6298cdbfd2f2dd015e161e8e70f111fdd020ac41cb3f83d16c"
+  },
+  "assets/video/ed99-thumb-9x16.png": {
+   "bytes": 74998,
+   "md5": "73f95339f6481f150e4295f9189b3221",
+   "sha256": "0a57d566d6649a45f4baf4d98a8e66d60077be53099a14ecd2748be4a603d703"
+  },
+  "data/tiktok-ed99.json": {
+   "bytes": 569,
+   "md5": "764efa3bb46e322afedc1ec8b35419ef",
+   "sha256": "0a4a03e31d26975230e055e39c16b9fd192e6d72b3389cf4c5461789c02eb384"
+  },
+  "data/youtube-ed99.json": {
+   "bytes": 1411,
+   "md5": "a6d7935150c2d43b1e83168cc404d5fb",
+   "sha256": "a502e690c3cacfb395ea264d9fe392a660a928bb51b4a4685698ae28a3eb7823"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 122329,
+   "md5": "53c541618892166cbeb40da38fd6b0e5",
+   "sha256": "7db015fdd37067f347e702edcaf62fd530a5770c80f9d371e781823ceefad12e"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 74998,
+   "md5": "73f95339f6481f150e4295f9189b3221",
+   "sha256": "0a57d566d6649a45f4baf4d98a8e66d60077be53099a14ecd2748be4a603d703"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 55424,
+   "md5": "7cd804dfb8204371529f588d0f71957d",
+   "sha256": "87d1507b2c5eda6298cdbfd2f2dd015e161e8e70f111fdd020ac41cb3f83d16c"
+  }
+ },
+ "seconds": 30.9,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "30.900000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "30.880000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-09-ed99-esposito-start-dortmund-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-09-ed99-esposito-start-dortmund-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-09-ed99-esposito-start-dortmund-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 864735,
+  "md5": "5b6b874b419a8d4e25d54265a170120c",
+  "sha256": "5ba6063b25fc5f0b4fea00d315c10ebe66555581b1cc04e54c1c7299c600d7e8"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 29.88
+ },
+ "voice_log_tail": "01-stance: voice 3.18s → beat 3.61s\n02-claim: voice 4.59s → beat 5.06s\n03-our-take: voice 2.90s → beat 3.33s\n04-turn: voice 6.61s → beat 7.06s\n05-fixture: voice 4.10s → beat 4.5s\n06-end: voice 5.87s → beat 6.32s\nPLAN OK build/beats.voiced.json — 6 beats, 29.88s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-09-ed99-esposito-start-dortmund.mp4 — 29.90s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-09-ed99-esposito-start-dortmund-thumb-9x16.png, ND-2026-12-09-ed99-esposito-start-dortmund-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-09-ed99-esposito-start-dortmund-voiced.mp4 — 30.90s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.2 dBFS\n"
+}
