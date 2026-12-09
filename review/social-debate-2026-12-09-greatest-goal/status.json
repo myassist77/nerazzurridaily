@@ -1,0 +1,86 @@
+{
+ "job": "debate-2026-12-09-greatest-goal",
+ "kind": "debate",
+ "name": "debate-2026-12-09-greatest-goal",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-09T17:30:16+00:00",
+ "run_id": "48361881444",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48361881444",
+ "files": {
+  "assets/video/debate-2026-12-09-greatest-goal.mp4": {
+   "bytes": 2661471,
+   "md5": "8b4cb70272ec572eed9569e4afbe124f",
+   "sha256": "c7efc0ccad1cadac77ee5d63444c09e8517d1f9b1ce408e11f5af522be33d1d6"
+  },
+  "assets/video/debate-2026-12-09-greatest-goal-thumb.png": {
+   "bytes": 311165,
+   "md5": "04fd9ce12d302fa16ec9e01ac1947158",
+   "sha256": "93e2b477cadaa81ec5d0daad989bd3ee4c20effe8a448b83605675efd96637c1"
+  },
+  "assets/video/debate-2026-12-09-greatest-goal-thumb-9x16.png": {
+   "bytes": 620408,
+   "md5": "88b36bafcba48d869c33a76e3a6881b1",
+   "sha256": "3c85234475f0a428fa75a22e5f6713bd636e23acb2b106b8f166b86c51d61c44"
+  },
+  "data/tiktok-debate-2026-12-09-greatest-goal.json": {
+   "bytes": 971,
+   "md5": "6620e97cdf121ce622ddbe0afad5fa68",
+   "sha256": "844bbba5849aa1625574538caa3b09e26518db86bd535071d38b5578a37dd73d"
+  },
+  "data/youtube-debate-2026-12-09-greatest-goal.json": {
+   "bytes": 2246,
+   "md5": "e61df54e9613f29a29ed811036e56c2b",
+   "sha256": "5b7c2832561316f175dda53913a93e2304186507384a13a292f39f603ffdf83e"
+  },
+  "assets/qc/debate-contact.jpg": {
+   "bytes": 156438,
+   "md5": "9a941885fe219e69eab4650573871105",
+   "sha256": "92112d323495bdfe4cb3e19ec0b0ebcc6d5197ee33b3eb977a85dae2ad63d63b"
+  }
+ },
+ "seconds": 35.23,
+ "beats": 7,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "35.200000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.230000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/debate-2026-12-09-greatest-goal-voiced.mp4",
+  "thumb16": "build/pack/debate-2026-12-09-greatest-goal-thumb-16x9.png",
+  "thumb9": "build/pack/debate-2026-12-09-greatest-goal-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 2074663,
+  "md5": "a648f35b7896b9c4b5852953d63fe8de",
+  "sha256": "40730c0e312300b8ae7f07205cfa19860785ffa4176233d95974190ec56d8262"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.23
+ },
+ "voice_log_tail": "b1: voice 1.98s → beat 2.46s\nb2: voice 2.60s → beat 3.14s\nb3: voice 6.38s → beat 6.81s\nb4: voice 6.46s → beat 6.94s\nb5: voice 3.97s → beat 4.44s\nb6: voice 4.12s → beat 4.46s\nb7: voice 5.50s → beat 5.98s\nPLAN OK build/beats.voiced.json — 7 beats, 34.23s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/debate-2026-12-09-greatest-goal.mp4 — 34.20s, 7 beats, silent (voice is mixed on by nd_voice.py); stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: debate-2026-12-09-greatest-goal-thumb-9x16.png, debate-2026-12-09-greatest-goal-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/debate-2026-12-09-greatest-goal-voiced.mp4 — 35.23s, AAC 48 kHz stereo, I: -16.4 LUFS Peak: -4.1 dBFS\n"
+}

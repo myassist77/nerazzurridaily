@@ -1,0 +1,168 @@
+{
+ "thumbnail": {
+  "lines": [
+   "GREATEST GOAL EVER?"
+  ],
+  "left": {
+   "name": "MILITO",
+   "era": "2010 · the treble goal"
+  },
+  "right": {
+   "name": "STANKOVIĆ",
+   "era": "2011 · from halfway"
+  }
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "kind": "hook",
+   "eyebrow": "THE DEBATE · NO. 12",
+   "lines": [
+    "INTER'S",
+    "GREATEST",
+    "GOAL EVER?"
+   ],
+   "sub": "pick one · fight in the comments",
+   "duration": 2.46,
+   "vo": "The greatest goal in [Inter] history?"
+  },
+  {
+   "id": "b2",
+   "kind": "lineup",
+   "kicker": "THE CONTENDERS · THE NIGHT",
+   "rows": [
+    {
+     "name": "Ronaldo",
+     "era": "Paris · 1998"
+    },
+    {
+     "name": "Recoba",
+     "era": "Brescia · 1997"
+    },
+    {
+     "name": "Milito",
+     "era": "Madrid · 2010"
+    },
+    {
+     "name": "Stanković",
+     "era": "Schalke · 2011"
+    },
+    {
+     "name": "Dimarco",
+     "era": "56 m · 2023"
+    },
+    {
+     "name": "Thuram",
+     "era": "Derby · 2023"
+    }
+   ],
+   "duration": 3.14,
+   "vo": "Six candidates, a debut to a final."
+  },
+  {
+   "id": "b3",
+   "kind": "card",
+   "kicker": "THE CASE · MILITO",
+   "number": 45,
+   "suffix": "",
+   "label": "years of waiting, over",
+   "name": "Diego Milito",
+   "facts": [
+    "May 22, 2010 · Bayern 0–2 Inter",
+    "70': rounds Van Buyten, scores",
+    "The goal that sealed the treble"
+   ],
+   "source": "uefa.com · Wikipedia",
+   "duration": 6.81,
+   "vo": "[Milito], Madrid, minute seventy: he sells the defender, scores, and forty-five years of waiting end."
+  },
+  {
+   "id": "b4",
+   "kind": "card",
+   "kicker": "THE COUNTER · STANKOVIĆ",
+   "number": 25,
+   "suffix": "",
+   "label": "seconds in, from halfway",
+   "name": "Dejan Stanković",
+   "facts": [
+    "Apr 5, 2011 · v Schalke, CL QF",
+    "First time, over Neuer's head",
+    "Puskás nominee · Inter lost 2–5"
+   ],
+   "source": "uefa.com · inter.it",
+   "duration": 6.94,
+   "vo": "The counter: [Stanković], twenty-five seconds in, volleyed from halfway. [Inter] still lost two five."
+  },
+  {
+   "id": "b5",
+   "kind": "versus",
+   "left": {
+    "name": "MILITO",
+    "era": "MADRID · 2010"
+   },
+   "right": {
+    "name": "STANKOVIĆ",
+    "era": "SAN SIRO · 2011"
+   },
+   "rows": [
+    {
+     "label": "Minute",
+     "l": 70,
+     "r": 1,
+     "win": null
+    },
+    {
+     "label": "Conceded that night",
+     "l": 0,
+     "r": 5,
+     "win": "l"
+    },
+    {
+     "label": "Trophies that night",
+     "l": 1,
+     "r": 0,
+     "win": "l"
+    },
+    {
+     "label": "Puskás shortlist",
+     "l": 0,
+     "r": 1,
+     "win": "r"
+    }
+   ],
+   "duration": 4.44,
+   "vo": "[Stanković] wins the beauty contest. [Milito] wins the trophy."
+  },
+  {
+   "id": "b6",
+   "kind": "verdict",
+   "stamp": "OUR PICK",
+   "name": "Milito, 2010",
+   "lines": [
+    "A wonder goal is a clip —",
+    "this one won Europe"
+   ],
+   "duration": 4.46,
+   "vo": "Our pick: [Milito]. A wonder goal is a clip. That one won Europe."
+  },
+  {
+   "id": "b7",
+   "kind": "end",
+   "lines": [
+    "YOUR",
+    "PICK?"
+   ],
+   "ask": "reply in the comments",
+   "duration": 5.98,
+   "vo": "Your pick? Reply below. [Inter] press in English at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.23
+ }
+}
