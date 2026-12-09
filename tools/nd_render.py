@@ -218,6 +218,11 @@ DOORS = {'yt': '/subscribe/', 'tt': '/', 'wa': '/', 'copy': '/', 'x': '/', 'forw
          'bsky': '/', 'th': '/',   # Bluesky and Threads (Nov 14, 2026)
          'vote': '/thanks/'}       # the one-tap reader question in each email (Nov 14, 2026): /go/vote/?ed=N&v=yes|no
 
+# Owner's choice, Dec 9, 2026: for two weeks (Dec 10-23, until midnight ET Dec 24) every social door lands on
+# /subscribe/ whatever its to= says, so signups by source show which channel converts. Ends by itself; delete after.
+SUBSCRIBE_TEST_DOORS = ('yt', 'tt', 'fb', 'bsky', 'th')
+SUBSCRIBE_TEST_JS = '/*subscribe-test Dec 10-23 2026*/if(Date.now()<Date.UTC(2026,11,24,5))to="/subscribe/";'
+
 def door_url(channel, n=None, to=None, variant=None):
     q = []
     if n: q.append(f'ed={n}')
@@ -229,7 +234,7 @@ def render_door(channel):
     default = DOORS[channel]
     desc = 'Inter Milan in English, every morning, in 90 seconds \u2014 what the club has confirmed, kept apart from what the papers are only reporting. Free.'
     pre = ('<script>(function(){var q=new URLSearchParams(location.search),to=q.get("to")||%s,ed=(q.get("ed")||"").replace(/\\D/g,""),v=(q.get("v")||"").replace(/[^a-z0-9-]/gi,"");'
-           'if(!/^\\/(?!\\/)[A-Za-z0-9_\\-./?=&%%]*$/.test(to))to=%s;window.__to=to;'
+           'if(!/^\\/(?!\\/)[A-Za-z0-9_\\-./?=&%%]*$/.test(to))to=%s;' + (SUBSCRIBE_TEST_JS if channel in SUBSCRIBE_TEST_DOORS else '') + 'window.__to=to;'
            'try{history.replaceState(null,"",location.pathname+(ed?"ed"+ed+"/":"")+(v?v+"/":""));}catch(e){}})();</script>\n') % (json.dumps(default), json.dumps(default))
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>Nerazzurri Daily</title><meta name="robots" content="noindex,nofollow">'
