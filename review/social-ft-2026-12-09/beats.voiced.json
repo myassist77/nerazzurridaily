@@ -1,0 +1,127 @@
+{
+ "date_iso": "2026-12-09",
+ "slug": "ft",
+ "beats": [
+  {
+   "id": "stance",
+   "kind": "cover",
+   "eyebrow": "EDITION NO. 99 · FULL TIME",
+   "lines": [
+    "INTER THREW",
+    "IT AWAY IN",
+    "DORTMUND"
+   ],
+   "vo": "[Inter] threw it away in Dortmund.",
+   "duration": 2.67
+  },
+  {
+   "id": "result",
+   "kind": "result",
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT MATCH REPORT",
+   "home": "DORTMUND",
+   "away": "INTER",
+   "score_home": 2,
+   "score_away": 1,
+   "inter": "away",
+   "sub": [
+    "INTER · DIMARCO 44'",
+    "BVB · GUIRASSY 63' PEN · BEIER 90+5'"
+   ],
+   "vo": "Full time: Borussia Dortmund two, [Inter] one. [Federico Dimarco] scored first, then Guirassy from the spot and Beier in stoppage time.",
+   "duration": 9.77
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "AHEAD AT HALF.",
+    "NOTHING",
+    "TO SHOW."
+   ],
+   "vo": "Ahead at half time, and nothing to show for it. That one hurts.",
+   "duration": 4.03
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "BEIER",
+    "AT 90+5'"
+   ],
+   "sub": [
+    "THE WINNER, DEEP IN STOPPAGE TIME"
+   ],
+   "vo": "The club's report: Beier won it in the ninety-fifth minute.",
+   "duration": 3.95
+  },
+  {
+   "id": "fixture",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "kicker": "NEXT",
+   "lines": [
+    "INTER",
+    "V TORINO"
+   ],
+   "sub_top": "SERIE A · SUN DEC 13",
+   "big": "9:00 AM ET",
+   "sub": [
+    "15:00 CET"
+   ],
+   "vo": "Next: [Inter] against [Torino], Sunday, nine A M Eastern, at [San Siro], in [Serie A].",
+   "duration": 6.02
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Did [Chivu] get the second half wrong? Tell us at [Nerazzurri] Daily dot com.",
+   "duration": 5.16
+  }
+ ],
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "2-1",
+   "lines_a": [
+    "BEATEN"
+   ],
+   "lines_b": [
+    "AT 90+5'"
+   ]
+  },
+  "top": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "2-1 AT",
+    "DORTMUND"
+   ]
+  },
+  "bottom": {
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "LEAD",
+    "THROWN AWAY"
+   ]
+  }
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.6
+ }
+}
