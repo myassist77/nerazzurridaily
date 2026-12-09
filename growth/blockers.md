@@ -1,0 +1,21 @@
+# Blockers
+
+Added Dec 9, 2026 (owner's choice C). Any agent that cannot finish something because it needs the owner
+(a decision, money, a sign-in, a password) or a chat session (a change to a scheduled task's prompt, a workflow,
+or anything outside its own permissions) adds ONE line here in the same run, then carries on with what it can do.
+Never wait for the Monday memo to raise it. Never write an email address or a person's name here.
+
+Format, one line per blocker, newest at the bottom:
+- [OPEN] YYYY-MM-DD | agent | what is blocked and why | options (A/B/...) | recommendation | escalated: no
+
+The escalation task (daily, 6:53 PM ET) sends the owner every [OPEN] line with "escalated: no" as one push
+notification the same day, then changes those lines to "escalated: YYYY-MM-DD". A line still [OPEN] three days
+after it was escalated is sent again once, marked "escalated again". Only a chat session, after the owner's answer,
+changes [OPEN] to [DONE YYYY-MM-DD] or [DROPPED YYYY-MM-DD], with one word on what was decided.
+
+## Lines
+- [DONE 2026-12-09] 2026-11-23 | Conversion | signup test inside a phone browser | - | - | done in chat: the form works on a phone-size screen with a mobile user agent and the confirm email lands in Gmail Updates; no fix needed
+- [DONE 2026-12-09] 2026-11-23 | Conversion | one reminder to unconfirmed addresses | - | - | done in chat: daily 10:23 AM ET reminder task resends the confirm email once, 24-72 hours after the first
+- [DONE 2026-12-09] 2026-12-03 | Search | sitemap marked ~29 pages changed every day | - | - | done in chat: lastmod now moves only when a page's content moves (data/sitemap-state.json)
+- [OPEN] 2026-11-23 | Conversion | the paid Facebook ad points at the home page through the Page's link; no agent can read or change the ad (Meta Ads is not connected) | A: owner sets the ad's website URL to https://www.nerazzurridaily.com/go/fb/?v=ad&to=/subscribe/ or pauses it; B: connect Meta Ads to Composio so an agent can read spend and change the URL | B | escalated: 2026-12-09
+- [OPEN] 2026-11-16 | Scorekeeper | the Monday numbers task counts the owner's own browsing and Facebook's link fetcher as real visits; fixing it is a prompt change | A: chat session edits the Monday prompt; B: leave it and read visits as an upper limit | A | escalated: 2026-12-09

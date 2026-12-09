@@ -155,7 +155,7 @@ jobs:
           git add "review/edition-$N/status.json"
           if [ "$PASSED" = "true" ] && [ "$PUBLISH" = "true" ]; then
             TITLE=$(python3 -c "import json;print(json.load(open('data/edition-$N.json',encoding='utf-8'))['title'])")
-            git add "p/edition-$N/index.html" "assets/mast/edition-$NN.png" "data/edition-$N.json" index.html subscribe/index.html fixtures/index.html feed.xml sitemap.xml "review/edition-$N/"
+            git add "p/edition-$N/index.html" "assets/mast/edition-$NN.png" "data/edition-$N.json" index.html subscribe/index.html fixtures/index.html feed.xml sitemap.xml data/sitemap-state.json "review/edition-$N/"
             # evergreen search pages (tools/nd_evergreen.py, Nov 14, 2026): added only when the build wrote them
             for f in results/index.html injuries/index.html how-to-watch-inter-milan-in-the-usa/index.html; do if [ -f "$f" ]; then git add "$f"; fi; done
             # one page per match (tools/nd_evergreen.py build_matches, Nov 14, 2026): the whole folder, when the build wrote it

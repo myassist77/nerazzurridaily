@@ -4,7 +4,7 @@
   python3 tools/nd_render.py --index                        -> index.html, subscribe/index.html, fixtures/index.html, feed.xml, sitemap.xml, go/<channel>/index.html (from data/*.json + data/legacy.json + data/season-2026-27.json)
 Run from the repo root. The masthead must already exist at assets/mast/edition-NN.png.
 """
-import sys, os, re, json, html, glob, datetime
+import sys, os, re, json, html, glob, datetime, hashlib
 
 SITE = "https://www.nerazzurridaily.com"
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
@@ -812,8 +812,42 @@ def build_index():
         os.makedirs(f'go/{ch}', exist_ok=True); open(f'go/{ch}/index.html', 'w', encoding='utf-8').write(render_door(ch))
     os.makedirs('thanks', exist_ok=True); open('thanks/index.html', 'w', encoding='utf-8').write(render_thanks())
     urls = [(f'{SITE}/', eds[0][1]), (f'{SITE}/subscribe/', eds[0][1]), (f'{SITE}/fixtures/', eds[0][1])] + [(f'{SITE}/{p}/', eds[0][1]) for p in extra] + [(f'{SITE}/p/edition-{n}/', dt) for n, dt, _ in eds]
+    urls = honest_lastmod(urls, eds[0][1])
     open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{dt}</lastmod></url>\n' for u, dt in urls) + '</urlset>\n')
     return len(eds)
+
+# Honest sitemap dates (Dec 9, 2026). Before this, every non-edition page carried today's date every morning,
+# so Google was told ~29 pages changed daily and stopped trusting the dates (no fetch since Nov 24).
+# Now a page's <lastmod> moves only when its content moves. Stamps that change every morning without the page
+# changing (the JSON-LD block, "last updated <weekday>, <date>", "N editions") are ignored when comparing.
+SITEMAP_STATE = 'data/sitemap-state.json'
+_VOLATILE = [re.compile(r'<script type="application/ld\+json">.*?</script>', re.S),
+             re.compile(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), [A-Z][a-z]+ \d{1,2}, \d{4}'),
+             re.compile(r'\b\d+ editions\b')]
+
+def _page_file(u):
+    path = u[len(SITE):].strip('/')
+    return (path + '/index.html') if path else 'index.html'
+
+def honest_lastmod(urls, today):
+    try: state = json.load(open(SITEMAP_STATE, encoding='utf-8'))
+    except (OSError, ValueError): state = {}
+    out = []
+    for u, dt in urls:
+        if '/p/edition-' in u or u == f'{SITE}/':
+            out.append((u, dt)); continue        # editions keep their own date; the home page really changes daily
+        try: txt = open(_page_file(u), encoding='utf-8').read()
+        except OSError: out.append((u, dt)); continue
+        for rx in _VOLATILE: txt = rx.sub('', txt)
+        h = hashlib.sha256(txt.encode('utf-8')).hexdigest()[:16]
+        old = state.get(u)
+        if not old or old.get('h') != h: state[u] = {'h': h, 'd': today}
+        out.append((u, state[u]['d']))
+    try:
+        os.makedirs('data', exist_ok=True)
+        json.dump(state, open(SITEMAP_STATE, 'w', encoding='utf-8'), indent=1, sort_keys=True)
+    except OSError as e: print('sitemap state not saved:', e)
+    return out
 
 if __name__ == '__main__':
     if '--index' in sys.argv: print('index + subscribe + fixtures + feed + sitemap:', build_index(), 'editions'); sys.exit()
