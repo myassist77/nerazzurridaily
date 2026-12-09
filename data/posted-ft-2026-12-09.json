@@ -6,11 +6,15 @@
  "tiktok": {
   "post_id": "cmxgp4btz0adjqt06u37b0ts0",
   "posted_at_utc": "2026-12-09T22:24:40Z",
-  "state": "SUBMITTED"
+  "state": "PUBLISHED"
  },
  "youtube": {
   "post_id": "cmxgp4kej0adkqt064hzb1rzk",
   "posted_at_utc": "2026-12-09T22:25:00Z",
-  "state": "SUBMITTED"
- }
+  "state": "PUBLISHED",
+  "video_id": null,
+  "privacy_status": null,
+  "note": "YouTube Data API quota exceeded at 22:28 UTC; video id not read"
+ },
+ "verified_at_utc": "2026-12-09T22:28:00Z"
 }
