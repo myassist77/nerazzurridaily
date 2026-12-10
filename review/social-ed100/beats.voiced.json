@@ -1,0 +1,119 @@
+{
+ "n": 100,
+ "date": "2026-12-10",
+ "slug": "dortmund-95th-minute",
+ "name": "ND-2026-12-10-ed100-dortmund-95th-minute",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "95",
+   "lines_a": [
+    "THE MINUTE INTER",
+    "LOST DORTMUND."
+   ],
+   "lines_b": [
+    "LED AT HALFTIME.",
+    "DORTMUND 2–1 INTER"
+   ],
+   "pill": "REPORTED · ZIELINSKI, THURAM TESTS",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 4.48,
+   "eyebrow": "EDITION NO. 100 · DECEMBER 10",
+   "lines": [
+    "INTER DESERVED",
+    "MORE IN",
+    "DORTMUND."
+   ],
+   "vo": "[Inter] deserved more in Dortmund than a ninety-fifth-minute defeat."
+  },
+  {
+   "id": "02-claim",
+   "kind": "result",
+   "duration": 5.95,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · DEC 9",
+   "home": "DORTMUND",
+   "away": "INTER",
+   "score_home": 2,
+   "score_away": 1,
+   "inter": "away",
+   "sub": [
+    "DIMARCO 44′ · GUIRASSY 63′ (PEN)",
+    "BEIER 90+5′"
+   ],
+   "vo": "The club confirms it: [Dimarco] scored, then Dortmund won two-one in the ninety-fifth minute."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 3.97,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "LED AT",
+    "HALFTIME.",
+    "LOST AT 90+5."
+   ],
+   "vo": "Leading at halftime and losing at the death. That one hurts."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 6.62,
+   "register": "REPORTED",
+   "kicker": "REPORTED · SPORT MEDIASET · GAZZETTA · DEC 9",
+   "lines": [
+    "ZIELINSKI AND",
+    "THURAM FACE",
+    "TESTS."
+   ],
+   "sub": [
+    "ZIELINSKI: LEFT FOOT · THURAM: THIGH",
+    "TORINO ON SUNDAY"
+   ],
+   "vo": "[Sport Mediaset] says [Zielinski] needs tests on his foot, and [Gazzetta] says [Thuram] felt his thigh."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 4.7,
+   "register": "NEUTRAL",
+   "kicker": "NEXT · SERIE A",
+   "lines": [
+    "TORINO"
+   ],
+   "sub_top": "HOME · SUN, DEC 13 · MATCHDAY 15",
+   "big": "9:00 AM ET",
+   "sub": [
+    "15:00 CET",
+    "US TV: PARAMOUNT+"
+   ],
+   "vo": "[Inter] host [Torino] on Sunday, nine Eastern, on Paramount Plus."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 6.91,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Was that Dortmund penalty really a penalty? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 32.63
+ }
+}

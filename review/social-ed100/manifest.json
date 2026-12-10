@@ -1,0 +1,117 @@
+{
+ "edition": 100,
+ "date": "2026-12-10",
+ "slug": "dortmund-95th-minute",
+ "hook": "Inter deserved more in Dortmund.",
+ "format": "daily six-beat",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-100/",
+ "edition_json_sha256": "66091a28f191abf93d9d4a63442f054482812eab254f43e8bcb66b9eb7e83c5e",
+ "brevo": {
+  "campaign_id": 89,
+  "status": "sent",
+  "sentDate": "2026-12-10T06:00:51.000-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-10-ed100-dortmund-95th-minute-voiced.mp4",
+  "seconds": 33.6,
+  "beats": 6,
+  "bytes": 1502736,
+  "md5": "b1f48021460fb2ea11f1909931cb5af1",
+  "sha256": "3e32070b6324777360c5d075e1cc71689ddfbf9bbb6ec1dd62d851720cefce0d",
+  "audio": {
+   "desc": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 33.63,
+   "voice": {
+    "engine": "kokoro-v1.0-int8",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "lead": 0.15,
+    "tail": 0.3,
+    "total": 32.63
+   }
+  }
+ },
+ "stories": [
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 9",
+   "text": "Borussia Dortmund 2–1 Inter, CL MD6; Dimarco 44′, Guirassy 63′ pen, Beier 90+5′"
+  },
+  {
+   "register": "REPORTED",
+   "source": "Sport Mediaset; Gazzetta dello Sport via Football Italia",
+   "date": "Dec 9",
+   "text": "Zielinski (left foot) and Thuram (thigh) face tests before Torino"
+  }
+ ],
+ "youtube_title": "Inter led at halftime and lost in the 95th. Did they deserve more?",
+ "pinned_question": "Was that Dortmund penalty really a penalty? Yes or no.",
+ "next_fixture": "Torino (home) · Sun, Dec 13 · Serie A MD15 · 9:00 AM ET · 15:00 CET · Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "static_fallback_used": false,
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48539540023",
+  "built_at_utc": "2026-12-10T11:53:03+00:00",
+  "seconds": 33.63,
+  "beats": 6,
+  "files": {
+   "assets/video/ed100.mp4": {
+    "bytes": 1360964,
+    "md5": "84344a21d65e90e0f3514095ff9ea45d",
+    "sha256": "00a82e623ab088864ca6a5f3525c527e1363fac58c75776fab90f96e8f83575b"
+   },
+   "assets/video/ed100-thumb.png": {
+    "bytes": 59288,
+    "md5": "fe8f11e84fea867abf43ea1fb685f810",
+    "sha256": "028eea7a8f90cab49648b391ed017a0407466e2480c44e7498b94aaeb33c10cb"
+   },
+   "assets/video/ed100-thumb-9x16.png": {
+    "bytes": 84714,
+    "md5": "3e06607eeb4cb2d49630862d7537d295",
+    "sha256": "e9d0b08282b7c6abdc992a7c5872fd27d0ccbed5e60f73a0d2e37c6867facea8"
+   },
+   "data/tiktok-ed100.json": {
+    "bytes": 544,
+    "md5": "8018e5e107bf4323797234ca8c1e9a9e",
+    "sha256": "53e6c7358f31ffacc3561addee9b0e70ba9e4382136ed9b1d3edb96e921118d3"
+   },
+   "data/youtube-ed100.json": {
+    "bytes": 1423,
+    "md5": "4884d684ba5a5aece7f99a0eec00a8b0",
+    "sha256": "4fb13d6c3c64aa8822f8de03b5a5d30280586ce073dc36a5ae14c13247b4e5b3"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 114704,
+    "md5": "a2893164c60a702a07ec7f236e85e371",
+    "sha256": "a51b5a9b31a7ed5aa80acb5918ae16b519e21a62acdb181ee0f5528ca4229f2c"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 84714,
+    "md5": "3e06607eeb4cb2d49630862d7537d295",
+    "sha256": "e9d0b08282b7c6abdc992a7c5872fd27d0ccbed5e60f73a0d2e37c6867facea8"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 59288,
+    "md5": "fe8f11e84fea867abf43ea1fb685f810",
+    "sha256": "028eea7a8f90cab49648b391ed017a0407466e2480c44e7498b94aaeb33c10cb"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.63
+  },
+  "passed": true
+ }
+}
