@@ -1,0 +1,96 @@
+{
+ "job": "ed101",
+ "kind": "daily",
+ "name": "ND-2026-12-11-ed101-thuram-out-torino",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-11T11:52:07+00:00",
+ "run_id": "48776694675",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48776694675",
+ "files": {
+  "assets/video/ed101.mp4": {
+   "bytes": 1370608,
+   "md5": "21435e35e66a585636302e07d7946e19",
+   "sha256": "0166033e08af06b16c7c656094efb697a8520f0feb044e64f86f71f2e4cc228c"
+  },
+  "assets/video/ed101-thumb.png": {
+   "bytes": 61299,
+   "md5": "5fd836e83fe17c9a9a93ffb406d3e311",
+   "sha256": "0befa2595fb4365f3b6a4a0e1cc57a5c618b671dd08f74aa3403b412f7f4b010"
+  },
+  "assets/video/ed101-thumb-9x16.png": {
+   "bytes": 87412,
+   "md5": "a5623b884d5348eba29a46aca847821d",
+   "sha256": "248b96b04a0fd25e78c350237abaaf6692585eccc6097debb99ea4c0911c59c5"
+  },
+  "data/tiktok-ed101.json": {
+   "bytes": 465,
+   "md5": "1326505de79f98567dde88399ac294a5",
+   "sha256": "20a3e24df01dfad81885f4fdd4898562436f5469e7a1068a22d14ce3c078f5a6"
+  },
+  "data/youtube-ed101.json": {
+   "bytes": 1595,
+   "md5": "85a9965042bb9b623cff20823fc79773",
+   "sha256": "dc617e70e1ff4f8390ad8a61307c807d80070b4f6262ab5fd93cd8fd2fd8b938"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 122337,
+   "md5": "e86cfcc3a26eb958de73a3e5410bbc94",
+   "sha256": "0fa6795341f0f898e32991e49a79b1ec310a6808adb6e3784d7053faf0b8a70a"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 87412,
+   "md5": "a5623b884d5348eba29a46aca847821d",
+   "sha256": "248b96b04a0fd25e78c350237abaaf6692585eccc6097debb99ea4c0911c59c5"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 61299,
+   "md5": "5fd836e83fe17c9a9a93ffb406d3e311",
+   "sha256": "0befa2595fb4365f3b6a4a0e1cc57a5c618b671dd08f74aa3403b412f7f4b010"
+  }
+ },
+ "seconds": 34.9,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "34.900000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "34.900000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-11-ed101-thuram-out-torino-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-11-ed101-thuram-out-torino-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-11-ed101-thuram-out-torino-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 841201,
+  "md5": "5ea4879bd044ec3b176384ed3929a684",
+  "sha256": "5a38672b4056ea88679a61339483614391b20adc7ce71385707e36937c371f2b"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.9
+ },
+ "voice_log_tail": "01-stance: voice 4.54s → beat 4.99s\n02-claim: voice 6.61s → beat 7.04s\n03-our-take: voice 4.57s → beat 5.02s\n04-turn: voice 5.23s → beat 5.68s\n05-fixture: voice 4.27s → beat 4.7s\n06-end: voice 5.89s → beat 6.47s\nPLAN OK build/beats.voiced.json — 6 beats, 33.9s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-11-ed101-thuram-out-torino.mp4 — 33.90s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-11-ed101-thuram-out-torino-thumb-9x16.png, ND-2026-12-11-ed101-thuram-out-torino-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-11-ed101-thuram-out-torino-voiced.mp4 — 34.90s, AAC 48 kHz stereo, I: -16.4 LUFS Peak: -3.8 dBFS\n"
+}

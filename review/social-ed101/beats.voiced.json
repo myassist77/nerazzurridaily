@@ -1,0 +1,118 @@
+{
+ "n": 101,
+ "date": "2026-12-11",
+ "slug": "thuram-out-torino",
+ "name": "ND-2026-12-11-ed101-thuram-out-torino",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · SKY SPORT ITALIA",
+   "big": "12",
+   "lines_a": [
+    "WINS IN 14 STARTS",
+    "TOGETHER."
+   ],
+   "lines_b": [
+    "PIO + LAUTARO.",
+    "NO THURAM SUNDAY."
+   ],
+   "pill": "CONFIRMED · TORINO: NO WIN IN FIVE",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 4.99,
+   "eyebrow": "EDITION NO. 101 · DECEMBER 11",
+   "lines": [
+    "INTER BEAT",
+    "TORINO EVEN",
+    "WITHOUT THURAM."
+   ],
+   "vo": "[Inter] beat [Torino] on Sunday, even without [Thuram]. I'm calling it now."
+  },
+  {
+   "id": "02-claim",
+   "kind": "item",
+   "duration": 7.04,
+   "register": "REPORTED",
+   "kicker": "REPORTED · SKY SPORT ITALIA · DEC 11",
+   "lines": [
+    "THURAM AND",
+    "ZIELINSKI OUT",
+    "FOR TORINO."
+   ],
+   "sub": [
+    "PIO ESPOSITO EXPECTED WITH LAUTARO",
+    "12 WINS IN 14 STARTS TOGETHER"
+   ],
+   "vo": "[Sky Sport Italia] says [Thuram] and [Zielinski] both miss [Torino], and expects [Pio Esposito] up front."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 5.02,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "PIO AND",
+    "LAUTARO",
+    "CAN DO THIS."
+   ],
+   "vo": "Twelve wins in fourteen starts together. Give [Pio] and [Lautaro] the keys."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 5.68,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · DEC 10",
+   "lines": [
+    "TORINO HAVE",
+    "NOT WON",
+    "IN FIVE."
+   ],
+   "sub": [
+    "13TH · 15 POINTS FROM 14 GAMES"
+   ],
+   "vo": "The club's own preview: [Torino] arrive thirteenth, without a win in five league games."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 4.7,
+   "register": "NEUTRAL",
+   "kicker": "NEXT · SERIE A",
+   "lines": [
+    "TORINO"
+   ],
+   "sub_top": "HOME · SUN, DEC 13 · MATCHDAY 15",
+   "big": "9:00 AM ET",
+   "sub": [
+    "15:00 CET",
+    "US TV: PARAMOUNT+"
+   ],
+   "vo": "[Inter] host [Torino] on Sunday, nine Eastern, on Paramount Plus."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 6.47,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Who should partner [Lautaro] on Sunday? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.9
+ }
+}

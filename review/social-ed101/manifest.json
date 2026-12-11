@@ -1,0 +1,117 @@
+{
+ "edition": 101,
+ "date": "2026-12-11",
+ "slug": "thuram-out-torino",
+ "hook": "Inter beat Torino even without Thuram.",
+ "format": "daily six-beat",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-101/",
+ "edition_json_sha256": "97fa8c9642a75fe014bc66285a84b19ca1e43a9125e75cfc20ae302059ef3284",
+ "brevo": {
+  "campaign_id": 90,
+  "status": "sent",
+  "sentDate": "2026-12-11T05:58:28.000-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-11-ed101-thuram-out-torino-voiced.mp4",
+  "seconds": 34.9,
+  "beats": 6,
+  "bytes": 1496247,
+  "md5": "d06b9a6cba617c821a247f16461faf5b",
+  "sha256": "4d345ffc3510d91561d9c237004e38ff670ad1b9e4d1e9d0b129bcf7a3d4683b",
+  "audio": {
+   "desc": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 34.9,
+   "voice": {
+    "engine": "kokoro-v1.0-int8",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "lead": 0.15,
+    "tail": 0.3,
+    "total": 33.9
+   }
+  }
+ },
+ "stories": [
+  {
+   "register": "REPORTED",
+   "source": "Sky Sport Italia",
+   "date": "Dec 11",
+   "text": "Thuram and Zielinski out for Torino; Pio Esposito expected with Lautaro (12 wins in 14 starts together)"
+  },
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 10",
+   "text": "Torino 13th, 15 points from 14 games, no win in last five league games"
+  }
+ ],
+ "youtube_title": "Sky says no Thuram for Torino. Can Inter win anyway?",
+ "pinned_question": "Who should partner Lautaro against Torino? Name one striker.",
+ "next_fixture": "Torino (home) · Sun, Dec 13 · Serie A MD15 · 9:00 AM ET · 15:00 CET · Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "static_fallback_used": false,
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48776694675",
+  "built_at_utc": "2026-12-11T11:52:07+00:00",
+  "seconds": 34.9,
+  "beats": 6,
+  "files": {
+   "assets/video/ed101.mp4": {
+    "bytes": 1370608,
+    "md5": "21435e35e66a585636302e07d7946e19",
+    "sha256": "0166033e08af06b16c7c656094efb697a8520f0feb044e64f86f71f2e4cc228c"
+   },
+   "assets/video/ed101-thumb.png": {
+    "bytes": 61299,
+    "md5": "5fd836e83fe17c9a9a93ffb406d3e311",
+    "sha256": "0befa2595fb4365f3b6a4a0e1cc57a5c618b671dd08f74aa3403b412f7f4b010"
+   },
+   "assets/video/ed101-thumb-9x16.png": {
+    "bytes": 87412,
+    "md5": "a5623b884d5348eba29a46aca847821d",
+    "sha256": "248b96b04a0fd25e78c350237abaaf6692585eccc6097debb99ea4c0911c59c5"
+   },
+   "data/tiktok-ed101.json": {
+    "bytes": 465,
+    "md5": "1326505de79f98567dde88399ac294a5",
+    "sha256": "20a3e24df01dfad81885f4fdd4898562436f5469e7a1068a22d14ce3c078f5a6"
+   },
+   "data/youtube-ed101.json": {
+    "bytes": 1595,
+    "md5": "85a9965042bb9b623cff20823fc79773",
+    "sha256": "dc617e70e1ff4f8390ad8a61307c807d80070b4f6262ab5fd93cd8fd2fd8b938"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 122337,
+    "md5": "e86cfcc3a26eb958de73a3e5410bbc94",
+    "sha256": "0fa6795341f0f898e32991e49a79b1ec310a6808adb6e3784d7053faf0b8a70a"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 87412,
+    "md5": "a5623b884d5348eba29a46aca847821d",
+    "sha256": "248b96b04a0fd25e78c350237abaaf6692585eccc6097debb99ea4c0911c59c5"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 61299,
+    "md5": "5fd836e83fe17c9a9a93ffb406d3e311",
+    "sha256": "0befa2595fb4365f3b6a4a0e1cc57a5c618b671dd08f74aa3403b412f7f4b010"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.9
+  },
+  "passed": true
+ }
+}
