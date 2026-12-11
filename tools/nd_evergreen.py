@@ -363,7 +363,24 @@ def render_injuries(R, count, first_iso):
               'so the page can miss one or include a near miss.</p>')
     lede = (f'What the club has confirmed and what the papers are only reporting about Inter injuries, newest first. '
             f'{len(items)} items from the editions, last updated {R.longdate(latest["date"])}.')
-    return _page(R, 'injuries', title, desc, 'Inter Milan injury news.', lede, first, rest, count,
+    h1 = 'Inter Milan injury news.'
+    try:   # growth build, Dec 11, 2026: the list by player and the suspensions, above the dated log; any failure keeps the log as it was
+        import sys
+        import nd_growth_injuries as G
+        sq = G.squad(eds); by = G.by_player(items, eds, sq) if len(sq) >= G.MIN_SQUAD else {}
+        if by:
+            top = G.players_html(sys.modules[__name__], R, by); susp = G.suspensions_html(sys.modules[__name__], R, G.suspensions(sys.modules[__name__], eds, sq))
+            day = datetime.date.fromisoformat(latest['date']); upd = f'{MONTH3[day.month - 1]} {day.day}'
+            title = f'Inter Milan injuries and suspensions: list by player, updated {upd}'
+            desc = (f'Inter Milan injuries and suspensions by player, updated {upd}: {G.newest_names(by, items, sq)}. '
+                    'Each item with its source and date.')
+            h1 = 'Inter Milan injuries and suspensions.'
+            lede = (f'Injuries by player and suspensions for Inter’s men’s team, then the full dated log: what the club has confirmed and what the papers '
+                    f'are only reporting. Built from the editions, last updated {R.longdate(latest["date"])}.')
+            first, rest = top, susp + _sec(R, 'The dated log', f'{len(items)} ITEMS · NEWEST FIRST') + first.split('</div>', 1)[1] + rest.replace(_sec(R, 'Earlier', 'NEWEST FIRST'), '', 1)
+    except Exception as e:
+        print(f'nd_evergreen: /injuries/ by player skipped, dated log kept — {e!r}')
+    return _page(R, 'injuries', title, desc, h1, lede, first, rest, count,
                  'Injury news, sorted, every morning', 'Free · one email a morning, confirmed kept apart from reported · unsubscribe any time',
                  [_webpage(R, 'injuries', title, desc, latest['date'])])
 
