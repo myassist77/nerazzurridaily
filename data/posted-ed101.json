@@ -5,17 +5,19 @@
   "tiktok": {
     "post_id": "cmxiywmia03h6no07us05mqwl",
     "posted_at_utc": "2026-12-11T12:33:55Z",
-    "state": "SUBMITTED",
-    "url": null
+    "state": "ERROR",
+    "url": null,
+    "error": "Postiz state ERROR; Postiz returned no error text (error: null)"
   },
   "youtube": {
     "post_id": "cmxiywmi903h5no07a6oj1ppe",
     "posted_at_utc": "2026-12-11T12:33:55Z",
-    "state": "SUBMITTED",
+    "state": "ERROR",
     "video_id": null,
     "url": null,
     "privacy": null,
-    "comment": null
+    "comment": "not visible",
+    "error": "Postiz state ERROR; Postiz returned no error text (error: null)"
   },
-  "updated_at_utc": "2026-12-11T12:34:30Z"
+  "updated_at_utc": "2026-12-11T12:41:00Z"
 }
