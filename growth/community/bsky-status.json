@@ -1,10 +1,10 @@
 {
  "waiting_for_password": false,
  "error": null,
- "last_change_utc": "2026-12-10T16:25:58Z",
+ "last_change_utc": "2026-12-11T11:07:18Z",
  "selftest_ok": true,
  "selftest_utc": "2026-11-15T01:53:11Z",
- "waiting": 0,
+ "waiting": 1,
  "answered_total": 1,
  "last_refused": [],
  "flagged": 0
