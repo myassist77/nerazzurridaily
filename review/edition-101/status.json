@@ -1,0 +1,158 @@
+{
+ "n": 101,
+ "built_at_utc": "2026-12-11T10:44:38+00:00",
+ "run_id": "48766366136",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48766366136",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-101/index.html": "c912c50473a0f18ae5998d66706b5a0f",
+  "assets/mast/edition-101.png": "0ab66eed41769b7ee9f415708c2e032d",
+  "data/edition-101.json": "9a474676bb9e3a814de34b5aa35970f1",
+  "index.html": "1eca3bbb80b415efa9cfb076d2e27741",
+  "subscribe/index.html": "f3f0bb78003239cdaaa061a256b5f097",
+  "fixtures/index.html": "7439d05bfa460baa1e138a5ea969ca59",
+  "feed.xml": "8e84fed938ef12f7220013fdc39f3bad",
+  "sitemap.xml": "29d9447d1317df80323cb3da76fcfbd4"
+ },
+ "title": "Inter wait on Thuram before Sunday’s Torino game",
+ "date": "2026-12-11",
+ "masthead": {
+  "bytes": 6006,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 101,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “DIMARCO 44′ · GUIRASSY 63′ (PEN) · BEIER 90+5′ Torino  HOME Lecce  AWAY Lazio Sassuolo  HOME Lazio  AWAY Juven…”"
+  ],
+  "info": {
+   "prose_words": 268,
+   "read_seconds": 68,
+   "avg_sentence_words": 14.9,
+   "flesch_reading_ease": 58.0,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 11"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/2026/12/11/thuram-infortunio-inter-news",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/i-sky-i-inter-torino-out-thuram-zielinski-allunga-lista-indisponibili-1025208",
+    "https://www.inter.it/en/news/borussia-dortmund-inter-champions-league-2026-27",
+    "https://www.inter.it/en/news/inter-schedule-tickets-matches-november-december-san-siro",
+    "https://www.inter.it/en/news/inter-vs-juventus-tickets-serie-a-2026-27",
+    "https://www.inter.it/en/news/inter-vs-torino-opposition-analysis-serie-a-2026-27",
+    "https://www.inter.it/en/news/serie-a-2026-27-calendar-first-half-of-season",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=101",
+    "https://www.nerazzurridaily.com/go/email/?ed=101&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=101",
+    "https://www.nerazzurridaily.com/go/vote/?ed=101&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=101&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-101/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "8ee9e7e8d38ff092d3dc32976b34a941",
+  "chars": 21572,
+  "bytes": 21670
+ }
+}
