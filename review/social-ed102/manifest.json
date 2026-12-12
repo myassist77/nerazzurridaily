@@ -1,0 +1,117 @@
+{
+ "edition": 102,
+ "date": "2026-12-12",
+ "slug": "thuram-no-tear",
+ "hook": "No tear for Thuram. Don't rush him.",
+ "format": "daily six-beat",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-102/",
+ "edition_json_sha256": "e6fdf3ba18f81b3806233f11d089a2acb5a9c0926b0fa73e6195096b11af0422",
+ "brevo": {
+  "campaign_id": 91,
+  "status": "sent",
+  "sentDate": "2026-12-12T05:51:32.000-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-12-ed102-thuram-no-tear-voiced.mp4",
+  "seconds": 34.94,
+  "beats": 6,
+  "bytes": 1502321,
+  "md5": "1d3fb1655f836637ac8139b5bead876c",
+  "sha256": "148d1e89173e4a82b3e0b655bea3e74fe65308c5be5eaa58f6d7271a274ddc7c",
+  "audio": {
+   "desc": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 34.94,
+   "voice": {
+    "engine": "kokoro-v1.0-int8",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "lead": 0.15,
+    "tail": 0.3,
+    "total": 33.94
+   }
+  }
+ },
+ "stories": [
+  {
+   "register": "REPORTED",
+   "source": "Sportmediaset",
+   "date": "Dec 11",
+   "text": "Thuram's scans showed no muscle tear; expected to miss Torino, target Lecce and the Super Cup final"
+  },
+  {
+   "register": "CONFIRMED",
+   "source": "Inter.it",
+   "date": "Dec 11",
+   "text": "Pio Esposito named Serie A Rising Star of the Month for November (hat-trick at Atalanta)"
+  }
+ ],
+ "youtube_title": "Sportmediaset says Thuram has no tear. Should Inter still rest him?",
+ "pinned_question": "Which game should Thuram come back for? Name one.",
+ "next_fixture": "Torino (home) · Sun, Dec 13 · Serie A MD15 · 9:00 AM ET · 15:00 CET · Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "static_fallback_used": false,
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/48970855931",
+  "built_at_utc": "2026-12-12T11:53:55+00:00",
+  "seconds": 34.94,
+  "beats": 6,
+  "files": {
+   "assets/video/ed102.mp4": {
+    "bytes": 1383372,
+    "md5": "f1cc230788912de59c250ad3998b6943",
+    "sha256": "c47b7c441da0e09c435aaed05951546ba9b5086bacf5fcc23a12aaf7873a03a9"
+   },
+   "assets/video/ed102-thumb.png": {
+    "bytes": 61569,
+    "md5": "d0a1e5b908272e3a2753158c22293134",
+    "sha256": "43cd80f5a55b0c7760cef02b8971892aec2ccc43be5c882068d109215a1fd418"
+   },
+   "assets/video/ed102-thumb-9x16.png": {
+    "bytes": 85124,
+    "md5": "23b1050fd7e2f0e8b102b9e21b2d650b",
+    "sha256": "f7c244ae94e541f4ebb933a60a494aaf1df91ee858e0efd272d498ee792f4be6"
+   },
+   "data/tiktok-ed102.json": {
+    "bytes": 532,
+    "md5": "8619dc0abc55012634c7496af41119cf",
+    "sha256": "d2a2ec4dbdca670d446ede87af1747b4bf273c65e836e88542eb2ef6f815de70"
+   },
+   "data/youtube-ed102.json": {
+    "bytes": 1706,
+    "md5": "adbcc7ddcdd6455a3656928b700032ae",
+    "sha256": "9a01d3d8e637114661ba09b9b207c9d1bb83e07a35739cc56f45045266d1910f"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 128133,
+    "md5": "27505e8200a63312298a30dd6193d9ab",
+    "sha256": "f80ba84575072b036552a9d39d33e0d151dd1812575f84d80c2143e7d95e9e7b"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 85124,
+    "md5": "23b1050fd7e2f0e8b102b9e21b2d650b",
+    "sha256": "f7c244ae94e541f4ebb933a60a494aaf1df91ee858e0efd272d498ee792f4be6"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 61569,
+    "md5": "d0a1e5b908272e3a2753158c22293134",
+    "sha256": "43cd80f5a55b0c7760cef02b8971892aec2ccc43be5c882068d109215a1fd418"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.94
+  },
+  "passed": true
+ }
+}

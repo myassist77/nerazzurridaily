@@ -1,0 +1,119 @@
+{
+ "n": 102,
+ "date": "2026-12-12",
+ "slug": "thuram-no-tear",
+ "name": "ND-2026-12-12-ed102-thuram-no-tear",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · SPORTMEDIASET",
+   "big": "0",
+   "lines_a": [
+    "TEARS IN THURAM'S",
+    "HAMSTRING."
+   ],
+   "lines_b": [
+    "STILL EXPECTED",
+    "TO MISS TORINO."
+   ],
+   "pill": "CONFIRMED · PIO: RISING STAR",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "01-stance",
+   "kind": "cover",
+   "duration": 5.1,
+   "eyebrow": "EDITION NO. 102 · DECEMBER 12",
+   "lines": [
+    "NO TEAR FOR",
+    "THURAM.",
+    "DON'T RUSH HIM."
+   ],
+   "vo": "No tear for [Marcus Thuram]. Good news, but [Inter] should not rush him back."
+  },
+  {
+   "id": "02-claim",
+   "kind": "item",
+   "duration": 6.15,
+   "register": "REPORTED",
+   "kicker": "REPORTED · SPORTMEDIASET · DEC 11",
+   "lines": [
+    "NO TEAR",
+    "IN THURAM'S",
+    "HAMSTRING."
+   ],
+   "sub": [
+    "STILL EXPECTED TO MISS TORINO",
+    "TARGET: LECCE, THEN THE SUPER CUP"
+   ],
+   "vo": "[Sportmediaset] says the scans showed no tear, but he is expected to miss [Torino] on Sunday."
+  },
+  {
+   "id": "03-our-take",
+   "kind": "item",
+   "duration": 4.31,
+   "register": "NEUTRAL",
+   "kicker": "OUR TAKE",
+   "lines": [
+    "START PIO.",
+    "SAVE THURAM",
+    "FOR THE CUP."
+   ],
+   "vo": "Start [Pio] on Sunday, and save [Thuram] for the Super Cup final."
+  },
+  {
+   "id": "04-turn",
+   "kind": "item",
+   "duration": 7.68,
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · DEC 11",
+   "lines": [
+    "PIO ESPOSITO:",
+    "RISING STAR",
+    "OF THE MONTH."
+   ],
+   "sub": [
+    "SERIE A · NOVEMBER · UNDER-23 AWARD",
+    "HAT-TRICK AT ATALANTA"
+   ],
+   "vo": "[Inter] confirms [Pio Esposito] is [Serie A]'s Rising Star for November, after his hat-trick at [Atalanta]."
+  },
+  {
+   "id": "05-fixture",
+   "kind": "fixture",
+   "duration": 4.7,
+   "register": "NEUTRAL",
+   "kicker": "NEXT · SERIE A",
+   "lines": [
+    "TORINO"
+   ],
+   "sub_top": "HOME · SUN, DEC 13 · MATCHDAY 15",
+   "big": "9:00 AM ET",
+   "sub": [
+    "15:00 CET",
+    "US TV: PARAMOUNT+"
+   ],
+   "vo": "[Inter] host [Torino] on Sunday, nine Eastern, on Paramount Plus."
+  },
+  {
+   "id": "06-end",
+   "kind": "end",
+   "duration": 6.0,
+   "sub": [
+    "SUBSCRIBE TO THE FREE DAILY NEWSLETTER"
+   ],
+   "vo": "Which game should [Thuram] return for? Comment below, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.94
+ }
+}
