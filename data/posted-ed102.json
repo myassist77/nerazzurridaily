@@ -3,21 +3,36 @@
   "date": "2026-12-12",
   "slug": "thuram-no-tear",
   "tiktok": {
-    "post_id": "cmxkec28i0p6qno07tzz23yih",
-    "posted_at_utc": "2026-12-12T12:34:30Z",
-    "state": "ERROR",
-    "url": null,
-    "error": "(Postiz gave no error text: error null)"
+    "post_id": "cmxkmy4lg0sztmo0726ewo54a",
+    "posted_at_utc": "2026-12-12T16:34:53Z",
+    "state": "PUBLISHED",
+    "url": "https://www.tiktok.com/@nerazzurridaily",
+    "error": null
   },
   "youtube": {
-    "post_id": "cmxkec9js0orkmo07mjy852qk",
-    "posted_at_utc": "2026-12-12T12:35:00Z",
-    "state": "ERROR",
-    "video_id": null,
-    "url": null,
-    "privacy": null,
+    "post_id": "cmxkmy4kj0szsmo079aair10v",
+    "posted_at_utc": "2026-12-12T16:34:53Z",
+    "state": "PUBLISHED",
+    "video_id": "Pvq6388ZKkg",
+    "url": "https://www.youtube.com/shorts/Pvq6388ZKkg",
+    "privacy": "public",
     "comment": "not visible",
-    "error": "(Postiz gave no error text: error null)"
+    "error": null
   },
-  "updated_at_utc": "2026-12-12T12:41:00Z"
+  "facebook": {
+    "post_id": "cmxkmy4mc0szumo07fz62dc75",
+    "posted_at_utc": "2026-12-12T16:34:53Z",
+    "state": "PUBLISHED",
+    "kind": "video"
+  },
+  "first_attempt": {
+    "at_utc": "2026-12-12T12:34:30Z",
+    "state": "ERROR",
+    "cause": "Postiz subscription payment had failed (Stripe notices Dec 7, 9, 10); owner paid Dec 12",
+    "tiktok_post_id": "cmxkec28i0p6qno07tzz23yih",
+    "youtube_post_id": "cmxkec9js0orkmo07mjy852qk",
+    "facebook_post_id": "cmxker1tp0pa8no070c1ocsrp"
+  },
+  "reposted_from_chat": true,
+  "updated_at_utc": "2026-12-12T16:40:00Z"
 }
