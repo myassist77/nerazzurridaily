@@ -12,13 +12,16 @@
    "checked_at_utc": "2026-12-12T12:48:31Z"
   },
   "facebook": {
-   "state": "ERROR",
+   "state": "PUBLISHED",
    "format": "video",
    "route": "postiz",
-   "post_id": "cmxker1tp0pa8no070c1ocsrp",
-   "posted_at_utc": "2026-12-12T12:46:00Z",
-   "error": "(Postiz gave no error text: error null)",
-   "checked_at_utc": "2026-12-12T12:48:40Z"
+   "post_id": "cmxkmy4mc0szumo07fz62dc75",
+   "url": "https://www.facebook.com/reel/1104993572552217/",
+   "posted_at_utc": "2026-12-12T16:34:53Z",
+   "checked_at_utc": "2026-12-12T16:45:00Z",
+   "link_comment": "posted as the Page via the Composio facebook connection, 16:44 UTC",
+   "first_attempt": {"post_id": "cmxker1tp0pa8no070c1ocsrp", "state": "ERROR", "cause": "Postiz subscription payment had failed; owner paid Dec 12"},
+   "reposted_from_chat": true
   }
  }
 }
