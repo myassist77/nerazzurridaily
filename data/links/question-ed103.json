@@ -1,0 +1,21 @@
+{
+ "n": 103,
+ "date": "2026-12-13",
+ "question": "Does Thuram start against Torino today?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n4kw4dibko2u",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n4kw4dibko2u",
+   "posted_at_utc": "2026-12-13T17:11:40Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmxm3ot2d08u4qk069j8wlv7c",
+   "posted_at_utc": "2026-12-13T17:11:30Z",
+   "error": "Postiz still shows state QUEUE at 17:16 UTC, about 5 minutes after the immediate post was sent"
+  }
+ }
+}
