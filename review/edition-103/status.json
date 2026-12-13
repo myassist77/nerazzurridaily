@@ -1,0 +1,158 @@
+{
+ "n": 103,
+ "built_at_utc": "2026-12-13T10:38:59+00:00",
+ "run_id": "49099288515",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49099288515",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-103/index.html": "21ca036550added4e01f1d7ca3fd4ff4",
+  "assets/mast/edition-103.png": "5ed68ea8f486234277b69487714a11e3",
+  "data/edition-103.json": "5e31edf771bfbfc1278f7e98e40930d9",
+  "index.html": "53a4fef40cde91217d1e74c110ec7ad8",
+  "subscribe/index.html": "eb20bb946b00f0c9651153f6b29240bb",
+  "fixtures/index.html": "d5cd07432eac08024092688b19ec1bfe",
+  "feed.xml": "0231b0e7d7b4124d89ae2486f3ea0474",
+  "sitemap.xml": "9699018aafb78e3a099c093926166a35"
+ },
+ "title": "Bisseck left out for Torino; Thuram makes the squad",
+ "date": "2026-12-13",
+ "masthead": {
+  "bytes": 5657,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 103,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “DIMARCO 44′ · GUIRASSY 63′ (PEN) · BEIER 90+5′ Torino  HOME Lecce  AWAY Lazio Sassuolo  HOME Lazio  AWAY Juven…”"
+  ],
+  "info": {
+   "prose_words": 362,
+   "read_seconds": 91,
+   "avg_sentence_words": 17.1,
+   "flesch_reading_ease": 56.0,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 13"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/2026/12/12/bisseck-inter-incidente-auto-news",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/in-primo-piano/i-sky-i-thuram-convocato-inter-torino-zielinski-out-1025346",
+    "https://www.inter.it/en/news/borussia-dortmund-inter-champions-league-2026-27",
+    "https://www.inter.it/en/news/inter-torino-match-guide-serie-a-2026-27",
+    "https://www.inter.it/en/news/official-statement-inter-bisseck",
+    "https://www.inter.it/en/news/roma-inter-women-serie-a-women-2026-27",
+    "https://www.inter.it/it/notizie/sassarini-vilhj%C3%A1lmsd%C3%B3ttir-raphino-intervista-post-roma-inter-women-serie-a-women-2026-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=103",
+    "https://www.nerazzurridaily.com/go/email/?ed=103&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=103",
+    "https://www.nerazzurridaily.com/go/vote/?ed=103&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=103&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-103/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "d3e18e6be95e442768d7d37dbbd61cf9",
+  "chars": 24142,
+  "bytes": 24258
+ }
+}
