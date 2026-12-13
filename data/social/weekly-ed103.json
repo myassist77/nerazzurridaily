@@ -1,0 +1,14 @@
+{
+ "job": "weekly-ed103",
+ "kind": "weekly",
+ "name": "weekly-ed103",
+ "weekly": {
+  "end": 103
+ },
+ "outputs": {
+  "mp4": "assets/video/weekly-ed103.mp4",
+  "thumb16": "assets/video/weekly-ed103-thumb.png",
+  "post": "data/youtube-weekly-ed103.json"
+ },
+ "qc": {}
+}
