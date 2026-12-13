@@ -1,0 +1,73 @@
+NERAZZURRI DAILY — SOCIAL PACK — EDITION NO. 103 — SUNDAY, DECEMBER 13, 2026
+Format: Sunday scorecard ("What the papers got right this week"), 7 voiced beats, 35.34 s.
+Video: ND-2026-12-13-ed103-none-confirmed-voiced.mp4 — voiceover only, no music.
+
+=== (a) TIKTOK ===
+Posted automatically at 7:30 AM ET via Postiz. The MP4 carries the voiceover only, no music — the owner's choice of Sept 26, 2026.
+Title: 12 Inter reports this week, NONE confirmed. Who do you trust?
+Caption:
+Inter in the Italian press this week: 12 reported items, none confirmed yet, none denied. Sky Sport Italia said Thuram would miss Torino (Dec 11); now Sky says he made the squad (Dec 12). Bisseck crashed his car? Per ANSA via Sky Sport Italia — Inter.it says only that he is left out for conduct. 21 conceded, the most in 12 years? Per Gazzetta dello Sport — still open. Blue means the club said it. Pink means only the papers did.
+
+Free daily digest in English: https://www.nerazzurridaily.com/go/tt/?ed=103
+
+#Inter #SerieA #InterTorino #Thuram
+
+Matchday: Inter host Torino at 9:00 AM ET — the full-time card is built by a separate one-shot task and posts within 30 minutes of the whistle.
+
+=== (b) YOUTUBE SHORTS ===
+Posted automatically at 7:30 AM ET via Postiz. The MP4 carries the voiceover only, no music — the owner's choice of Sept 26, 2026.
+The 9:16 thumbnail is sent to YouTube with the post (the 16:9 file is the fallback); the same 9:16 image opens the video for 1 second, which makes it the TikTok cover.
+Title: 12 Inter reports this week, NONE confirmed. Who do you trust?
+Description:
+Twelve Inter reports in the Italian papers this week. Not one is confirmed yet.
+Free daily digest in English: https://www.nerazzurridaily.com/go/yt/?ed=103
+
+Blue means the club said it. Pink means only the papers did.
+
+REPORTED — Thuram out for Torino: Sky Sport Italia (Dec 11). Sky now says he was called up (Dec 12, via FCInterNews). Still open.
+REPORTED — Bisseck crashed his car in Milan early on Saturday: ANSA via Sky Sport Italia (Dec 12). Inter.it confirms only that he is left out of the Torino squad for breaking the club's standards of conduct (Dec 12). Still open.
+REPORTED — 21 goals conceded, the most in 12 years: Gazzetta dello Sport (Dec 7). Still open.
+THE TALLY — 0 of 12 reported items confirmed, 12 still open, none denied. Editions No. 97 to No. 103.
+TODAY — Inter vs Torino, Sun, Dec 13, 9:00 AM ET, 15:00 CET, Serie A matchday 15. US TV: Paramount+.
+
+Read today's edition: https://www.nerazzurridaily.com/p/edition-103/
+
+Fan-made — not affiliated with FC Internazionale Milano.
+
+#Inter #SerieA #InterTorino #Thuram #ForzaInter
+
+Pinned comment:
+Does Thuram start against Torino today? Reply in the comments. https://www.nerazzurridaily.com/go/yt/?ed=103&v=pinned
+
+Hashtags: #Inter #SerieA #InterTorino #Thuram #ForzaInter
+
+=== (d) FACEBOOK (draft — paste on your own profile) ===
+Today's Nerazzurri Daily scores the Italian papers: twelve Inter reports this week and not one confirmed yet — Sky even flipped on Thuram, from out for Torino to in the squad. If you know one Inter fan, send them nerazzurridaily.com/go/fb/?ed=103
+
+(Reddit draft: Mondays only — none today.)
+
+=== BEAT TABLE (after the 1.0 s cover frame) ===
+ 1.00– 6.31s · cover/— · TWELVE INTER REPORTS. / NONE CONFIRMED. · VO: The papers printed twelve Inter reports this week. Not one is confirmed yet.
+ 6.31–11.88s · item/REPORTED · THURAM OUT? / NOW SKY SAYS / HE’S IN. · VO: Sky Sport Italia said Thuram would miss Torino. Now Sky says he made the squad.
+11.88–17.32s · item/REPORTED · BISSECK / CRASHED HIS CAR? / STILL OPEN. · VO: ANSA says Bisseck crashed his car. The club says only that he broke its standards.
+17.32–22.83s · item/REPORTED · 21 CONCEDED. / WORST IN / 12 YEARS? · VO: La Gazzetta dello Sport counts twenty-one goals against, the most in twelve years.
+22.83–26.67s · stat/NEUTRAL · PRESS REPORTS / CONFIRMED · VO: Twelve reports. None confirmed yet, none denied.
+26.67–29.81s · fixture/NEUTRAL · TORINO / HOME · VO: Inter host Torino today at nine Eastern.
+29.81–35.34s · end/— · SUBSCRIBE TO THE FREE / DAILY NEWSLETTER · VO: Does Thuram start today? Tell me in the comments, at Nerazzurri Daily dot com.
+
+=== THE WEEK'S REPORTED ITEMS (editions No. 97–103) — final status by Sunday ===
+97 Gazzetta: most goals conceded in 12 years (21); Martínez back in goal in Dortmund — STILL OPEN
+97 Corriere dello Sport: Bisseck could make the Dortmund trip — STILL OPEN
+98 Gazzetta: Bisseck, Akanji, Pavard the back three in Dortmund — STILL OPEN
+98 Corriere dello Sport: Carlos Augusto aims for the Super Cup — STILL OPEN
+99 Gazzetta: Esposito pushes for a start — STILL OPEN
+99 Sky Sport Germany: Bayern watch Esposito, not for January — STILL OPEN
+100 Sport Mediaset / Gazzetta: Zielinski and Thuram face tests — STILL OPEN
+101 Sky Sport Italia: Thuram and Zielinski out for Torino — STILL OPEN (Sky reported Thuram called up on Dec 12; the club has not confirmed the squad in the edition)
+102 Sportmediaset: Thuram's scans show no tear — STILL OPEN
+102 Sportmediaset: Bastoni and Carlos Augusto aim for Lecce — STILL OPEN
+103 ANSA via Sky: Bisseck crashed his car — STILL OPEN (Inter.it confirms only the exclusion for conduct)
+103 Sky via FCInterNews: Thuram in the squad, Zielinski out — STILL OPEN
+
+=== VERIFIED ===
+Facts from data/edition-97.json to data/edition-103.json only. Edition No. 103 dated 2026-12-13. Email No. 103 sent 5:51 AM ET (Brevo campaign 92).
