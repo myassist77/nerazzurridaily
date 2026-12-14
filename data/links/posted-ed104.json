@@ -1,0 +1,25 @@
+{
+  "n": 104,
+  "date": "2026-12-14",
+  "channels": {
+    "facebook": {
+      "state": "PUBLISHED",
+      "format": "video",
+      "route": "postiz",
+      "post_id": "cmxn9mkap05c2o207a96qojgx",
+      "posted_at_utc": "2026-12-14T12:45:00Z",
+      "error": null,
+      "checked_at_utc": "2026-12-14T12:48:29Z"
+    },
+    "bluesky": {
+      "state": "PUBLISHED",
+      "format": "video",
+      "route": "repo",
+      "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n4mxq6pyng22",
+      "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n4mxq6pyng22",
+      "posted_at_utc": "2026-12-14T12:46:00Z",
+      "error": null,
+      "checked_at_utc": "2026-12-14T12:48:29Z"
+    }
+  }
+}
