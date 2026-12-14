@@ -1,0 +1,159 @@
+{
+ "n": 104,
+ "built_at_utc": "2026-12-14T10:40:05+00:00",
+ "run_id": "49267203813",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49267203813",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-104/index.html": "a23882c37e6cb7335f45b0b51fcb8a98",
+  "assets/mast/edition-104.png": "1988178ed64ae06881659e1d096752e2",
+  "data/edition-104.json": "6b5c934182f4b9ce27d66eea3c4eb51e",
+  "index.html": "05bb6d0637abb55e1652abe839e63dab",
+  "subscribe/index.html": "410ea4e305c3ce814f5cc94dbe7aecee",
+  "fixtures/index.html": "7c592237c804ed5193506e84b67241d6",
+  "feed.xml": "735eea849b866989e3c59312a81092d4",
+  "sitemap.xml": "c037e02945f33416f05a56dc8b20f46f"
+ },
+ "title": "Lautaro rescues a 3–3 as Lazio go five clear",
+ "date": "2026-12-14",
+ "masthead": {
+  "bytes": 6433,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 104,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [],
+  "info": {
+   "prose_words": 396,
+   "read_seconds": 100,
+   "avg_sentence_words": 16.8,
+   "flesch_reading_ease": 59.6,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 14"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/inter-torino/video-highlights",
+    "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153257049/lazio-roma_diretta_serie_a_segui_il_derby_tra_gattuso_e_gasperini_partita_e_risultato_live",
+    "https://www.dazn.com/it-IT/news/calcio/highlights-inter-torino-dazn-video-gol/1wc040x7a9ms415xwhj9sltt2d",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinter1908.it/ultimora/chivu-passa-4-giocatori-lamentati/",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/chivu-interview-inter-torino-serie-a-2026-27",
+    "https://www.inter.it/en/news/inter-torino-serie-a-2026-27",
+    "https://www.inter.it/en/news/italia-u17-champions-of-the-world-galleria-donato-u17-world-champion",
+    "https://www.inter.it/en/news/lautaro-interview-inter-torino-serie-a-2026-27",
+    "https://www.inter.it/it/notizie/intervista-lautaro-inter-torino-serie-a-2026-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=104",
+    "https://www.nerazzurridaily.com/go/email/?ed=104&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=104",
+    "https://www.nerazzurridaily.com/go/vote/?ed=104&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=104&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-104/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "13e8deae3e0945e5436a13f5175bc731",
+  "chars": 23239,
+  "bytes": 23366
+ }
+}
