@@ -1,0 +1,96 @@
+{
+ "job": "ed104",
+ "kind": "daily",
+ "name": "ND-2026-12-14-ed104-lost-two",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-14T11:56:35+00:00",
+ "run_id": "49280151146",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49280151146",
+ "files": {
+  "assets/video/ed104.mp4": {
+   "bytes": 1410935,
+   "md5": "fcb48b47b29ab193e16878234a3e8ae3",
+   "sha256": "3cc1b80152bccb9a34750d79d49077b8838df73b6cace49fd2403613d8622acc"
+  },
+  "assets/video/ed104-thumb.png": {
+   "bytes": 59700,
+   "md5": "40f09d5d8b6f89753c8fe68d420d1d62",
+   "sha256": "6987758aa2fdf0901a2b060c6c30b35f464df57b99324e0fed16361ac24d20a2"
+  },
+  "assets/video/ed104-thumb-9x16.png": {
+   "bytes": 85923,
+   "md5": "3c8520d9f89e91f10e369f911f9f0403",
+   "sha256": "8f18cb570e97c61b7ed915b6e55a88a74d4a63c061bd71cd76c837b6b48ad460"
+  },
+  "data/tiktok-ed104.json": {
+   "bytes": 640,
+   "md5": "7e8709f57da41f958f88746574267dea",
+   "sha256": "82e57ec2c21d5bd4defa01ecf577adf82c7fda051111b759d257b49f5059a05f"
+  },
+  "data/youtube-ed104.json": {
+   "bytes": 1313,
+   "md5": "c66553ab0d79eb168a1cf02188f96162",
+   "sha256": "70849fe65f79d090382960579a2849861731adc90105bd589a2ced1f19f8566a"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 122331,
+   "md5": "9babc672709aad3338cd4934110d8647",
+   "sha256": "1f0dc078bc838a66fb94f11ef306526666c93a7d30c2df727af6474ffad5b0c9"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 85923,
+   "md5": "3c8520d9f89e91f10e369f911f9f0403",
+   "sha256": "8f18cb570e97c61b7ed915b6e55a88a74d4a63c061bd71cd76c837b6b48ad460"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 59700,
+   "md5": "40f09d5d8b6f89753c8fe68d420d1d62",
+   "sha256": "6987758aa2fdf0901a2b060c6c30b35f464df57b99324e0fed16361ac24d20a2"
+  }
+ },
+ "seconds": 35.6,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "35.600000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.570000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-14-ed104-lost-two-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-14-ed104-lost-two-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-14-ed104-lost-two-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 875545,
+  "md5": "55b02359300b68b8a8580709f64e9318",
+  "sha256": "8c7fdef4c6d2e9fcceaf251a8afda96f40f73ce9d347636f33f03134c13a10d2"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.57
+ },
+ "voice_log_tail": "cover: voice 4.44s → beat 4.93s\nresult: voice 6.51s → beat 7.02s\ntake: voice 5.35s → beat 5.87s\nlazio: voice 5.48s → beat 5.89s\nnext: voice 3.97s → beat 4.44s\nend: voice 6.04s → beat 6.42s\nPLAN OK build/beats.voiced.json — 6 beats, 34.57s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-14-ed104-lost-two.mp4 — 34.60s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-14-ed104-lost-two-thumb-9x16.png, ND-2026-12-14-ed104-lost-two-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-14-ed104-lost-two-voiced.mp4 — 35.60s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -3.5 dBFS\n"
+}

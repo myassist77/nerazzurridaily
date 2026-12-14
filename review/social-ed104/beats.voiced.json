@@ -1,0 +1,118 @@
+{
+ "n": 104,
+ "date": "2026-12-14",
+ "slug": "lost-two",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "89",
+   "lines_a": [
+    "LAUTARO’S",
+    "LATE HEADER"
+   ],
+   "lines_b": [
+    "INTER 3–3",
+    "TORINO"
+   ],
+   "pill": "REPORTED · LAZIO FIVE CLEAR",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.93,
+   "eyebrow": "EDITION NO. 104 · DECEMBER 14",
+   "lines": [
+    "LAUTARO SAVED A POINT.",
+    "INTER LOST TWO."
+   ],
+   "vo": "[Lautaro] saved a point against [Torino]. Honestly, [Inter] dropped two."
+  },
+  {
+   "id": "result",
+   "kind": "result",
+   "register": "CONFIRMED",
+   "duration": 7.02,
+   "kicker": "CONFIRMED · INTER.IT · DEC 13",
+   "home": "INTER",
+   "away": "TORINO",
+   "score_home": 3,
+   "score_away": 3,
+   "inter": "home",
+   "sub": [
+    "INTER: BARELLA 14′ · LAUTARO 50′, 89′",
+    "TORINO: ADAMS 8′ · MANDRAGORA 29′ · SIMEONE 60′"
+   ],
+   "vo": "The club confirms [Inter] trailed [Torino] three times, and [Lautaro] equalized in the eighty-ninth minute."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 5.87,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "BEHIND THREE TIMES",
+    "AT HOME?",
+    "FIX THE DEFENDING."
+   ],
+   "vo": "Falling behind three times at home is the real problem. Fix the defending, fast."
+  },
+  {
+   "id": "lazio",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.89,
+   "kicker": "REPORTED · CORRIERE DELLO SPORT · DEC 13",
+   "lines": [
+    "LAZIO WIN",
+    "THE DERBY.",
+    "FIVE CLEAR."
+   ],
+   "sub": [
+    "LAZIO 2–1 ROMA · ZACCAGNI PEN 73′",
+    "INTER FACE THEM DEC 22 AND JAN 6"
+   ],
+   "vo": "[Corriere dello Sport] reports [Lazio] beat [Roma] and now sit five points clear of [Inter]."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.44,
+   "kicker": "NEXT UP",
+   "lines": [
+    "LECCE",
+    "AWAY"
+   ],
+   "sub_top": "FRI, DEC 18 · SERIE A · MATCHDAY 16",
+   "big": "2:45 PM ET",
+   "sub": [
+    "20:45 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Inter] visit [Lecce] Friday at two forty-five Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 6.42,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Two points lost, or one point saved? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.57
+ }
+}

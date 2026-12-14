@@ -1,0 +1,120 @@
+{
+ "edition": 104,
+ "date": "2026-12-14",
+ "slug": "lost-two",
+ "format": "daily",
+ "hook": "Lautaro saved a point. Inter lost two.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-104/",
+ "edition_json_sha256": "b473da3d0bbd34c27abf8d55659adee05b33e5afc1bd03e8efd33b8a31a944f7",
+ "brevo": {
+  "campaign_id": 93,
+  "status": "sent",
+  "sent": "2026-12-14T05:53:28-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-14-ed104-lost-two-voiced.mp4",
+  "seconds": 35.6,
+  "beats": 6,
+  "bytes": 1535798,
+  "md5": "11357472df23375e592e7e58fc814372",
+  "sha256": "853c799053dc423a3847882606f33efe4b12562a0cc1ecd670479eba4e2004bf",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.570000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.57
+  }
+ },
+ "stories": [
+  {
+   "story": "Inter 3–3 Torino; Lautaro 89th-minute equalizer after Inter trailed three times",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 13",
+   "beat": "result"
+  },
+  {
+   "story": "Lazio beat Roma 2–1, five points clear of Inter",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport · Dec 13",
+   "beat": "lazio"
+  }
+ ],
+ "youtube_title": "Lautaro saved a point. Inter LOST two.",
+ "pinned_question": "Two points lost or one point saved?",
+ "next_fixture": "Lecce vs Inter · Fri, Dec 18 · 2:45 PM ET · 20:45 CET · Serie A matchday 16 · US TV: Paramount+",
+ "thumbnail": {
+  "style": "number",
+  "big": "89"
+ },
+ "drafts": {
+  "facebook": true,
+  "reddit": true
+ },
+ "prompt_hash_check": "not run",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49280151146",
+  "built_at_utc": "2026-12-14T11:56:35+00:00",
+  "seconds": 35.6,
+  "beats": 6,
+  "files": {
+   "assets/video/ed104.mp4": {
+    "bytes": 1410935,
+    "md5": "fcb48b47b29ab193e16878234a3e8ae3",
+    "sha256": "3cc1b80152bccb9a34750d79d49077b8838df73b6cace49fd2403613d8622acc"
+   },
+   "assets/video/ed104-thumb.png": {
+    "bytes": 59700,
+    "md5": "40f09d5d8b6f89753c8fe68d420d1d62",
+    "sha256": "6987758aa2fdf0901a2b060c6c30b35f464df57b99324e0fed16361ac24d20a2"
+   },
+   "assets/video/ed104-thumb-9x16.png": {
+    "bytes": 85923,
+    "md5": "3c8520d9f89e91f10e369f911f9f0403",
+    "sha256": "8f18cb570e97c61b7ed915b6e55a88a74d4a63c061bd71cd76c837b6b48ad460"
+   },
+   "data/tiktok-ed104.json": {
+    "bytes": 640,
+    "md5": "7e8709f57da41f958f88746574267dea",
+    "sha256": "82e57ec2c21d5bd4defa01ecf577adf82c7fda051111b759d257b49f5059a05f"
+   },
+   "data/youtube-ed104.json": {
+    "bytes": 1313,
+    "md5": "c66553ab0d79eb168a1cf02188f96162",
+    "sha256": "70849fe65f79d090382960579a2849861731adc90105bd589a2ced1f19f8566a"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 122331,
+    "md5": "9babc672709aad3338cd4934110d8647",
+    "sha256": "1f0dc078bc838a66fb94f11ef306526666c93a7d30c2df727af6474ffad5b0c9"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 85923,
+    "md5": "3c8520d9f89e91f10e369f911f9f0403",
+    "sha256": "8f18cb570e97c61b7ed915b6e55a88a74d4a63c061bd71cd76c837b6b48ad460"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 59700,
+    "md5": "40f09d5d8b6f89753c8fe68d420d1d62",
+    "sha256": "6987758aa2fdf0901a2b060c6c30b35f464df57b99324e0fed16361ac24d20a2"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.57
+  },
+  "passed": true
+ }
+}
