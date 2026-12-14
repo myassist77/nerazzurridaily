@@ -1,0 +1,21 @@
+{
+ "n": 104,
+ "date": "2026-12-14",
+ "question": "Two points lost or one point saved?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n4nglbrdxg2v",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n4nglbrdxg2v",
+   "posted_at_utc": "2026-12-14T17:11:41Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmxnj4dy40bxzo207wakvbw64",
+   "posted_at_utc": "2026-12-14T17:11:30Z",
+   "error": "Postiz still shows the post in state QUEUE after two read-backs (17:15 and 17:16 UTC)"
+  }
+ }
+}
