@@ -1,6 +1,14 @@
 {
  "score": "real_subscribers",
  "baseline": {
+  "week_ending": "2026-12-14",
+  "real_subscribers": 4,
+  "real_visits_week": 19,
+  "signups_sent_five_weeks": 0,
+  "real_visits_five_weeks": 478,
+  "source": "Monday numbers row of Dec 14, 2026; the line to the next checkpoint starts here"
+ },
+ "baseline_original": {
   "week_ending": "2026-11-14",
   "real_subscribers": 4,
   "raw_list": 7,
@@ -24,19 +32,29 @@
    "date": "2026-12-14",
    "real_visits_week": 300,
    "real_subscribers": 25,
-   "note": "targets re-based here on measured conversion, then held"
+   "note": "original checkpoint; measured 19 visits and 4 subscribers: missed"
   },
   {
    "date": "2027-01-13",
-   "real_visits_week": 700,
-   "real_subscribers": 100
+   "real_visits_week": 60,
+   "real_subscribers": 6
   },
   {
    "date": "2027-02-12",
+   "real_visits_week": 150,
+   "real_subscribers": 12
+  }
+ ],
+ "status": "re-based once by the Lead at the Dec 14, 2026 review from measured visits and measured signups per visit (0 from 478); reasoning in ledger.jsonl. Held from here: never change again.",
+ "replaced": {
+  "2027-01-13": {
+   "real_visits_week": 700,
+   "real_subscribers": 100
+  },
+  "2027-02-12": {
    "real_visits_week": 1500,
    "real_subscribers": 250
   }
- ],
- "status": "proposal by the Lead, not a forecast; no conversion history exists yet",
+ },
  "ceiling": "Brevo free plan sends 300 emails a day; owner decision due before about 290 subscribers"
 }
