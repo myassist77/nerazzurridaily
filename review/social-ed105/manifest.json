@@ -1,0 +1,120 @@
+{
+ "edition": 105,
+ "date": "2026-12-15",
+ "slug": "marotta-not-worried",
+ "format": "daily",
+ "hook": "Marotta isn't worried. Inter fans should be.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-105/",
+ "edition_json_sha256": "a8fb445337c780bd0a6dae84cdb85cc0923fbb9dea7cc9de13ccc12ed5e04fe0",
+ "brevo": {
+  "campaign_id": 94,
+  "status": "sent",
+  "sent": "2026-12-15T05:52:12-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-15-ed105-marotta-not-worried-voiced.mp4",
+  "seconds": 35.77,
+  "beats": 6,
+  "bytes": 1558828,
+  "md5": "f639bd9613d5bf35dd878fb84c6e9401",
+  "sha256": "a659e7a905a81d10a88bd775c4c5c183d457927165c6473f204c464166409a60",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.760000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.76
+  }
+ },
+ "stories": [
+  {
+   "story": "Marotta: a step backward, but not worried; Inter winless in three games",
+   "register": "CONFIRMED",
+   "source": "Sportmediaset · Dec 14",
+   "beat": "claim"
+  },
+  {
+   "story": "Inter would let John Stones leave in January",
+   "register": "REPORTED",
+   "source": "Sky Sports News · Dec 14",
+   "beat": "turn"
+  }
+ ],
+ "youtube_title": "Marotta isn't worried about Inter. Are YOU?",
+ "pinned_question": "Are you worried about Inter, yes or no?",
+ "next_fixture": "Lecce vs Inter · Fri, Dec 18 · 2:45 PM ET · 20:45 CET · Serie A matchday 16 · US TV: Paramount+",
+ "thumbnail": {
+  "style": "number",
+  "big": "3"
+ },
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49533753869",
+  "built_at_utc": "2026-12-15T11:55:56+00:00",
+  "seconds": 35.77,
+  "beats": 6,
+  "files": {
+   "assets/video/ed105.mp4": {
+    "bytes": 1432425,
+    "md5": "29358177df378e90e4627240cbe91808",
+    "sha256": "4dd1568f8250d5a5bf322a4064b55eb88aafdd663626d7887cb9432841da1416"
+   },
+   "assets/video/ed105-thumb.png": {
+    "bytes": 61131,
+    "md5": "dced9b01d221b2beb0214a532b59ed6d",
+    "sha256": "f51323bcb52996db273278e4b77c71a86ae45548b10249e4401b3edb86e6c173"
+   },
+   "assets/video/ed105-thumb-9x16.png": {
+    "bytes": 80483,
+    "md5": "30b20a0befad0879a673a5e50442cbed",
+    "sha256": "a2a17b2f55384596278102632625020402d5199fb5c27204481386a17b279f60"
+   },
+   "data/tiktok-ed105.json": {
+    "bytes": 680,
+    "md5": "c052bfc674137c51f9f6cf7262140989",
+    "sha256": "83f6d028237e18713c82801142d026af20efb8ef375a2c98ede6ddcec3b08bd7"
+   },
+   "data/youtube-ed105.json": {
+    "bytes": 1417,
+    "md5": "498501995a761ff4b5a6004f5d83b0ba",
+    "sha256": "29eb384a7fafa4d5fce6619e68031393fc9c3c6cf3f1a40ded3ce08673ef33ac"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 119911,
+    "md5": "71d4f68c9bf2f39a8d4884580352c899",
+    "sha256": "150d95efa483090c7e535e56ae0561d2fd3ad040f42e87eaff804f5a58d5cc61"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 80483,
+    "md5": "30b20a0befad0879a673a5e50442cbed",
+    "sha256": "a2a17b2f55384596278102632625020402d5199fb5c27204481386a17b279f60"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 61131,
+    "md5": "dced9b01d221b2beb0214a532b59ed6d",
+    "sha256": "f51323bcb52996db273278e4b77c71a86ae45548b10249e4401b3edb86e6c173"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.76
+  },
+  "passed": true
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "n": 105,
+ "date": "2026-12-15",
+ "slug": "marotta-not-worried",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · SPORTMEDIASET",
+   "big": "3",
+   "lines_a": [
+    "GAMES.",
+    "NO WIN."
+   ],
+   "lines_b": [
+    "MAROTTA:",
+    "NOT WORRIED."
+   ],
+   "pill": "REPORTED · STONES COULD LEAVE",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 3.76,
+   "eyebrow": "EDITION NO. 105 · DECEMBER 15",
+   "lines": [
+    "MAROTTA ISN’T WORRIED.",
+    "INTER FANS SHOULD BE."
+   ],
+   "vo": "[Marotta] isn't worried about [Inter]. Maybe you should be."
+  },
+  {
+   "id": "claim",
+   "kind": "quote",
+   "register": "CONFIRMED",
+   "duration": 6.57,
+   "kicker": "CONFIRMED · SPORTMEDIASET · DEC 14",
+   "lines": [
+    "Non sono preoccupato."
+   ],
+   "sub": [
+    "MAROTTA: I’M NOT WORRIED",
+    "A STEP BACKWARD, HE SAID. NO WIN IN THREE."
+   ],
+   "vo": "[Sportmediaset] quotes the president after three winless games: a step backward, but I'm not worried."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 5.42,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "CALM IS HIS JOB.",
+    "THREE WITHOUT A WIN",
+    "IS A PROBLEM."
+   ],
+   "vo": "Staying calm is his job. But three games without a win is a real problem."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 8.02,
+   "kicker": "REPORTED · SKY SPORTS NEWS · DEC 14",
+   "lines": [
+    "INTER WOULD LET",
+    "JOHN STONES GO",
+    "IN JANUARY."
+   ],
+   "sub": [
+    "SIX SERIE A GAMES SINCE JULY"
+   ],
+   "vo": "And Sky Sports News reports [Inter] would let defender John Stones leave in January, after six league games."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.44,
+   "kicker": "NEXT UP",
+   "lines": [
+    "LECCE",
+    "AWAY"
+   ],
+   "sub_top": "FRI, DEC 18 · SERIE A · MATCHDAY 16",
+   "big": "2:45 PM ET",
+   "sub": [
+    "20:45 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Inter] visit [Lecce] Friday at two forty-five Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 6.55,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Are you worried about [Inter], yes or no? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.76
+ }
+}
