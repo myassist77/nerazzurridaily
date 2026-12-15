@@ -1,0 +1,166 @@
+{
+ "n": 105,
+ "built_at_utc": "2026-12-15T10:39:42+00:00",
+ "run_id": "49520742568",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49520742568",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-105/index.html": "c864f068dad14adb6f8174cfb27c1001",
+  "assets/mast/edition-105.png": "4ec66cc458bfad9e7d1d47d7baa4c52e",
+  "data/edition-105.json": "ce225d09cda9c971420464e58702f21f",
+  "index.html": "013ca0e9507400a241c8293c1512a1bd",
+  "subscribe/index.html": "af1d5c0555dbc9ff01d07015e6f93e2b",
+  "fixtures/index.html": "99d95bc3422362881dbf7cc667549153",
+  "feed.xml": "e81080ac6b9fc21c4ac230ebf7c631ee",
+  "sitemap.xml": "46be201f99e04002e8d6ed207743854c"
+ },
+ "title": "Marotta admits Inter have slipped but stays calm",
+ "date": "2026-12-15",
+ "masthead": {
+  "bytes": 6570,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 105,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [],
+  "info": {
+   "prose_words": 473,
+   "read_seconds": 119,
+   "avg_sentence_words": 15.5,
+   "flesch_reading_ease": 58.6,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 15"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.affaritaliani.it/sport/serie-a-risultati-classifica-quindicesima-giornata.html",
+    "https://www.cbssports.com/soccer/uefa-womens-champions-league/schedule/",
+    "https://www.dazn.com/it-IT/news/calcio/infortunio-diouf/145v7pbhmml421upn7no6htt9o",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/ex-nerazzurri/tributo-inter-acerbi-per-storia-1025522",
+    "https://www.fcinternews.it/focus/i-gds-i-federale-marotta-lascia-poltrona-sussurri-dicono-che-1025527",
+    "https://www.fcinternews.it/focus/i-gds-i-inter-mediano-sostanza-difensore-esperto-idee-gennaio-1025530",
+    "https://www.fcinternews.it/focus/i-sky-i-bisseck-gruppo-supercoppa-piano-thuram-1025491",
+    "https://www.fcinternews.it/focus/i-sky-i-lecce-inter-spezzone-thuram-bastoni-verdetto-rinviato-mercoledi-1025499",
+    "https://www.fcinternews.it/in-primo-piano/marotta-momento-involuzione-preoccupato-dortmund-1025507",
+    "https://www.figc.it/en/figc/news/adriano-galliani-elected-figc-president-with-619-of-the-vote-tdl4zsr9",
+    "https://www.ilfattoquotidiano.it/2026/12/15/acerbi-ritiro-calcio-inter-cambiera-il-mio-ruolo-non-la-mia-passione/8602962/",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/it/notizie/champions-league-women-vigilia-inter-arsenal-guida-allenamento",
+    "https://www.inter.it/it/notizie/uefa-womens-champions-league-classifica-e-calendario",
+    "https://www.skysports.com/football/news/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months",
+    "https://www.sportmediaset.mediaset.it/calcio/inter/inter-torino-analisi-difesa-lautaro-barella-chivu_120120668-202602k.shtml",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.uefa.com/womenschampionsleague/news/02ac-2247c97e4cb2-affb4ddc1692-1000--women-s-champions-league-matchday-6-preview-bayern-vs-bar/",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=105",
+    "https://www.nerazzurridaily.com/go/email/?ed=105&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=105",
+    "https://www.nerazzurridaily.com/go/vote/?ed=105&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=105&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-105/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "ec4c813c31449155b75920db7f76c52e",
+  "chars": 28024,
+  "bytes": 28192
+ }
+}
