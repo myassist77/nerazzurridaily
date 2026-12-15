@@ -488,5 +488,12 @@
   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n4nglbrdxg2v",
   "posted_at_utc": "2026-12-14T17:11:41Z",
   "attempts": 1
+ },
+ "ed105-video": {
+  "state": "PUBLISHED",
+  "uri": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n4pi6wqvma2n",
+  "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n4pi6wqvma2n",
+  "posted_at_utc": "2026-12-15T12:45:54Z",
+  "attempts": 1
  }
 }
