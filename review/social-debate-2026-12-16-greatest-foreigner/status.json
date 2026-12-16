@@ -1,0 +1,86 @@
+{
+ "job": "debate-2026-12-16-greatest-foreigner",
+ "kind": "debate",
+ "name": "debate-2026-12-16-greatest-foreigner",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-16T17:25:33+00:00",
+ "run_id": "49858144173",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49858144173",
+ "files": {
+  "assets/video/debate-2026-12-16-greatest-foreigner.mp4": {
+   "bytes": 2738033,
+   "md5": "47f3d8183f1c97fea57e4c3f42d1189f",
+   "sha256": "a58390e86ae53eb1f82c3b5726fe769e50a36d636f73e8b37f59155b6bb94053"
+  },
+  "assets/video/debate-2026-12-16-greatest-foreigner-thumb.png": {
+   "bytes": 307566,
+   "md5": "f0ce7882b73dd9f3fd34a6740140df0a",
+   "sha256": "9eaf24d6abc310cc5b13a7847c4e703916f1525c96b432806d12eb6068aa6969"
+  },
+  "assets/video/debate-2026-12-16-greatest-foreigner-thumb-9x16.png": {
+   "bytes": 620401,
+   "md5": "46800a68fd40e87fff3f1d5cc603c8a7",
+   "sha256": "d592ffcc9d31cd5fa40430a604972f2f193a8acd892c9d0a19333c2df3c6633d"
+  },
+  "data/tiktok-debate-2026-12-16-greatest-foreigner.json": {
+   "bytes": 777,
+   "md5": "79289e2c10aeda1a6a9ceea4835f29dc",
+   "sha256": "fe6d11152d701600ff8b3e709bbee0ee0de99caec8e9b3881d8d21691e4e5f25"
+  },
+  "data/youtube-debate-2026-12-16-greatest-foreigner.json": {
+   "bytes": 2397,
+   "md5": "635096ef096c775fb3df074624ae92c6",
+   "sha256": "cd2d291bb194b9201a232dd090a0fac4e7372f03ec07ad17ad9cdb1d95c15ac9"
+  },
+  "assets/qc/debate-contact.jpg": {
+   "bytes": 159664,
+   "md5": "ae450cd21066ba80370d9d94c1caa593",
+   "sha256": "1bee8089a57e9f67747b300e358420c60339b6f24cfb2f869fa966c9beb052e6"
+  }
+ },
+ "seconds": 37.53,
+ "beats": 7,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "37.533333"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "37.530000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/debate-2026-12-16-greatest-foreigner-voiced.mp4",
+  "thumb16": "build/pack/debate-2026-12-16-greatest-foreigner-thumb-16x9.png",
+  "thumb9": "build/pack/debate-2026-12-16-greatest-foreigner-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 2122979,
+  "md5": "10f10ea64881a8da1d82d3ebabb9e5b9",
+  "sha256": "0ef9455d262ed6de02d4f263aa6eef75b818f91d40a341cc85b6e706b061c3cc"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 36.53
+ },
+ "voice_log_tail": "b1: voice 3.39s → beat 3.86s\nb2: voice 2.79s → beat 3.24s\nb3: voice 6.61s → beat 7.02s\nb4: voice 6.83s → beat 7.4s\nb5: voice 3.29s → beat 3.74s\nb6: voice 4.84s → beat 5.29s\nb7: voice 5.50s → beat 5.98s\nPLAN OK build/beats.voiced.json — 7 beats, 36.53s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/debate-2026-12-16-greatest-foreigner.mp4 — 36.53s, 7 beats, silent (voice is mixed on by nd_voice.py); stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: debate-2026-12-16-greatest-foreigner-thumb-9x16.png, debate-2026-12-16-greatest-foreigner-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/debate-2026-12-16-greatest-foreigner-voiced.mp4 — 37.53s, AAC 48 kHz stereo, I: -16.4 LUFS Peak: -4.1 dBFS\n"
+}

@@ -1,0 +1,169 @@
+{
+ "name": "debate-2026-12-16-greatest-foreigner",
+ "thumbnail": {
+  "lines": [
+   "GREATEST FOREIGNER?"
+  ],
+  "left": {
+   "name": "LAUTARO",
+   "era": "2018– · 185 goals"
+  },
+  "right": {
+   "name": "ZANETTI",
+   "era": "1995–2014 · 858 games"
+  }
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "kind": "hook",
+   "eyebrow": "THE DEBATE · NO. 13",
+   "lines": [
+    "INTER'S",
+    "GREATEST",
+    "FOREIGNER?"
+   ],
+   "sub": "pick one · fight in the comments",
+   "duration": 3.86,
+   "vo": "The greatest foreign player in [Inter] history. Pick one."
+  },
+  {
+   "id": "b2",
+   "kind": "lineup",
+   "kicker": "THE CONTENDERS · THE YEARS",
+   "rows": [
+    {
+     "name": "Ronaldo",
+     "era": "BRA · 1997–2002"
+    },
+    {
+     "name": "Zanetti",
+     "era": "ARG · 1995–2014"
+    },
+    {
+     "name": "Cambiasso",
+     "era": "ARG · 2004–2014"
+    },
+    {
+     "name": "Sneijder",
+     "era": "NED · 2009–2013"
+    },
+    {
+     "name": "Milito",
+     "era": "ARG · 2009–2014"
+    },
+    {
+     "name": "Lautaro",
+     "era": "ARG · 2018–"
+    }
+   ],
+   "duration": 3.24,
+   "vo": "Six contenders. Four are Argentine."
+  },
+  {
+   "id": "b3",
+   "kind": "card",
+   "kicker": "THE CASE · LAUTARO",
+   "number": 185,
+   "suffix": "",
+   "label": "Inter goals · third all-time",
+   "name": "Lautaro Martínez",
+   "facts": [
+    "Captain since 2023",
+    "3 Scudetti · 9 trophies",
+    "Serie A top scorer 2024 & 2026"
+   ],
+   "source": "inter.it · Dec 13, 2026",
+   "duration": 7.02,
+   "vo": "[Lautaro Martínez]. one hundred eighty-five goals, third in club history. Captain for two [Scudetti]."
+  },
+  {
+   "id": "b4",
+   "kind": "card",
+   "kicker": "THE COUNTER · ZANETTI",
+   "number": 858,
+   "suffix": "",
+   "label": "Inter games · the club record",
+   "name": "Javier Zanetti",
+   "facts": [
+    "16 trophies · 5 Scudetti",
+    "13 years as captain",
+    "Lifted the 2010 treble"
+   ],
+   "source": "inter.it Hall of Fame",
+   "duration": 7.4,
+   "vo": "The counter: [Javier Zanetti]. eight hundred fifty-eight games, sixteen trophies, thirteen years with the armband."
+  },
+  {
+   "id": "b5",
+   "kind": "versus",
+   "left": {
+    "name": "LAUTARO",
+    "era": "2018 –"
+   },
+   "right": {
+    "name": "ZANETTI",
+    "era": "1995 – 2014"
+   },
+   "rows": [
+    {
+     "label": "Inter goals",
+     "l": 185,
+     "r": 21,
+     "win": "l"
+    },
+    {
+     "label": "Trophies",
+     "l": 9,
+     "r": 16,
+     "win": "r"
+    },
+    {
+     "label": "Scudetti",
+     "l": 3,
+     "r": 5,
+     "win": "r"
+    },
+    {
+     "label": "Serie A top scorer",
+     "l": 2,
+     "r": 0,
+     "win": "l"
+    }
+   ],
+   "duration": 3.74,
+   "vo": "[Zanetti] wins the medals. [Lautaro] wins the goals."
+  },
+  {
+   "id": "b6",
+   "kind": "verdict",
+   "stamp": "OUR PICK",
+   "name": "Lautaro Martínez",
+   "lines": [
+    "The legend is Zanetti —",
+    "the player is Lautaro"
+   ],
+   "duration": 5.29,
+   "vo": "Our pick: [Lautaro]. The legend is [Zanetti]. The best player is [Lautaro]."
+  },
+  {
+   "id": "b7",
+   "kind": "end",
+   "lines": [
+    "YOUR",
+    "PICK?"
+   ],
+   "ask": "reply in the comments",
+   "duration": 5.98,
+   "vo": "Your pick? Reply below. [Inter] press in English at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 36.53
+ }
+}
