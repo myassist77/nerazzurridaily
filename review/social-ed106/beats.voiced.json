@@ -1,0 +1,117 @@
+{
+ "n": 106,
+ "date": "2026-12-16",
+ "slug": "women-must-win",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · UEFA.COM",
+   "big": "12",
+   "lines_a": [
+    "GO",
+    "THROUGH."
+   ],
+   "lines_b": [
+    "INTER WOMEN",
+    "ARE 14TH."
+   ],
+   "pill": "REPORTED · BASTONI NEAR RETURN",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 3.93,
+   "eyebrow": "EDITION NO. 106 · DECEMBER 16",
+   "lines": [
+    "NO PRESSURE, INTER WOMEN?",
+    "THIS IS A MUST-WIN."
+   ],
+   "vo": "No pressure? [Inter] Women have to beat Arsenal today."
+  },
+  {
+   "id": "claim",
+   "kind": "quote",
+   "register": "CONFIRMED",
+   "duration": 6.23,
+   "kicker": "CONFIRMED · INTER.IT · DEC 15",
+   "lines": [
+    "Non abbiamo pressioni perché giochiamo contro la squadra campione del mondo"
+   ],
+   "sub": [
+    "SASSARINI, HEAD COACH: WE FEEL NO PRESSURE,",
+    "WE’RE PLAYING THE WORLD CHAMPIONS"
+   ],
+   "vo": "Coach [Sassarini] told the club: we feel no pressure, because we're playing the world champions."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.14,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "NICE LINE.",
+    "BUT IT’S WIN",
+    "OR GO HOME."
+   ],
+   "vo": "Nice line. We don't buy it. It's win, or Europe is over."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 6.1,
+   "kicker": "CONFIRMED · UEFA.COM · DEC 15",
+   "lines": [
+    "INTER ARE 14TH.",
+    "ONLY 12",
+    "GO THROUGH."
+   ],
+   "sub": [
+    "EVEN A WIN TODAY NEEDS HELP",
+    "FROM OTHER RESULTS"
+   ],
+   "vo": "UEFA's table has [Inter] fourteenth. Only twelve go through, and even a win needs help."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 3.52,
+   "kicker": "TODAY",
+   "lines": [
+    "ARSENAL",
+    "HOME"
+   ],
+   "sub_top": "INTER WOMEN · CHAMPIONS LEAGUE · MONZA",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: PARAMOUNT+",
+    "MEN: LECCE AWAY, FRI, 2:45 PM ET"
+   ],
+   "vo": "Today, three PM Eastern, on Paramount Plus."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 6.68,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Will [Inter] Women win, yes or no? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.6
+ }
+}

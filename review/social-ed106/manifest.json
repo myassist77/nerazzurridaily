@@ -1,0 +1,126 @@
+{
+ "edition": 106,
+ "date": "2026-12-16",
+ "slug": "women-must-win",
+ "format": "daily",
+ "hook": "No pressure, Inter Women? This is a must-win.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-106/",
+ "edition_json_sha256": "7f98df6de4b2165fdf4a1cc41ee480639aefc5558f527936b0a244ecdfcd104e",
+ "brevo": {
+  "campaign_id": 95,
+  "status": "sent",
+  "sent": "2026-12-16T05:52:21-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-16-ed106-women-must-win-voiced.mp4",
+  "seconds": 31.6,
+  "beats": 6,
+  "bytes": 1600006,
+  "md5": "17459d1d1c1d106c73e3ab719cb3053e",
+  "sha256": "28922b9f35446c80f9bd86c8ba6ec49db601ecfd14e98b6aaa56050aadded8f6",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.600000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.6
+  }
+ },
+ "stories": [
+  {
+   "story": "Sassarini: no pressure, we’re playing the world champions",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 15",
+   "beat": "claim"
+  },
+  {
+   "story": "Inter Women 14th, only 12 go through, even a win needs help",
+   "register": "CONFIRMED",
+   "source": "UEFA.com · Dec 15",
+   "beat": "turn"
+  },
+  {
+   "story": "Bastoni close to a return at Lecce",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 16",
+   "beat": "thumbnail pill only"
+  }
+ ],
+ "youtube_title": "“No pressure”? Inter Women HAVE to beat Arsenal.",
+ "pinned_question": "Will Inter Women win, yes or no?",
+ "next_fixture": "Inter Women vs Arsenal · Wed, Dec 16 · 3:00 PM ET · 21:00 CET · Champions League · US TV: Paramount+ (men: Lecce away, Fri, Dec 18, 2:45 PM ET)",
+ "thumbnail": {
+  "style": "number",
+  "big": "12"
+ },
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49790073827",
+  "built_at_utc": "2026-12-16T11:54:16+00:00",
+  "seconds": 31.6,
+  "beats": 6,
+  "files": {
+   "assets/video/ed106.mp4": {
+    "bytes": 1470561,
+    "md5": "3ba42f5712ef381378678ef37e2c5995",
+    "sha256": "7bd6b6ec0e1e99c45d9ab5e23c0b93b96531b64ba8a14ff00857dc7685f85c66"
+   },
+   "assets/video/ed106-thumb.png": {
+    "bytes": 51083,
+    "md5": "f9e5ef0a53f101d95aab286c50d494b1",
+    "sha256": "062643bf9958f0588691f7112b4a491e8845bd6d014b71fc8dca0a3207893e0f"
+   },
+   "assets/video/ed106-thumb-9x16.png": {
+    "bytes": 69288,
+    "md5": "4449c4200c617400cdf72a18a069818c",
+    "sha256": "bdbee5891cfdba8be3478f717574cd72003daf0c147b3e11947b90a76dfd5120"
+   },
+   "data/tiktok-ed106.json": {
+    "bytes": 642,
+    "md5": "82eed95bcc18368c444533030dc68462",
+    "sha256": "d305372ec7efdcb4ec4e5a69a30ad19233b56a7e8ca4bd03dd6ed805fc6ecfae"
+   },
+   "data/youtube-ed106.json": {
+    "bytes": 1634,
+    "md5": "f0444223d80a98c22a19101eb754a7a9",
+    "sha256": "0bc6e84f64a64c4cc7615c44cc1b00a6da6615d9a58df314351e8a9c4aa6d3db"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 138733,
+    "md5": "9b824f26d1560d7f5a138b2ec5ef353b",
+    "sha256": "f8254c59650a6a15b8c2db94937c71c48d8d28dc5e640e6687c37f67218993b3"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 69288,
+    "md5": "4449c4200c617400cdf72a18a069818c",
+    "sha256": "bdbee5891cfdba8be3478f717574cd72003daf0c147b3e11947b90a76dfd5120"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 51083,
+    "md5": "f9e5ef0a53f101d95aab286c50d494b1",
+    "sha256": "062643bf9958f0588691f7112b4a491e8845bd6d014b71fc8dca0a3207893e0f"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.6
+  },
+  "passed": true
+ }
+}

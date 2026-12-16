@@ -1,0 +1,96 @@
+{
+ "job": "ed106",
+ "kind": "daily",
+ "name": "ND-2026-12-16-ed106-women-must-win",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-16T11:54:16+00:00",
+ "run_id": "49790073827",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/49790073827",
+ "files": {
+  "assets/video/ed106.mp4": {
+   "bytes": 1470561,
+   "md5": "3ba42f5712ef381378678ef37e2c5995",
+   "sha256": "7bd6b6ec0e1e99c45d9ab5e23c0b93b96531b64ba8a14ff00857dc7685f85c66"
+  },
+  "assets/video/ed106-thumb.png": {
+   "bytes": 51083,
+   "md5": "f9e5ef0a53f101d95aab286c50d494b1",
+   "sha256": "062643bf9958f0588691f7112b4a491e8845bd6d014b71fc8dca0a3207893e0f"
+  },
+  "assets/video/ed106-thumb-9x16.png": {
+   "bytes": 69288,
+   "md5": "4449c4200c617400cdf72a18a069818c",
+   "sha256": "bdbee5891cfdba8be3478f717574cd72003daf0c147b3e11947b90a76dfd5120"
+  },
+  "data/tiktok-ed106.json": {
+   "bytes": 642,
+   "md5": "82eed95bcc18368c444533030dc68462",
+   "sha256": "d305372ec7efdcb4ec4e5a69a30ad19233b56a7e8ca4bd03dd6ed805fc6ecfae"
+  },
+  "data/youtube-ed106.json": {
+   "bytes": 1634,
+   "md5": "f0444223d80a98c22a19101eb754a7a9",
+   "sha256": "0bc6e84f64a64c4cc7615c44cc1b00a6da6615d9a58df314351e8a9c4aa6d3db"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 138733,
+   "md5": "9b824f26d1560d7f5a138b2ec5ef353b",
+   "sha256": "f8254c59650a6a15b8c2db94937c71c48d8d28dc5e640e6687c37f67218993b3"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 69288,
+   "md5": "4449c4200c617400cdf72a18a069818c",
+   "sha256": "bdbee5891cfdba8be3478f717574cd72003daf0c147b3e11947b90a76dfd5120"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 51083,
+   "md5": "f9e5ef0a53f101d95aab286c50d494b1",
+   "sha256": "062643bf9958f0588691f7112b4a491e8845bd6d014b71fc8dca0a3207893e0f"
+  }
+ },
+ "seconds": 31.6,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "31.600000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.600000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-16-ed106-women-must-win-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-16-ed106-women-must-win-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-16-ed106-women-must-win-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 1002011,
+  "md5": "5e34236b0e65f0b64d7f6e824046ba21",
+  "sha256": "da48200ccd8d7318c921148651f74f704573df4ee2394740d021541e1b526a31"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.6
+ },
+ "voice_log_tail": "cover: voice 3.43s → beat 3.93s\nclaim: voice 5.80s → beat 6.23s\ntake: voice 3.63s → beat 4.14s\nturn: voice 5.65s → beat 6.1s\nnext: voice 3.05s → beat 3.52s\nend: voice 6.25s → beat 6.68s\nPLAN OK build/beats.voiced.json — 6 beats, 30.6s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-16-ed106-women-must-win.mp4 — 30.60s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-16-ed106-women-must-win-thumb-9x16.png, ND-2026-12-16-ed106-women-must-win-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-16-ed106-women-must-win-voiced.mp4 — 31.60s, AAC 48 kHz stereo, I: -16.5 LUFS Peak: -4.1 dBFS\n"
+}
