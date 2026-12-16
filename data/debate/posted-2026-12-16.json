@@ -5,17 +5,19 @@
  "tiktok": {
   "post_id": "cmxqgvn3k0d7lqu077c1foauc",
   "posted_at_utc": "2026-12-16T18:32:00Z",
-  "state": "SUBMITTED",
-  "url": "https://platform.postiz.com/p/cmxqgvn3k0d7lqu077c1foauc?share=true"
+  "state": "PUBLISHED",
+  "url": "https://platform.postiz.com/p/cmxqgvn3k0d7lqu077c1foauc?share=true",
+  "note": "Postiz INTEGRATION_LIST showed reconnectSuggested: true for the TikTok channel; the post still published."
  },
  "youtube": {
   "post_id": "cmxqgw48v0db5pa06x6trfvpk",
   "posted_at_utc": "2026-12-16T18:33:00Z",
-  "state": "SUBMITTED",
+  "state": "PUBLISHED",
   "video_id": null,
   "url": "https://platform.postiz.com/p/cmxqgw48v0db5pa06x6trfvpk?share=true",
   "privacy": "public",
-  "comment": "unknown"
+  "comment": "unknown",
+  "note": "video id not read: YouTube Data API quota exceeded (403 quotaExceeded) at verification on Dec 16, 2026, and the channel RSS feed is not reachable from the session; Postiz state PUBLISHED"
  },
- "updated_at_utc": "2026-12-16T18:33:30Z"
+ "updated_at_utc": "2026-12-16T18:38:00Z"
 }
