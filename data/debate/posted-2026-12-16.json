@@ -8,6 +8,14 @@
   "state": "SUBMITTED",
   "url": "https://platform.postiz.com/p/cmxqgvn3k0d7lqu077c1foauc?share=true"
  },
- "youtube": null,
- "updated_at_utc": "2026-12-16T18:32:30Z"
+ "youtube": {
+  "post_id": "cmxqgw48v0db5pa06x6trfvpk",
+  "posted_at_utc": "2026-12-16T18:33:00Z",
+  "state": "SUBMITTED",
+  "video_id": null,
+  "url": "https://platform.postiz.com/p/cmxqgw48v0db5pa06x6trfvpk?share=true",
+  "privacy": "public",
+  "comment": "unknown"
+ },
+ "updated_at_utc": "2026-12-16T18:33:30Z"
 }
