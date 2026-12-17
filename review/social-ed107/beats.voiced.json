@@ -1,0 +1,117 @@
+{
+ "n": 107,
+ "date": "2026-12-17",
+ "slug": "women-out-of-europe",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "6-1",
+   "lines_a": [
+    "INTER",
+    "WOMEN"
+   ],
+   "lines_b": [
+    "OUT OF",
+    "EUROPE."
+   ],
+   "pill": "REPORTED · CALHANOGLU NEAR DEAL",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 3.82,
+   "eyebrow": "EDITION NO. 107 · DECEMBER 17",
+   "lines": [
+    "OUT OF EUROPE.",
+    "INTER WOMEN",
+    "WEREN’T READY."
+   ],
+   "vo": "[Inter] Women are out of Europe. They weren't ready for it."
+  },
+  {
+   "id": "claim",
+   "kind": "result",
+   "register": "CONFIRMED",
+   "duration": 5.83,
+   "kicker": "CONFIRMED · INTER.IT · DEC 16",
+   "home": "INTER WOMEN",
+   "away": "ARSENAL",
+   "score_home": 1,
+   "score_away": 6,
+   "inter": "home",
+   "sub": [
+    "BUGEJA 64′ · RUSSO HAT TRICK",
+    "INTER FINISH 14TH"
+   ],
+   "vo": "The club's own report: Arsenal won six one in [Monza]. [Inter] finished fourteenth."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 3.76,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "SIX GOALS",
+    "ISN’T BAD LUCK.",
+    "BUY PLAYERS."
+   ],
+   "vo": "Six goals isn't bad luck. Spend money on this team."
+  },
+  {
+   "id": "turn",
+   "kind": "quote",
+   "register": "CONFIRMED",
+   "duration": 5.36,
+   "kicker": "CONFIRMED · INTER TV · DEC 16",
+   "lines": [
+    "c’è differenza di valori e di esperienza con queste squadre"
+   ],
+   "sub": [
+    "SASSARINI, HEAD COACH: THERE IS A GAP IN",
+    "QUALITY AND EXPERIENCE WITH THESE TEAMS"
+   ],
+   "vo": "Coach [Sassarini] told [Inter] TV there's a gap in quality and experience."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.57,
+   "kicker": "NEXT UP · MEN",
+   "lines": [
+    "LECCE",
+    "AWAY"
+   ],
+   "sub_top": "FRI, DEC 18 · SERIE A · MATCHDAY 16",
+   "big": "2:45 PM ET",
+   "sub": [
+    "20:45 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "The men play at [Lecce] tomorrow, two forty-five PM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.47,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Should [Inter] spend more on the women, yes or no? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.81
+ }
+}

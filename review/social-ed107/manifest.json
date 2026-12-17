@@ -1,0 +1,126 @@
+{
+ "edition": 107,
+ "date": "2026-12-17",
+ "slug": "women-out-of-europe",
+ "format": "daily",
+ "hook": "Out of Europe. Inter Women weren’t ready.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-107/",
+ "edition_json_sha256": "f71d07b5e618b77c52ef137b7b2b9a3786be45e3e0aff9fd592cdb972928d777",
+ "brevo": {
+  "campaign_id": 96,
+  "status": "sent",
+  "sent": "2026-12-17T05:52:57-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-17-ed107-women-out-of-europe-voiced.mp4",
+  "seconds": 31.83,
+  "beats": 6,
+  "bytes": 1652914,
+  "md5": "545250413b5948f6098614054d8e31d8",
+  "sha256": "57907d7eb06812d58481a9b4661fa55bc96370c3017f3f8230e7fff3d90834b9",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.810000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.81
+  }
+ },
+ "stories": [
+  {
+   "story": "Inter Women 1–6 Arsenal, out of the Champions League in 14th",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 16",
+   "beat": "claim"
+  },
+  {
+   "story": "Sassarini: a gap in quality and experience",
+   "register": "CONFIRMED",
+   "source": "Inter TV via Inter.it · Dec 16",
+   "beat": "turn"
+  },
+  {
+   "story": "Calhanoglu close to a new contract",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 17",
+   "beat": "thumbnail pill only"
+  }
+ ],
+ "youtube_title": "Inter Women are OUT of Europe. Were they ever ready?",
+ "pinned_question": "Should Inter spend more on the women’s team, yes or no?",
+ "next_fixture": "Lecce vs Inter · Fri, Dec 18 · 2:45 PM ET · 20:45 CET · Serie A · US TV: Paramount+",
+ "thumbnail": {
+  "style": "number",
+  "big": "6-1"
+ },
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50046520457",
+  "built_at_utc": "2026-12-17T11:55:19+00:00",
+  "seconds": 31.83,
+  "beats": 6,
+  "files": {
+   "assets/video/ed107.mp4": {
+    "bytes": 1476769,
+    "md5": "3d8691a71169ce0018ca8a00db0f8075",
+    "sha256": "b62a2eb387820da212b64ef93e6a68c9a93adfdc282f58e01d104f6e67fda87e"
+   },
+   "assets/video/ed107-thumb.png": {
+    "bytes": 48588,
+    "md5": "403b7caefa18ae081ec89414f519c128",
+    "sha256": "a5addd6816542d1329006b5517bf19373611907b473017f5cb543aaf6a2023f1"
+   },
+   "assets/video/ed107-thumb-9x16.png": {
+    "bytes": 65874,
+    "md5": "7fc8b0219a8875dc917260c6c55cf17d",
+    "sha256": "54abdb37cf7c438a17bcbb0e244a14138236d73235e561cf73c0ed8380902f8f"
+   },
+   "data/tiktok-ed107.json": {
+    "bytes": 711,
+    "md5": "79404595ba2e2bc1be2212530ac5ad50",
+    "sha256": "f12e1e2f5faf2dd72c26f0d724ff898d95225a3587fbdabe0378a79d96ba3e3a"
+   },
+   "data/youtube-ed107.json": {
+    "bytes": 1553,
+    "md5": "d8502311d31536ee6b1e9b0b59b3e08e",
+    "sha256": "e3c46973b1de1fe139ac5278d8936d393c26e3282eef73b3af53b5d86e1ac6dc"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 129168,
+    "md5": "19acf8c51d81b4ea54da8dd3be9a1c69",
+    "sha256": "7c37d505ac4093e9850e85206c9a6b52e454615a81b455c0b915efa7ee5fb687"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 65874,
+    "md5": "7fc8b0219a8875dc917260c6c55cf17d",
+    "sha256": "54abdb37cf7c438a17bcbb0e244a14138236d73235e561cf73c0ed8380902f8f"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 48588,
+    "md5": "403b7caefa18ae081ec89414f519c128",
+    "sha256": "a5addd6816542d1329006b5517bf19373611907b473017f5cb543aaf6a2023f1"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.81
+  },
+  "passed": true
+ }
+}
