@@ -1,0 +1,172 @@
+{
+ "n": 107,
+ "built_at_utc": "2026-12-17T10:39:45+00:00",
+ "run_id": "50033489177",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50033489177",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-107/index.html": "c0a25e48b78f29689eaed448c278a168",
+  "assets/mast/edition-107.png": "506d879750caf6cd65f766adc163b219",
+  "data/edition-107.json": "fb56428a1c1971ca4379ce803eb206ef",
+  "index.html": "9ac4844285ba25c130ae8844499ca159",
+  "subscribe/index.html": "920e0e4ea80998fd6f708a1c6e417c81",
+  "fixtures/index.html": "8f6249883a43f3d7d84ecef7dabc2570",
+  "feed.xml": "ff1a91086b4e46a20533150df8a52e5f",
+  "sitemap.xml": "a5ebb585cfd8f61185b999f41f06c856"
+ },
+ "title": "Inter Women are out of Europe after a 6–1 loss to Arsenal",
+ "date": "2026-12-17",
+ "masthead": {
+  "bytes": 5981,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 107,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 31 words: “David Sassarini, their head coach, told Inter TV that “c’è differenza di valori e di esperienza con queste squ…”",
+   "sentences: 33 words: “GAZZETTA DELLO SPORT · CÉSAR LUIS MERLO · VIA FCINTERNEWS · DEC 16 · DEC 17 Alessandro Bastoni, the defender, …”"
+  ],
+  "info": {
+   "prose_words": 474,
+   "read_seconds": 119,
+   "avg_sentence_words": 15.5,
+   "flesch_reading_ease": 58.4,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 17"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/2026/12/16/thuram-bastoni-inter-lecce-news",
+    "https://uslecce.it/lecce-inter-la-designazione-arbitrale/",
+    "https://www.affaritaliani.it/sport/serie-a-risultati-classifica-quindicesima-giornata.html",
+    "https://www.calcioefinanza.it/2026/12/17/rinnovo-calhanoglu-cifre-inter-stipendio/",
+    "https://www.espn.com/soccer/report/_/gameId/401916971",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/arbitri-16esima-giornata-lecce-inter-sacchi-ghersini-marini-var-1025632",
+    "https://www.fcinternews.it/focus/i-cds-i-portiere-chivu-sceglie-alternanza-pepo-provedel-1025681",
+    "https://www.fcinternews.it/focus/i-dall-argentina-i-estudiantes-deciso-riscattare-palacios-1025677",
+    "https://www.fcinternews.it/in-primo-piano/i-gds-i-inter-calhanoglu-svolta-rinnovo-turco-accetta-riduzione-ingaggio-1025680",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/Lautaro-martinez-goals-inter-serie-a",
+    "https://www.inter.it/en/news/inter-women-arsenal-uefa-women-champions-league-2026-27",
+    "https://www.inter.it/en/news/serie-a-2026-27-calendar-dates-times-20-21-matchday",
+    "https://www.inter.it/it/notizie/annuncio-conferenza-stampa-chivu-lecce-inter-serie-a-26-27",
+    "https://www.inter.it/it/notizie/lecce-inter-analisi-avversario-serie-a-2026-27",
+    "https://www.inter.it/it/notizie/sassarini-bugeja-intervista-post-inter-women-arsenal-champions-league-2026-27",
+    "https://www.inter.it/it/notizie/uefa-womens-champions-league-classifica-e-calendario",
+    "https://www.linterista.it/primo-piano/torna-provedel-minuto-corriere-sport-sicuro-chivu-cambia-portiere-206408",
+    "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-matches/",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-re/",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=107",
+    "https://www.nerazzurridaily.com/go/email/?ed=107&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=107",
+    "https://www.nerazzurridaily.com/go/vote/?ed=107&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=107&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-107/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "46389150bfb7c18ea06df7aa4c1a07c1",
+  "chars": 28144,
+  "bytes": 28328
+ }
+}
