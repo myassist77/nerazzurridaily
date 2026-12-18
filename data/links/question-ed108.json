@@ -1,0 +1,20 @@
+{
+ "n": 108,
+ "date": "2026-12-18",
+ "question": "Martínez or Provedel: who should start in goal for Inter?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n4xihhkaij2r",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n4xihhkaij2r",
+   "posted_at_utc": "2026-12-18T17:11:58Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmxt8w5hv083lp507b2pq1ya8",
+   "error": "Postiz still showed state QUEUE on both reads, last at 2026-12-18T17:16Z"
+  }
+ }
+}
