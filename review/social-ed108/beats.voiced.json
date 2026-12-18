@@ -1,0 +1,115 @@
+{
+ "n": 108,
+ "date": "2026-12-18",
+ "slug": "keeper-call",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "3",
+   "lines_a": [
+    "GAMES,",
+    "NO WIN."
+   ],
+   "lines_b": [
+    "WHO’S IN",
+    "GOAL?"
+   ],
+   "pill": "REPORTED · STONES TO CHELSEA?",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.4,
+   "eyebrow": "EDITION NO. 108 · DECEMBER 18",
+   "lines": [
+    "INTER’S KEEPER",
+    "DESERVES TO START."
+   ],
+   "vo": "Fans booed [Josep Martínez]. [Inter] should start him anyway."
+  },
+  {
+   "id": "claim",
+   "kind": "quote",
+   "register": "CONFIRMED",
+   "duration": 5.08,
+   "kicker": "CONFIRMED · INTER.IT · DEC 17",
+   "lines": [
+    "I think the boos directed at Pepo were unjustified"
+   ],
+   "sub": [
+    "CHIVU, HEAD COACH, ON JOSEP MARTÍNEZ"
+   ],
+   "vo": "On the club's site, head coach [Cristian Chivu] called the boos unjustified."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 3.88,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "BACKING HIM",
+    "MEANS",
+    "PLAYING HIM."
+   ],
+   "vo": "Backing a keeper means playing him, not just defending him."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.53,
+   "kicker": "REPORTED · GAZZETTA, CORRIERE · DEC 17–18",
+   "lines": [
+    "PROVEDEL",
+    "EXPECTED",
+    "IN GOAL"
+   ],
+   "sub": [
+    "BOTH PAPERS ALSO HAVE BISSECK",
+    "IN THE BACK THREE"
+   ],
+   "vo": "But [La Gazzetta dello Sport] and [Corriere dello Sport] both expect [Ivan Provedel] in goal today."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.01,
+   "kicker": "TODAY",
+   "lines": [
+    "LECCE",
+    "AWAY"
+   ],
+   "sub_top": "FRI, DEC 18 · SERIE A · MATCHDAY 16",
+   "big": "2:45 PM ET",
+   "sub": [
+    "20:45 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "[Lecce] away, today, two forty-five PM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.08,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "[Martínez] or [Provedel]: who should start? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.98
+ }
+}

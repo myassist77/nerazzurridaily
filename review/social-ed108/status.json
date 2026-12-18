@@ -1,0 +1,96 @@
+{
+ "job": "ed108",
+ "kind": "daily",
+ "name": "ND-2026-12-18-ed108-keeper-call",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-18T11:55:07+00:00",
+ "run_id": "50289631764",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50289631764",
+ "files": {
+  "assets/video/ed108.mp4": {
+   "bytes": 1367527,
+   "md5": "90b817c7cd44f09b66e80a2832a0d596",
+   "sha256": "d235240d5ba6c3226484c4e7126d2c96ed900ef21cb42f3089be84d7e3cadaf1"
+  },
+  "assets/video/ed108-thumb.png": {
+   "bytes": 57417,
+   "md5": "1bc5d96273d565207174a2b1b7d189dc",
+   "sha256": "8fa59ce45ca1b155612b4970e754575292f0c2690eb55e198a4563276cb6e203"
+  },
+  "assets/video/ed108-thumb-9x16.png": {
+   "bytes": 76550,
+   "md5": "1c54db6dd4f11795ae5352a46ef3a719",
+   "sha256": "5bdeb54a891025c4abdb323a7a935f6769334793b4f86416e9c3e19ab217f18f"
+  },
+  "data/tiktok-ed108.json": {
+   "bytes": 609,
+   "md5": "8cc4d70101954a62563ff00d105c7f87",
+   "sha256": "e83b29751e2c3bda714b2795b010bce05c71a432583ff36beef073662511f80e"
+  },
+  "data/youtube-ed108.json": {
+   "bytes": 1594,
+   "md5": "b34564dbb4f8ae697c0260cb510b64ec",
+   "sha256": "d33a8536cbf09851f944945577d77d7cde67cf49c1acf4025f41d0a0b46b750d"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 117863,
+   "md5": "68bf5673360e0a51df415bf44220d084",
+   "sha256": "a87a00217f4c5922aa01451b4ee09b66e2337305a7b9c5ec4875370a50cc1d17"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 76550,
+   "md5": "1c54db6dd4f11795ae5352a46ef3a719",
+   "sha256": "5bdeb54a891025c4abdb323a7a935f6769334793b4f86416e9c3e19ab217f18f"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 57417,
+   "md5": "1bc5d96273d565207174a2b1b7d189dc",
+   "sha256": "8fa59ce45ca1b155612b4970e754575292f0c2690eb55e198a4563276cb6e203"
+  }
+ },
+ "seconds": 31.98,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "31.933333"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.980000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-18-ed108-keeper-call-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-18-ed108-keeper-call-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-18-ed108-keeper-call-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 892824,
+  "md5": "1d27479fb24d2a7cf7f462d25f094dd9",
+  "sha256": "8fdf089ddebb20000c5ffb0c7c13f5087485e2d76e44daeab96c2a9209078da8"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.98
+ },
+ "voice_log_tail": "cover: voice 4.03s → beat 4.4s\nclaim: voice 4.65s → beat 5.08s\ntake: voice 3.48s → beat 3.88s\nturn: voice 6.02s → beat 6.53s\nnext: voice 3.52s → beat 4.01s\nend: voice 6.57s → beat 7.08s\nPLAN OK build/beats.voiced.json — 6 beats, 30.98s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-18-ed108-keeper-call.mp4 — 30.93s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-18-ed108-keeper-call-thumb-9x16.png, ND-2026-12-18-ed108-keeper-call-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-18-ed108-keeper-call-voiced.mp4 — 31.98s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -3.8 dBFS\n"
+}

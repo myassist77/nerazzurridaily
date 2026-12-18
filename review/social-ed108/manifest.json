@@ -1,0 +1,125 @@
+{
+ "edition": 108,
+ "date": "2026-12-18",
+ "slug": "keeper-call",
+ "format": "daily",
+ "hook": "Inter’s keeper deserves to start.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-108/",
+ "edition_json_sha256": "0962a2d6f4ebd3fc4287f75c8868373aff5f0f58a0fb966cad27b209114465f6",
+ "brevo": {
+  "campaign_id": 97,
+  "status": "sent",
+  "sent": "2026-12-18T05:53:57-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-18-ed108-keeper-call-voiced.mp4",
+  "seconds": 31.98,
+  "beats": 6,
+  "bytes": 1521160,
+  "md5": "4f02c20e14bdccfa2074656c7ff40dcf",
+  "sha256": "4713ee4b8933b70fc23acdab41a539f4a6002dd15f8322c6a8285803cc930364",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.980000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.98
+  }
+ },
+ "stories": [
+  {
+   "story": "Chivu: the boos for Josep Martínez were unjustified; Inter winless in three",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 17",
+   "beat": "claim, thumbnail"
+  },
+  {
+   "story": "Provedel expected to start in goal, Bisseck in the back three",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport, Corriere dello Sport via FCInterNews · Dec 17–18",
+   "beat": "turn"
+  },
+  {
+   "story": "Chelsea interested in John Stones",
+   "register": "REPORTED",
+   "source": "The Athletic via Goal · Dec 17",
+   "beat": "thumbnail pill only"
+  }
+ ],
+ "youtube_title": "Chivu defends Josep Martínez. So will Inter START him?",
+ "pinned_question": "Martínez or Provedel: who should start in goal for Inter?",
+ "next_fixture": "Lecce vs Inter · Fri, Dec 18 · 2:45 PM ET · 20:45 CET · Serie A · US TV: Paramount+",
+ "thumbnail": {
+  "style": "number",
+  "big": "3"
+ },
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50289631764",
+  "built_at_utc": "2026-12-18T11:55:07+00:00",
+  "seconds": 31.98,
+  "beats": 6,
+  "files": {
+   "assets/video/ed108.mp4": {
+    "bytes": 1367527,
+    "md5": "90b817c7cd44f09b66e80a2832a0d596",
+    "sha256": "d235240d5ba6c3226484c4e7126d2c96ed900ef21cb42f3089be84d7e3cadaf1"
+   },
+   "assets/video/ed108-thumb.png": {
+    "bytes": 57417,
+    "md5": "1bc5d96273d565207174a2b1b7d189dc",
+    "sha256": "8fa59ce45ca1b155612b4970e754575292f0c2690eb55e198a4563276cb6e203"
+   },
+   "assets/video/ed108-thumb-9x16.png": {
+    "bytes": 76550,
+    "md5": "1c54db6dd4f11795ae5352a46ef3a719",
+    "sha256": "5bdeb54a891025c4abdb323a7a935f6769334793b4f86416e9c3e19ab217f18f"
+   },
+   "data/tiktok-ed108.json": {
+    "bytes": 609,
+    "md5": "8cc4d70101954a62563ff00d105c7f87",
+    "sha256": "e83b29751e2c3bda714b2795b010bce05c71a432583ff36beef073662511f80e"
+   },
+   "data/youtube-ed108.json": {
+    "bytes": 1594,
+    "md5": "b34564dbb4f8ae697c0260cb510b64ec",
+    "sha256": "d33a8536cbf09851f944945577d77d7cde67cf49c1acf4025f41d0a0b46b750d"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 117863,
+    "md5": "68bf5673360e0a51df415bf44220d084",
+    "sha256": "a87a00217f4c5922aa01451b4ee09b66e2337305a7b9c5ec4875370a50cc1d17"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 76550,
+    "md5": "1c54db6dd4f11795ae5352a46ef3a719",
+    "sha256": "5bdeb54a891025c4abdb323a7a935f6769334793b4f86416e9c3e19ab217f18f"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 57417,
+    "md5": "1bc5d96273d565207174a2b1b7d189dc",
+    "sha256": "8fa59ce45ca1b155612b4970e754575292f0c2690eb55e198a4563276cb6e203"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.98
+  },
+  "passed": true
+ }
+}
