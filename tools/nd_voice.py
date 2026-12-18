@@ -67,6 +67,9 @@ FIX = {
     "Javier Zanetti": "havjˈɛr dzanˈetːi",
     # French: the Italian G2P stressed BAL-lon (THE DEBATE D08, Nov 11, 2026)
     "Ballon d'Or": "balˈɔn dˈɔr",
+    # Inter's keepers: the Italian G2P read Martínez as "mar-TEE-nets" and stressed pro-VE-del (Dec 18, 2026)
+    "Martínez": "martˈines", "Josep Martínez": "ʒuzˈɛp martˈines",
+    "Provedel": "provedˈɛl", "Ivan Provedel": "ˈivan provedˈɛl",
 }
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
