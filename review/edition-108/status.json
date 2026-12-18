@@ -1,0 +1,165 @@
+{
+ "n": 108,
+ "built_at_utc": "2026-12-18T10:40:18+00:00",
+ "run_id": "50278005902",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50278005902",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-108/index.html": "38e4ba81d6d4ad5446db4d5f277ae045",
+  "assets/mast/edition-108.png": "6eee835dda3b1749e5cb209e0d5b4d82",
+  "data/edition-108.json": "7d35c0bea176497677f4756951d02188",
+  "index.html": "de104cf646bc178970c59a064bf9fe37",
+  "subscribe/index.html": "3df3d9d0fc39016f85af0bc2193400ef",
+  "fixtures/index.html": "77b97a992246347109d821bdb6207c0a",
+  "feed.xml": "2c9689a6b9dc72a8df8a40105acd2738",
+  "sitemap.xml": "eb5b6283fde139b44ba2ad76bbdbcb5c"
+ },
+ "title": "Bisseck is back for Lecce as Chivu defends Martínez",
+ "date": "2026-12-18",
+ "masthead": {
+  "bytes": 6359,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 108,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [],
+  "info": {
+   "prose_words": 448,
+   "read_seconds": 113,
+   "avg_sentence_words": 13.8,
+   "flesch_reading_ease": 58.8,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 18"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/2026/12/17/lecce-inter-chivu-conferenza-video",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/i-sky-i-lecce-inter-diouf-convocato-gioca-spence-punto-assenti-1025728",
+    "https://www.fcinternews.it/focus/lecce-inter-probabile-formazione-1025749",
+    "https://www.fcinternews.it/rassegna/i-gds-i-chivu-spegne-incendi-riabbraccia-bisseck-scudo-martinez-1025752",
+    "https://www.fcinternews.it/rassegna/inter-lazio-sfida-scontri-diretti-1025753",
+    "https://www.fcinternews.it/rassegna/lecce-inter-probabile-formazione-bisseck-portiere-dubbi-1025754",
+    "https://www.flashscore.com/news/soccer-premier-league-flashscore-sources-stones-may-seek-premier-league-return-after-inter-struggles/lf2eoBHb/",
+    "https://www.goal.com/en/news/inter-chelsea-want-stones-in-january/blt1e7c93a982dcb7b1",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/lecce-vs-inter-guide-serie-a-2026-27",
+    "https://www.inter.it/en/news/official-statement-inter-bisseck",
+    "https://www.inter.it/en/news/press-conference-cristian-chivu-lecce-inter-serie-a-2026-27",
+    "https://www.inter.it/en/news/training-lecce-inter-eve-serie-a-2026-27",
+    "https://www.lazionews.eu/conferenze-stampa/gattuso-conferenza-stampa-vigilia-frosinone-lazio/",
+    "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-matches/",
+    "https://www.sslazio.it/it/video/pre-partita/serie-a-enilive-or-frosinone-lazio-la-conrenza-stampa-di-mister-gattuso-1f",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=108",
+    "https://www.nerazzurridaily.com/go/email/?ed=108&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=108",
+    "https://www.nerazzurridaily.com/go/vote/?ed=108&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=108&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-108/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "2f80cc04de5af819fbdec9948a6a9c54",
+  "chars": 27287,
+  "bytes": 27458
+ }
+}
