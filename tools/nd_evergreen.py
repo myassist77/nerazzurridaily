@@ -28,7 +28,8 @@ import datetime, glob, json, os, re
 
 WATCH = 'how-to-watch-inter-milan-in-the-usa'
 TRANSFERS = 'inter-milan-transfer-news'
-PATHS = ['results', 'injuries', WATCH, TRANSFERS]
+UCL = 'inter-milan-champions-league'   # growth build, Dec 18, 2026: tools/nd_growth_ucl.py
+PATHS = ['results', 'injuries', WATCH, TRANSFERS, UCL]
 MON = {'JAN': 1, 'FEB': 2, 'MAR': 3, 'APR': 4, 'MAY': 5, 'JUN': 6, 'JUL': 7, 'AUG': 8, 'SEP': 9, 'OCT': 10, 'NOV': 11, 'DEC': 12}
 MONTH3 = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 DAY3 = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
@@ -203,7 +204,7 @@ def _foot(R):
 
 def _more(skip):
     links = [('fixtures', 'Every kickoff in Eastern time'), ('results', 'Every result this season'), ('injuries', 'The injury log'),
-             (WATCH, 'How to watch in the US'), (TRANSFERS, 'Transfer news')]
+             (WATCH, 'How to watch in the US'), (TRANSFERS, 'Transfer news'), (UCL, 'Champions League')]
     return ('<p class="fx-note ev-more">' + ' &middot; '.join(f'<a href="/{p}/">{t}</a>' for p, t in links if p != skip) + '</p>')
 
 def _head(R, here, count):
@@ -643,7 +644,13 @@ def build_matches(R, count):
 
 
 # ------------------------------------------------------------------ entry points
-RENDERERS = {'results': render_results, 'injuries': render_injuries, WATCH: render_watch, TRANSFERS: render_transfers}
+def render_ucl(R, count, first_iso):
+    """/inter-milan-champions-league/ - the men's Champions League results, scorers and remaining fixtures (tools/nd_growth_ucl.py)."""
+    import sys
+    import nd_growth_ucl as G
+    return G.render(sys.modules[__name__], R, count)
+
+RENDERERS = {'results': render_results, 'injuries': render_injuries, WATCH: render_watch, TRANSFERS: render_transfers, UCL: render_ucl}
 
 def render_404(R):
     """404.html - the "Page not found" page, with the header, navigation, signup form and footer of the reference pages
