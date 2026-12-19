@@ -1,0 +1,117 @@
+{
+ "n": 109,
+ "date": "2026-12-19",
+ "slug": "better-than-chivu-says",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "5-1",
+   "lines_a": [
+    "INTER WIN",
+    "AT LECCE."
+   ],
+   "lines_b": [
+    "BARELLA",
+    "GOT TWO."
+   ],
+   "pill": "REPORTED · ZIELINSKI TO START?",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 3.18,
+   "eyebrow": "EDITION NO. 109 · DECEMBER 19",
+   "lines": [
+    "INTER ARE BETTER",
+    "THAN CHIVU SAYS."
+   ],
+   "vo": "[Inter] are better than their own coach says they are."
+  },
+  {
+   "id": "claim",
+   "kind": "result",
+   "register": "CONFIRMED",
+   "duration": 6.17,
+   "kicker": "CONFIRMED · INTER.IT · DEC 18",
+   "home": "LECCE",
+   "away": "INTER",
+   "score_home": 1,
+   "score_away": 5,
+   "inter": "away",
+   "sub": [
+    "BARELLA 17′, 43′ · ESPOSITO 15′",
+    "THURAM 64′ · BONNY 83′ · GEUBBELS 56′ (LECCE)"
+   ],
+   "vo": "The club's own report: [Inter] won five one at [Lecce]. [Nicolò Barella] scored twice."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.91,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "UNDERDOGS",
+    "DON’T SCORE",
+    "FIVE AWAY."
+   ],
+   "vo": "Underdogs don't score five away from home. So stop talking like one."
+  },
+  {
+   "id": "turn",
+   "kind": "quote",
+   "register": "CONFIRMED",
+   "duration": 6.7,
+   "kicker": "CONFIRMED · INTER.IT · DEC 18",
+   "lines": [
+    "La Lazio è favorita"
+   ],
+   "sub": [
+    "CHIVU, HEAD COACH: LAZIO ARE THE FAVORITES",
+    "LAZIO 42 POINTS, UNBEATEN · INTER 37"
+   ],
+   "vo": "But on the club's site, [Cristian Chivu] calls [Lazio] the favorites. They're unbeaten, five points clear."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 3.8,
+   "kicker": "NEXT UP · SUPER CUP",
+   "lines": [
+    "LAZIO",
+    "AT SAN SIRO"
+   ],
+   "sub_top": "TUE, DEC 22 · SUPER CUP",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: PARAMOUNT+",
+    "CBS SPORTS NETWORK"
+   ],
+   "vo": "They meet Tuesday in the Super Cup, three PM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.02,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "[Inter] or [Lazio]: who wins the title? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.78
+ }
+}

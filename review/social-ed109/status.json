@@ -1,0 +1,96 @@
+{
+ "job": "ed109",
+ "kind": "daily",
+ "name": "ND-2026-12-19-ed109-better-than-chivu-says",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-19T11:53:55+00:00",
+ "run_id": "50483870297",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50483870297",
+ "files": {
+  "assets/video/ed109.mp4": {
+   "bytes": 1395894,
+   "md5": "df8ff3fecabebb08f72b0615adef0e2f",
+   "sha256": "6f9e7992ad3d9e1ebe11ac18a4af0291ad3b8ec15c19195305b17a8423a32c39"
+  },
+  "assets/video/ed109-thumb.png": {
+   "bytes": 49955,
+   "md5": "7463aa4df1823a5d91851986be2114e6",
+   "sha256": "a4f296206b366f613f36015d231fa9201db9e412c151c5f255cbc26be3c25822"
+  },
+  "assets/video/ed109-thumb-9x16.png": {
+   "bytes": 67678,
+   "md5": "51172f3e92e351ce5b9c6f3d3d649ef6",
+   "sha256": "a4b04582ba3ea5af348d752336dfbedd08004d252829705d919161e71ba76716"
+  },
+  "data/tiktok-ed109.json": {
+   "bytes": 634,
+   "md5": "3683eed223af80e77a5ac9711a266352",
+   "sha256": "34a2a6e135ad94f52fa34a6c6fa5665a24b13d5f3cf927a6db79c06d598ea24f"
+  },
+  "data/youtube-ed109.json": {
+   "bytes": 1549,
+   "md5": "741324b0e1981f331fe955f7d2639665",
+   "sha256": "51292f8cf218d799cc77836f8b340286c3421dba2bb7b3be4cd08514ca7fbf68"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 117092,
+   "md5": "7bb09d6eec22aa5b083761e5f7cfbacd",
+   "sha256": "afc2c2bc8e63a46feb6bafd78bfc087817df12e19d46f7cc82a3a76e7ec34796"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 67678,
+   "md5": "51172f3e92e351ce5b9c6f3d3d649ef6",
+   "sha256": "a4b04582ba3ea5af348d752336dfbedd08004d252829705d919161e71ba76716"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 49955,
+   "md5": "7463aa4df1823a5d91851986be2114e6",
+   "sha256": "a4f296206b366f613f36015d231fa9201db9e412c151c5f255cbc26be3c25822"
+  }
+ },
+ "seconds": 32.78,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "32.766667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.780000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-19-ed109-better-than-chivu-says-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-19-ed109-better-than-chivu-says-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-19-ed109-better-than-chivu-says-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 911042,
+  "md5": "2db229b3a8bd5f1113ee672a39f8b5fc",
+  "sha256": "b18adc438dc7e472411db89bfe0d470aeb6f374acd615aaa28122bd63ab32050"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.78
+ },
+ "voice_log_tail": "cover: voice 2.79s → beat 3.18s\nclaim: voice 5.80s → beat 6.17s\ntake: voice 4.39s → beat 4.91s\nturn: voice 6.29s → beat 6.7s\nnext: voice 3.33s → beat 3.8s\nend: voice 6.51s → beat 7.02s\nPLAN OK build/beats.voiced.json — 6 beats, 31.78s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-19-ed109-better-than-chivu-says.mp4 — 31.77s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-19-ed109-better-than-chivu-says-thumb-9x16.png, ND-2026-12-19-ed109-better-than-chivu-says-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-19-ed109-better-than-chivu-says-voiced.mp4 — 32.78s, AAC 48 kHz stereo, I: -16.2 LUFS Peak: -3.6 dBFS\n"
+}
