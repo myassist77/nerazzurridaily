@@ -1,0 +1,198 @@
+{
+ "edition": 110,
+ "date": "2026-12-20",
+ "slug": "lineups-not-transfers",
+ "format": "sunday_scorecard",
+ "hook": "Believe the Inter lineups. Doubt the transfers.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-110/",
+ "edition_json_sha256": "eddb7e9d79220c95489360f9ccb27ed1d9b0c584a8cbf71e758b59b29ee82ae2",
+ "week_editions": [
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "brevo": {
+  "campaign_id": 99,
+  "status": "sent",
+  "sent": "2026-12-20T05:52:09-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-20-ed110-lineups-not-transfers-voiced.mp4",
+  "seconds": 38.3,
+  "beats": 7,
+  "bytes": 1704611,
+  "md5": "278533bdc4f02b406646e572f0fad114",
+  "sha256": "0061db1040f7bb0a287e94bc3baa4e6f19382bfa65fcce7860d99f21627e9f91",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "38.300000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 37.3
+  }
+ },
+ "stories": [
+  {
+   "story": "Provedel to start in goal at Lecce",
+   "final_status": "CONFIRMED",
+   "origin": "Gazzetta dello Sport, Corriere dello Sport via FCInterNews · Dec 17–18",
+   "club": "Inter.it · Dec 18"
+  },
+  {
+   "story": "Calhanoglu pay cut in a new deal",
+   "final_status": "STILL OPEN",
+   "origin": "Tuttosport via FCInterNews · Dec 20"
+  },
+  {
+   "story": "Stones could leave in January",
+   "final_status": "STILL OPEN",
+   "origin": "Sky Sports News · Dec 14"
+  }
+ ],
+ "tally": {
+  "reported": 12,
+  "confirmed": 4,
+  "denied": 0,
+  "still_open": 8,
+  "excluded": "two Around Serie A items, not about Inter"
+ },
+ "week_items": [
+  {
+   "edition": 104,
+   "report": "Gazzetta: no permanent switch to a back four",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 105,
+   "report": "Sky Sport Italia: Thuram should get about 30 minutes at Lecce",
+   "status": "CONFIRMED (No. 109, Inter.it, Dec 18: came off the bench and scored)"
+  },
+  {
+   "edition": 105,
+   "report": "Sky Sports News: Inter would let John Stones leave in January",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 106,
+   "report": "Gazzetta: Bastoni close to a return at Lecce",
+   "status": "CONFIRMED (No. 109, Inter.it, Dec 18: returned after 20 days out)"
+  },
+  {
+   "edition": 107,
+   "report": "Gazzetta: Calhanoglu close to a new contract",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 107,
+   "report": "Sky Sport Italia: Bastoni and Thuram back, expected to travel to Lecce",
+   "status": "CONFIRMED (No. 109, Inter.it, Dec 18: both played)"
+  },
+  {
+   "edition": 108,
+   "report": "Gazzetta and Corriere dello Sport: Provedel to start in goal at Lecce",
+   "status": "CONFIRMED (No. 109, Inter.it, Dec 18: started, seven saves)"
+  },
+  {
+   "edition": 108,
+   "report": "The Athletic via Goal: Chelsea interested in Stones",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 109,
+   "report": "Corriere dello Sport: Zielinski could start against Lazio",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 109,
+   "report": "TuttoMercatoWeb: Bassey of Fulham leads the list of defenders",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 110,
+   "report": "Gazzetta: Calhanoglu could play part of the Super Cup",
+   "status": "STILL OPEN"
+  },
+  {
+   "edition": 110,
+   "report": "Tuttosport: Calhanoglu's new deal, length is the last question",
+   "status": "STILL OPEN"
+  }
+ ],
+ "youtube_title": "The papers nailed Inter’s lineup. Why believe the transfers?",
+ "pinned_question": "Would you let John Stones go in January?",
+ "next_fixture": "Lazio · Super Cup · Tue, Dec 22 · 3:00 PM ET · 21:00 CET · US TV: Paramount+, CBS Sports Network",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50621502929",
+  "built_at_utc": "2026-12-20T11:54:21+00:00",
+  "seconds": 38.3,
+  "beats": 7,
+  "files": {
+   "assets/video/ed110.mp4": {
+    "bytes": 1584835,
+    "md5": "1447b2d68d4c4973e8c288e01fc270c8",
+    "sha256": "7847d717773b2e7ac562ca4a87f00aa7a11f9b5617ad7008959438833dcaf9a6"
+   },
+   "assets/video/ed110-thumb.png": {
+    "bytes": 50519,
+    "md5": "263ee2f0ea6b4bd515880869e1a7b9eb",
+    "sha256": "59eae9d6fb7d0ea594b7408d5d41b216305aaa95acb960ea766cbdb72cd5d61b"
+   },
+   "assets/video/ed110-thumb-9x16.png": {
+    "bytes": 69110,
+    "md5": "6652bc6fd9d7e6d03502985c61f8a473",
+    "sha256": "8b8218e5ed19c94d4e14b9b5dd2474e122535685be03e47efa39a5f6e172e897"
+   },
+   "data/tiktok-ed110.json": {
+    "bytes": 831,
+    "md5": "cb9c19224658997969634a899642ef4c",
+    "sha256": "e7bf76be190918e3322e836c2dfd93f2af441b3a1feba1bb133a4eea8dc95ed8"
+   },
+   "data/youtube-ed110.json": {
+    "bytes": 1668,
+    "md5": "f43883d90208aff3cb7ade3e61189ca1",
+    "sha256": "e518a21bf7740887fb0b88e0314b1434b311066c1a2089286ed8d687b8f9c9c8"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 148557,
+    "md5": "0e6e86d5ca1f38d90100365636a0cb68",
+    "sha256": "a0bd5be2eaa48df40f992b8c8c36779fff67d09598398fb7bfdaf74c0dafd7ad"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 69110,
+    "md5": "6652bc6fd9d7e6d03502985c61f8a473",
+    "sha256": "8b8218e5ed19c94d4e14b9b5dd2474e122535685be03e47efa39a5f6e172e897"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 50519,
+    "md5": "263ee2f0ea6b4bd515880869e1a7b9eb",
+    "sha256": "59eae9d6fb7d0ea594b7408d5d41b216305aaa95acb960ea766cbdb72cd5d61b"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 37.3
+  },
+  "passed": true
+ }
+}

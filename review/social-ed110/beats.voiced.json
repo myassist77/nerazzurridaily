@@ -1,0 +1,142 @@
+{
+ "n": 110,
+ "date": "2026-12-20",
+ "slug": "lineups-not-transfers",
+ "sunday_scorecard": true,
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT · DEC 18",
+   "big": "4",
+   "lines_a": [
+    "OF 12 INTER",
+    "REPORTS CAME TRUE"
+   ],
+   "lines_b": [
+    "EIGHT ARE",
+    "STILL OPEN"
+   ],
+   "pill": "REPORTED · STONES COULD LEAVE",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 5.8,
+   "eyebrow": "EDITION NO. 110 · DECEMBER 20",
+   "lines": [
+    "BELIEVE THE INTER",
+    "LINEUPS. DOUBT",
+    "THE TRANSFERS."
+   ],
+   "vo": "Believe the papers on [Inter] lineups. Doubt them on transfers. Here's this week's score."
+  },
+  {
+   "id": "provedel",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 6.25,
+   "kicker": "CONFIRMED · INTER.IT · DEC 18",
+   "lines": [
+    "PROVEDEL",
+    "STARTED. THE",
+    "PAPERS HAD IT."
+   ],
+   "sub": [
+    "CALLED BY GAZZETTA AND CORRIERE",
+    "LECCE 1–5 INTER · SEVEN SAVES"
+   ],
+   "vo": "[La Gazzetta dello Sport] expected [Provedel] in goal at [Lecce]. He started. Confirmed."
+  },
+  {
+   "id": "calhanoglu",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 4.84,
+   "kicker": "REPORTED · TUTTOSPORT · DEC 20",
+   "lines": [
+    "CALHANOGLU",
+    "TAKES A",
+    "PAY CUT?"
+   ],
+   "sub": [
+    "ABOUT €4M A YEAR, DOWN FROM €6M",
+    "LENGTH NOT SETTLED · STILL OPEN"
+   ],
+   "vo": "[Tuttosport] says [Calhanoglu] would take a pay cut in a new deal. Still open."
+  },
+  {
+   "id": "stones",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.98,
+   "kicker": "REPORTED · SKY SPORTS NEWS · DEC 14",
+   "lines": [
+    "STONES OUT",
+    "IN JANUARY?"
+   ],
+   "sub": [
+    "OFFERED TO PREMIER LEAGUE CLUBS",
+    "STILL OPEN"
+   ],
+   "vo": "Sky Sports News says [Inter] would let John Stones leave in January. Also open."
+  },
+  {
+   "id": "tally",
+   "kind": "stat",
+   "register": "NEUTRAL",
+   "duration": 5.08,
+   "kicker": "THE WEEK IN REPORTS",
+   "number": 4,
+   "suffix": "/12",
+   "lines": [
+    "INTER REPORTS",
+    "CONFIRMED"
+   ],
+   "sub": [
+    "EIGHT STILL OPEN · NONE DENIED",
+    "EDITIONS NO. 104 TO NO. 110"
+   ],
+   "vo": "Twelve [Inter] reports. Four confirmed, eight still open, none denied."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 3.91,
+   "kicker": "NEXT UP",
+   "lines": [
+    "LAZIO",
+    "SUPER CUP"
+   ],
+   "sub_top": "TUE, DEC 22",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: PARAMOUNT+",
+    "CBS SPORTS NETWORK"
+   ],
+   "vo": "Next, [Lazio] in the Super Cup, Tuesday at three Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 5.44,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Would you let Stones go? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 37.3
+ }
+}
