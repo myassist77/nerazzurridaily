@@ -1,0 +1,20 @@
+{
+ "n": 110,
+ "date": "2026-12-20",
+ "question": "Would you let John Stones go in January?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n54jetyjnp22",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n54jetyjnp22",
+   "posted_at_utc": "2026-12-20T17:11:43Z"
+  },
+  "facebook": {
+   "state": "PUBLISHED",
+   "route": "postiz",
+   "post_id": "cmxw3rpki064hjy08u6cil575",
+   "posted_at_utc": "2026-12-20T17:11:00Z"
+  }
+ }
+}
