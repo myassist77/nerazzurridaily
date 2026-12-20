@@ -5,17 +5,17 @@
   "tiktok": {
     "post_id": "cmxvtvsqk00yqrt07g4f4tl8i",
     "posted_at_utc": "2026-12-20T12:34:30Z",
-    "state": "SUBMITTED",
+    "state": "PUBLISHED",
     "url": null
   },
   "youtube": {
     "post_id": "cmxvtvtl700xqjy081kmanvvq",
     "posted_at_utc": "2026-12-20T12:34:30Z",
-    "state": "SUBMITTED",
-    "video_id": null,
-    "url": null,
-    "privacy": null,
-    "comment": null
+    "state": "PUBLISHED",
+    "video_id": "VV3nrAkR6f4",
+    "url": "https://www.youtube.com/shorts/VV3nrAkR6f4",
+    "privacy": "public",
+    "comment": "not visible"
   },
-  "updated_at_utc": "2026-12-20T12:35:00Z"
+  "updated_at_utc": "2026-12-20T12:37:54Z"
 }
