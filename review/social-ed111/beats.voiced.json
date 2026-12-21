@@ -1,0 +1,119 @@
+{
+ "n": 111,
+ "date": "2026-12-21",
+ "slug": "calhanoglu-risk",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "8",
+   "lines_a": [
+    "SUPER CUPS",
+    "FOR INTER."
+   ],
+   "lines_b": [
+    "LAZIO STAND",
+    "IN THE WAY."
+   ],
+   "pill": "REPORTED · CALHANOGLU TO START?",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.33,
+   "eyebrow": "EDITION NO. 111 · DECEMBER 21",
+   "lines": [
+    "INTER SHOULDN’T",
+    "RISK CALHANOGLU."
+   ],
+   "vo": "[Inter] shouldn't risk [Calhanoglu] against [Lazio]. Not for one night."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.36,
+   "kicker": "REPORTED · CORRIERE DELLO SPORT · DEC 21",
+   "lines": [
+    "HE COULD",
+    "START IF HE",
+    "LASTS AN HOUR"
+   ],
+   "sub": [
+    "CHIVU HAS FOUR OPTIONS FOR THE JOB",
+    "STANKOVIC PLAYED THE LAST THREE GAMES THERE"
+   ],
+   "vo": "[Corriere dello Sport] says he could start the Super Cup if he can last about an hour."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 5.46,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "ONE HOUR",
+    "ISN’T WORTH",
+    "JANUARY."
+   ],
+   "vo": "One hour on Tuesday isn't worth losing him for January. Start [Stanković]."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 6.87,
+   "kicker": "CONFIRMED · INTER.IT · DEC 20",
+   "lines": [
+    "LAZIO BEAT",
+    "INTER FOR",
+    "IT TWICE"
+   ],
+   "sub": [
+    "4–3 IN 2000 · 2–1 IN 2009",
+    "INTER ARE CHASING A NINTH SUPER CUP"
+   ],
+   "vo": "But the club's own site remembers: [Lazio] beat [Inter] for this trophy in two thousand and two thousand nine."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 3.86,
+   "kicker": "NEXT UP · SUPER CUP",
+   "lines": [
+    "LAZIO",
+    "AT SAN SIRO"
+   ],
+   "sub_top": "TUE, DEC 22 · SUPER CUP",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: PARAMOUNT+",
+    "CBS SPORTS NETWORK"
+   ],
+   "vo": "Kickoff is Tuesday, three PM Eastern, at [San Siro]."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 5.83,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Would you start [Calhanoglu]? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.71
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "edition": 111,
+ "date": "2026-12-21",
+ "slug": "calhanoglu-risk",
+ "hook": "Inter shouldn’t risk Calhanoglu.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-111/",
+ "edition_json_sha256": "2ed49f6566de87fa5efad05e9fd9eb701869514b56bf389f0d56f8ef172afbba",
+ "brevo": {
+  "campaign_id": 100,
+  "status": "sent",
+  "sent": "2026-12-21T05:52:26-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-21-ed111-calhanoglu-risk-voiced.mp4",
+  "seconds": 32.73,
+  "beats": 6,
+  "bytes": 1468284,
+  "md5": "0eef5189dd5e48bcb60bd53e4b5005b2",
+  "sha256": "fecfad204744ee4e536b57ec3a199b439a8eff82fa20942dc5e8edc8ced4bc46",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.710000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.71
+  }
+ },
+ "stories": [
+  {
+   "story": "Calhanoglu could start the Super Cup",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport · Dec 21"
+  },
+  {
+   "story": "Lazio beat Inter for the Super Cup in 2000 and 2009; Inter have eight",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 20"
+  },
+  {
+   "story": "Doekhi stopped training early (YouTube description only)",
+   "register": "REPORTED",
+   "source": "TuttoMercatoWeb · Dec 21"
+  }
+ ],
+ "youtube_title": "Corriere says Calhanoglu could start the Super Cup. Should Inter RISK it?",
+ "pinned_question": "Would you start Calhanoglu against Lazio?",
+ "next_fixture": "Lazio · Super Cup · Tue, Dec 22 · 3:00 PM ET · 21:00 CET · US TV: Paramount+, CBS Sports Network",
+ "drafts": {
+  "facebook": true,
+  "reddit": true
+ },
+ "prompt_hash_check": "not run",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/50794422938",
+  "built_at_utc": "2026-12-21T11:54:11+00:00",
+  "seconds": 32.73,
+  "beats": 6,
+  "files": {
+   "assets/video/ed111.mp4": {
+    "bytes": 1336463,
+    "md5": "0f6c66ef44db61bafc060477322bfe44",
+    "sha256": "f90fc0749e0f80817dfba84e763f627f4ef4c81a5d16803c0ab8a482dcdf8fe7"
+   },
+   "assets/video/ed111-thumb.png": {
+    "bytes": 58779,
+    "md5": "4e9b19dbfb8c9facb27f625e5944c1cd",
+    "sha256": "265960b111f4021a1bc447b7427f4f55b690bbea9428bc111b63612dae5e3b38"
+   },
+   "assets/video/ed111-thumb-9x16.png": {
+    "bytes": 83943,
+    "md5": "fc8bacc67a539320658ccfeedfec1d09",
+    "sha256": "780d2823dd02f75ad2eec814a2e45a03714557ae165749fb3cd3f1a18317e7e9"
+   },
+   "data/tiktok-ed111.json": {
+    "bytes": 692,
+    "md5": "8bef014dceb89a02775e76ec0cab739e",
+    "sha256": "07113534f2e89780997faca835eafa6ee49b7473f5bf3f115ff511ff58ac9210"
+   },
+   "data/youtube-ed111.json": {
+    "bytes": 1624,
+    "md5": "6e2b599908b0c7eda3ed39f84f48bba3",
+    "sha256": "aa1c789331e9d4177b98820baa332c386be9da80ad04a2d48af1a56804540ec6"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 129035,
+    "md5": "aa2d80e5bb5e007f014f745532efbc06",
+    "sha256": "eac3a6e033c9914714ab08507f3cac335869c7ba544f93d34219328b8fd0640c"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 83943,
+    "md5": "fc8bacc67a539320658ccfeedfec1d09",
+    "sha256": "780d2823dd02f75ad2eec814a2e45a03714557ae165749fb3cd3f1a18317e7e9"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 58779,
+    "md5": "4e9b19dbfb8c9facb27f625e5944c1cd",
+    "sha256": "265960b111f4021a1bc447b7427f4f55b690bbea9428bc111b63612dae5e3b38"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.71
+  },
+  "passed": true
+ }
+}
