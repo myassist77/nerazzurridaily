@@ -1,0 +1,159 @@
+{
+ "n": 112,
+ "built_at_utc": "2026-12-22T10:40:45+00:00",
+ "run_id": "51036410923",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51036410923",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-112/index.html": "7b880b45834d52f0bf47efe7a1fbc138",
+  "assets/mast/edition-112.png": "9356335c4f81fde9b99c4f57545a8b9d",
+  "data/edition-112.json": "07503ec80a67bd6361823ae615acdb2e",
+  "index.html": "86bfd63512293d351781afacd686d19e",
+  "subscribe/index.html": "f1e8aeaef9f54004de9f3a2b0777e1d1",
+  "fixtures/index.html": "bafa68747c0ecd39e735e7965b46cd49",
+  "feed.xml": "620328b4c2e7004d95de92b8537f08d7",
+  "sitemap.xml": "4ee0da492a77ca042939b022a4f60454"
+ },
+ "title": "Inter and Lazio play for the Super Cup tonight",
+ "date": "2026-12-22",
+ "masthead": {
+  "bytes": 5287,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 112,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 31 words: “Inter and Lazio play for the Super Cup tonight Inter play Lazio at San Siro tonight at 3:00 PM ET (21:00 CET) …”",
+   "sentences: 40 words: “ESPOSITO 15′ · BARELLA 17′ · BARELLA 43′ · GEUBBELS 56′ · THURAM 64′ · BONNY 83′ Lazio Sassuolo  HOME Lazio  A…”"
+  ],
+  "info": {
+   "prose_words": 343,
+   "read_seconds": 86,
+   "avg_sentence_words": 16.5,
+   "flesch_reading_ease": 61.8,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 22"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/2026/12/21/inter-lazio-probabili-formazioni",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.inter.it/en/matches",
+    "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026",
+    "https://www.inter.it/en/news/lautaro-martinez-press-conference-ahead-of-inter-lazio-supercoppa-italiana-2026",
+    "https://www.inter.it/en/news/lecce-inter-serie-a-2026-27",
+    "https://www.inter.it/en/news/press-conference-chivu-eve-supercoppa-inter-lazio-2026",
+    "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-matches/",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=112",
+    "https://www.nerazzurridaily.com/go/email/?ed=112&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=112",
+    "https://www.nerazzurridaily.com/go/vote/?ed=112&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=112&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-112/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "7662144d8242f452446897e15d0d13ba",
+  "chars": 22216,
+  "bytes": 22351
+ }
+}
