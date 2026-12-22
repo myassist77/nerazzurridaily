@@ -1,0 +1,21 @@
+{
+ "n": 112,
+ "date": "2026-12-22",
+ "question": "Who scores Inter's first goal tonight against Lazio?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n5bkdqduyc2t",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n5bkdqduyc2t",
+   "posted_at_utc": "2026-12-22T17:12:18Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmxyyo4r901kbo2065e94sdr6",
+   "posted_at_utc": "2026-12-22T17:11:00Z",
+   "error": "Postiz still shows the post in QUEUE after two read-backs (17:16 and 17:19 UTC)"
+  }
+ }
+}
