@@ -1,0 +1,119 @@
+{
+ "n": 112,
+ "date": "2026-12-22",
+ "slug": "not-50-50",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "35",
+   "lines_a": [
+    "STRAIGHT GAMES",
+    "WITH A GOAL."
+   ],
+   "lines_b": [
+    "LAZIO TONIGHT.",
+    "STILL 50-50?"
+   ],
+   "pill": "REPORTED · ZIELINSKI TO START?",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 5.04,
+   "eyebrow": "EDITION NO. 112 · DECEMBER 22",
+   "lines": [
+    "INTER WIN THIS.",
+    "IT’S NOT 50-50."
+   ],
+   "vo": "[Chivu] calls tonight's final against [Lazio] a fifty-fifty. We don't buy it."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 7.13,
+   "kicker": "CONFIRMED · INTER.IT · DEC 21",
+   "lines": [
+    "35 STRAIGHT",
+    "GAMES WITH",
+    "A GOAL"
+   ],
+   "sub": [
+    "AND IN EACH OF THE LAST 17 VS LAZIO",
+    "LAUTARO IS ONE GOAL FROM A SUPER CUP RECORD"
+   ],
+   "vo": "The club's site says [Inter] have scored in thirty-five straight games, and in the last seventeen against [Lazio]."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 2.92,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "THAT’S NOT",
+    "A COIN FLIP.",
+    "THAT’S A HABIT."
+   ],
+   "vo": "That isn't a coin flip. That's a habit."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.7,
+   "kicker": "REPORTED · SKY SPORT ITALIA · DEC 22",
+   "lines": [
+    "ZIELINSKI",
+    "OVER",
+    "CALHANOGLU?"
+   ],
+   "sub": [
+    "SKY’S PROJECTED LINEUP, BASE OF MIDFIELD",
+    "PROVEDEL IN GOAL · THURAM WITH LAUTARO"
+   ],
+   "vo": "The catch: [Sky Sport Italia] has the Polish midfielder starting ahead of [Calhanoglu]."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 3.78,
+   "kicker": "TONIGHT · SUPER CUP FINAL",
+   "lines": [
+    "LAZIO",
+    "AT SAN SIRO"
+   ],
+   "sub_top": "TUE, DEC 22 · SUPER CUP FINAL",
+   "big": "3:00 PM ET",
+   "sub": [
+    "21:00 CET · US TV: PARAMOUNT+",
+    "CBS SPORTS NETWORK"
+   ],
+   "vo": "Kickoff is tonight, three PM Eastern, at [San Siro]."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 5.78,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Who scores first tonight? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 30.35
+ }
+}

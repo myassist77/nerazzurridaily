@@ -1,0 +1,118 @@
+{
+ "edition": 112,
+ "date": "2026-12-22",
+ "slug": "not-50-50",
+ "hook": "Inter win this. It’s not 50-50.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-112/",
+ "edition_json_sha256": "109837e93b43f4b2ae23380faf51ebd4d6c608e4f6216fac321c63d16ae1cbc4",
+ "brevo": {
+  "campaign_id": 101,
+  "status": "sent",
+  "sent": "2026-12-22T05:54:18-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-22-ed112-not-50-50-voiced.mp4",
+  "seconds": 31.35,
+  "beats": 6,
+  "bytes": 1452847,
+  "md5": "a50491106676ac54431a3a047da76a3c",
+  "sha256": "3965c4d542354cff6494fcff87dc1b0a691cf192060dec3597ce54e652bc021e",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "31.350000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.35
+  }
+ },
+ "stories": [
+  {
+   "story": "Chivu calls the Super Cup final a 50-50",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 21"
+  },
+  {
+   "story": "Inter have scored in 35 straight games and in the last 17 vs Lazio; Lautaro one goal from Super Cup record",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 21"
+  },
+  {
+   "story": "Zielinski may start ahead of Calhanoglu",
+   "register": "REPORTED",
+   "source": "Sky Sport Italia · Dec 22"
+  }
+ ],
+ "youtube_title": "Chivu says 50-50. Inter have scored in 35 straight. Really?",
+ "pinned_question": "Who scores Inter's first goal tonight against Lazio?",
+ "next_fixture": "Lazio · Super Cup final · Tue, Dec 22 · 3:00 PM ET · 21:00 CET · US TV: Paramount+, CBS Sports Network",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51050631671",
+  "built_at_utc": "2026-12-22T11:55:11+00:00",
+  "seconds": 31.35,
+  "beats": 6,
+  "files": {
+   "assets/video/ed112.mp4": {
+    "bytes": 1332655,
+    "md5": "852fc723ed186bc8c470c997364701ca",
+    "sha256": "69d0f565ebfb31aeab8b44eec44ed3bdb201b327654a9e6a77053bac6732b7e9"
+   },
+   "assets/video/ed112-thumb.png": {
+    "bytes": 68329,
+    "md5": "523d82d595891f95f72e66b33e84067b",
+    "sha256": "4b2aa69e51bfc108f6f3e524ea77d33316afd38320cf786c4ab6daed5a71d9cb"
+   },
+   "assets/video/ed112-thumb-9x16.png": {
+    "bytes": 96035,
+    "md5": "b3fe4dcb28d931b2ef49e7c2b912836f",
+    "sha256": "925aaa0af0fcef328eecc601846c014c9e782cb4cec68cc0986da0d8352fa874"
+   },
+   "data/tiktok-ed112.json": {
+    "bytes": 755,
+    "md5": "2f43e2bc773a71140e888f78de76a6cc",
+    "sha256": "bd32db0c5dc7e3760aa92b65cca37ef80d5683c15430251e05d8911e9202e38e"
+   },
+   "data/youtube-ed112.json": {
+    "bytes": 1651,
+    "md5": "866950fbad2ebeb322654671a79af416",
+    "sha256": "a708d246368766b8fa7b2661111e6930b056f45ad399bda47cfd751aa3e66448"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 129844,
+    "md5": "87f096f0e5d7c3befce6aedbcb8ac88d",
+    "sha256": "6e17c00435934a5f49c773831966c1f9eef4bb21693cddd6850b2e3230f4517e"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 96035,
+    "md5": "b3fe4dcb28d931b2ef49e7c2b912836f",
+    "sha256": "925aaa0af0fcef328eecc601846c014c9e782cb4cec68cc0986da0d8352fa874"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 68329,
+    "md5": "523d82d595891f95f72e66b33e84067b",
+    "sha256": "4b2aa69e51bfc108f6f3e524ea77d33316afd38320cf786c4ab6daed5a71d9cb"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 30.35
+  },
+  "passed": true
+ }
+}
