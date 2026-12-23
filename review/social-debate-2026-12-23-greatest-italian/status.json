@@ -1,0 +1,86 @@
+{
+ "job": "debate-2026-12-23-greatest-italian",
+ "kind": "debate",
+ "name": "debate-2026-12-23-greatest-italian",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-23T17:27:52+00:00",
+ "run_id": "51393916404",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51393916404",
+ "files": {
+  "assets/video/debate-2026-12-23-greatest-italian.mp4": {
+   "bytes": 2825921,
+   "md5": "6dd00a3e9390d130196f5782dc829ff8",
+   "sha256": "4e5c10b8950cbce63e2674d4389e61e93b601fa78a1709c6ce34c04715ec4d36"
+  },
+  "assets/video/debate-2026-12-23-greatest-italian-thumb.png": {
+   "bytes": 310503,
+   "md5": "f2e34167bcafbb815b53aa9e21d19653",
+   "sha256": "8a4421695eb3d50aac0b81d71a7893c15ffe7875c784c9e7a6601c5043315160"
+  },
+  "assets/video/debate-2026-12-23-greatest-italian-thumb-9x16.png": {
+   "bytes": 625409,
+   "md5": "579288f81280a34fc10bc09024c0b865",
+   "sha256": "6d95ac8b750132ce21e1deb22d33c76d36773a4087b221042eb2938d7142d3de"
+  },
+  "data/tiktok-debate-2026-12-23-greatest-italian.json": {
+   "bytes": 726,
+   "md5": "a5fb433a2fbecb100499eecf5f527276",
+   "sha256": "529a0e82895f4dacf8a028ecc6d3d75cf068e9d545b41649942776f7c35347d5"
+  },
+  "data/youtube-debate-2026-12-23-greatest-italian.json": {
+   "bytes": 2769,
+   "md5": "839f924d09de1901b15ffc92e2fdd13d",
+   "sha256": "b6a78f3e28ab5379763950b8522b671fb6ddc6dcc6ac0f40dace9c9fe3b11491"
+  },
+  "assets/qc/debate-contact.jpg": {
+   "bytes": 164467,
+   "md5": "5664d9fbfd57ef7114076100b7659e72",
+   "sha256": "04a931aee23fcd9f0510a242e97cafa2fab118c28feafad22c80e6a3d2df363d"
+  }
+ },
+ "seconds": 38.89,
+ "beats": 7,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "38.866667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "38.890000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/debate-2026-12-23-greatest-italian-voiced.mp4",
+  "thumb16": "build/pack/debate-2026-12-23-greatest-italian-thumb-16x9.png",
+  "thumb9": "build/pack/debate-2026-12-23-greatest-italian-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 2188260,
+  "md5": "3911bebdb577047d489c9190caaca033",
+  "sha256": "3441428821eca6b9ad8cbe3c0704d171440f0eeb23c649a2dbb89b97b07cb7ad"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 37.89
+ },
+ "voice_log_tail": "b1: voice 3.01s → beat 3.5s\nb2: voice 2.41s → beat 2.95s\nb3: voice 7.94s → beat 8.3s\nb4: voice 6.49s → beat 7.02s\nb5: voice 3.31s → beat 3.78s\nb6: voice 5.91s → beat 6.36s\nb7: voice 5.50s → beat 5.98s\nPLAN OK build/beats.voiced.json — 7 beats, 37.89s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/debate-2026-12-23-greatest-italian.mp4 — 37.87s, 7 beats, silent (voice is mixed on by nd_voice.py); stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: debate-2026-12-23-greatest-italian-thumb-9x16.png, debate-2026-12-23-greatest-italian-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/debate-2026-12-23-greatest-italian-voiced.mp4 — 38.89s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -3.7 dBFS\n"
+}

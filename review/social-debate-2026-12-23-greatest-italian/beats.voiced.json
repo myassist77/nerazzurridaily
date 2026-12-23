@@ -1,0 +1,171 @@
+{
+ "format": "debate",
+ "k": 14,
+ "title": "Inter's greatest Italian player ever?",
+ "beats": [
+  {
+   "id": "b1",
+   "kind": "hook",
+   "eyebrow": "THE DEBATE · NO. 14",
+   "lines": [
+    "INTER'S",
+    "GREATEST",
+    "ITALIAN?"
+   ],
+   "sub": "pick one · fight in the comments",
+   "duration": 3.5,
+   "vo": "The greatest Italian in [Inter] history. Pick one."
+  },
+  {
+   "id": "b2",
+   "kind": "lineup",
+   "kicker": "THE CONTENDERS · THE YEARS",
+   "rows": [
+    {
+     "name": "Meazza",
+     "era": "ST · 1927–1940"
+    },
+    {
+     "name": "Facchetti",
+     "era": "LB · 1960–1978"
+    },
+    {
+     "name": "Mazzola",
+     "era": "MF · 1960–1977"
+    },
+    {
+     "name": "Bergomi",
+     "era": "CB · 1979–1999"
+    },
+    {
+     "name": "Barella",
+     "era": "MF · 2019–"
+    },
+    {
+     "name": "Dimarco",
+     "era": "WB · 2021–"
+    }
+   ],
+   "duration": 2.95,
+   "vo": "Six contenders, across a century."
+  },
+  {
+   "id": "b3",
+   "kind": "card",
+   "kicker": "THE CASE · MAZZOLA",
+   "number": 565,
+   "suffix": "",
+   "label": "Inter games · one club, 17 years",
+   "name": "Sandro Mazzola",
+   "facts": [
+    "4 Scudetti · 2 European Cups",
+    "2 Intercontinental Cups",
+    "161 goals · 1965 top scorer"
+   ],
+   "source": "inter.it Hall of Fame",
+   "duration": 8.3,
+   "vo": "[Sandro Mazzola]. five hundred sixty-five games, four [Scudetti], two European Cups, two goals in the first final."
+  },
+  {
+   "id": "b4",
+   "kind": "card",
+   "kicker": "THE COUNTER · MEAZZA",
+   "number": 284,
+   "suffix": "",
+   "label": "Inter goals · the club record",
+   "name": "Giuseppe Meazza",
+   "facts": [
+    "3 Scudetti · 3× Serie A top scorer",
+    "2 World Cups · 1934 & 1938",
+    "The stadium carries his name"
+   ],
+   "source": "inter.it player archive",
+   "duration": 7.02,
+   "vo": "The counter: [Giuseppe Meazza]. two hundred eighty-four goals, the record. Two World Cups. The stadium."
+  },
+  {
+   "id": "b5",
+   "kind": "versus",
+   "left": {
+    "name": "MAZZOLA",
+    "era": "1960 – 1977"
+   },
+   "right": {
+    "name": "MEAZZA",
+    "era": "1927 – 1940"
+   },
+   "rows": [
+    {
+     "label": "Inter goals",
+     "l": 161,
+     "r": 284,
+     "win": "r"
+    },
+    {
+     "label": "Inter games",
+     "l": 565,
+     "r": 408,
+     "win": "l"
+    },
+    {
+     "label": "Scudetti",
+     "l": 4,
+     "r": 3,
+     "win": "l"
+    },
+    {
+     "label": "World Cups",
+     "l": 0,
+     "r": 2,
+     "win": "r"
+    }
+   ],
+   "duration": 3.78,
+   "vo": "[Meazza] wins the goals. [Mazzola] wins the trophies."
+  },
+  {
+   "id": "b6",
+   "kind": "verdict",
+   "stamp": "OUR PICK",
+   "name": "Sandro Mazzola",
+   "lines": [
+    "Meazza is the stadium —",
+    "Mazzola conquered Europe"
+   ],
+   "duration": 6.36,
+   "vo": "Our pick: [Mazzola]. [Facchetti] is the soul, [Meazza] the stadium. [Mazzola] conquered Europe."
+  },
+  {
+   "id": "b7",
+   "kind": "end",
+   "lines": [
+    "YOUR",
+    "PICK?"
+   ],
+   "ask": "reply in the comments",
+   "duration": 5.98,
+   "vo": "Your pick? Reply below. [Inter] press in English at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   "GREATEST ITALIAN?"
+  ],
+  "left": {
+   "name": "MAZZOLA",
+   "era": "1960–77 · 2 European Cups"
+  },
+  "right": {
+   "name": "MEAZZA",
+   "era": "1927–40 · 284 goals"
+  }
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 37.89
+ }
+}
