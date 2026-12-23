@@ -1,0 +1,118 @@
+{
+ "edition": 113,
+ "date": "2026-12-23",
+ "slug": "bigger-loss",
+ "hook": "Inter’s bigger loss is Dimarco.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-113/",
+ "edition_json_sha256": "35117d276869839cbdeb56d64f5359507e503007d79db08e185db2b582e59c4b",
+ "brevo": {
+  "campaign_id": 102,
+  "status": "sent",
+  "sent": "2026-12-23T05:54:17-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-23-ed113-bigger-loss-voiced.mp4",
+  "seconds": 32.82,
+  "beats": 6,
+  "bytes": 1541098,
+  "md5": "7d77f5b9c10f4b33173b2748b27bfd9e",
+  "sha256": "3ce470450c259e848853678e083aa4e47a3d5461e0bb7bb0849ae03c8982c7cc",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.820000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.82
+  }
+ },
+ "stories": [
+  {
+   "story": "Lazio beat Inter 2–1 in the Super Cup final at San Siro (Isaksen 29′, 56′; Spence 76′)",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 22"
+  },
+  {
+   "story": "Chivu: no excuses; “Oggi abbiamo perso Dimarco”",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 22"
+  },
+  {
+   "story": "Dimarco’s left thigh problem; to be assessed; no club medical update yet",
+   "register": "REPORTED",
+   "source": "Tuttosport · Dec 22"
+  }
+ ],
+ "youtube_title": "Inter lost the Super Cup. Is Dimarco the bigger loss?",
+ "pinned_question": "Who should play left wing-back for Inter against Sassuolo if Dimarco is out?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51325535490",
+  "built_at_utc": "2026-12-23T11:55:42+00:00",
+  "seconds": 32.82,
+  "beats": 6,
+  "files": {
+   "assets/video/ed113.mp4": {
+    "bytes": 1386726,
+    "md5": "c161aa360240592966f290e7f5cd1bc0",
+    "sha256": "bf8bd4dc5e0cfc2ef7cb0afec8395d23e76085c0942787504ba29ee1c049f577"
+   },
+   "assets/video/ed113-thumb.png": {
+    "bytes": 58368,
+    "md5": "93bef25e975e29ae4aceb582a7586217",
+    "sha256": "d1ebd42af9b90c847789239e00d14587e7f523605c5ebabf08f803711c90dfa2"
+   },
+   "assets/video/ed113-thumb-9x16.png": {
+    "bytes": 81741,
+    "md5": "988e6c0191968b792e3e821d7e5b6121",
+    "sha256": "350fb2181a5a3e8c39a4c63f54e93b3cfee563bbc2be5a79977d756e04ddeb7d"
+   },
+   "data/tiktok-ed113.json": {
+    "bytes": 726,
+    "md5": "7426530a22cbd4e49d36b1c40767a081",
+    "sha256": "5f0ec1347855e48af0b80f3f95858ebd136ed7474fb72bb338eb13f6a359d42b"
+   },
+   "data/youtube-ed113.json": {
+    "bytes": 1557,
+    "md5": "519790a14820af9fa7ee9174e028b77e",
+    "sha256": "b91c8ee4c8bf59fab40fbc2a91f24d8121ddd4c08d9ccdf624e1c70cb8e521b3"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 122388,
+    "md5": "465db47bedd2e650ab06f5d687fecebe",
+    "sha256": "1c15bde1d1a45fdcdc8434ca6a717c5870bf659f5e93f3116987ba6ec08086e3"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 81741,
+    "md5": "988e6c0191968b792e3e821d7e5b6121",
+    "sha256": "350fb2181a5a3e8c39a4c63f54e93b3cfee563bbc2be5a79977d756e04ddeb7d"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 58368,
+    "md5": "93bef25e975e29ae4aceb582a7586217",
+    "sha256": "d1ebd42af9b90c847789239e00d14587e7f523605c5ebabf08f803711c90dfa2"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.82
+  },
+  "passed": true
+ }
+}

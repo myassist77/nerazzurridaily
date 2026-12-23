@@ -1,0 +1,118 @@
+{
+ "n": 113,
+ "date": "2026-12-23",
+ "slug": "bigger-loss",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "1–2",
+   "lines_a": [
+    "INTER LOSE THE",
+    "SUPER CUP FINAL."
+   ],
+   "lines_b": [
+    "THE BIGGER LOSS?",
+    "DIMARCO."
+   ],
+   "pill": "REPORTED · DIMARCO’S LEFT THIGH",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.84,
+   "eyebrow": "EDITION NO. 113 · DECEMBER 23",
+   "lines": [
+    "INTER’S BIGGER LOSS",
+    "IS DIMARCO."
+   ],
+   "vo": "[Inter] lost the Super Cup last night. Losing [Dimarco] could hurt more."
+  },
+  {
+   "id": "claim",
+   "kind": "result",
+   "register": "CONFIRMED",
+   "duration": 5.61,
+   "kicker": "CONFIRMED · INTER.IT · DEC 22",
+   "home": "INTER",
+   "away": "LAZIO",
+   "score_home": 1,
+   "score_away": 2,
+   "inter": "home",
+   "sub": [
+    "ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′",
+    "SUPER CUP FINAL · SAN SIRO"
+   ],
+   "vo": "[Lazio] won the Super Cup two to one at [San Siro]. Gustav [Isaksen] scored both."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.55,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "FINALS COME",
+    "AND GO.",
+    "DIMARCO MATTERS."
+   ],
+   "vo": "Finals come and go. A [Dimarco] injury is the real worry."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 5.19,
+   "kicker": "REPORTED · TUTTOSPORT · DEC 22",
+   "lines": [
+    "DIMARCO:",
+    "LEFT THIGH,",
+    "OFF AT HALFTIME"
+   ],
+   "sub": [
+    "TO BE ASSESSED IN THE COMING HOURS",
+    "INTER: NO MEDICAL UPDATE YET"
+   ],
+   "vo": "[Tuttosport] says it's his left thigh. [Inter] have given no medical update yet."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.52,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.11,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Who plays left wing-back against [Sassuolo]? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.82
+ }
+}
