@@ -1,0 +1,96 @@
+{
+ "job": "ed114",
+ "kind": "daily",
+ "name": "ND-2026-12-24-ed114-simakan-next",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-24T11:55:52+00:00",
+ "run_id": "51579419211",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51579419211",
+ "files": {
+  "assets/video/ed114.mp4": {
+   "bytes": 1376923,
+   "md5": "1dbfc1470d8ccfb24081c659e1121a05",
+   "sha256": "b45773c6f7d6fe2d7358161190ea8bee811c3f143dfecc37457379fb39b59483"
+  },
+  "assets/video/ed114-thumb.png": {
+   "bytes": 66583,
+   "md5": "b9aedd4b185210c6f1987351a954d993",
+   "sha256": "29b5801f1fcd72e5cf0e115167d4e20242822d079fd77b73a4ccd993e9db4f95"
+  },
+  "assets/video/ed114-thumb-9x16.png": {
+   "bytes": 97025,
+   "md5": "9cfa3d7cfb52d0d32f5a91dbfd29d32f",
+   "sha256": "13a164a974b5530f8cb8f49c6ac44b026b58e77fcbb4076955a6be7a35b64823"
+  },
+  "data/tiktok-ed114.json": {
+   "bytes": 679,
+   "md5": "73a781b11a10933d74bb686365c9075c",
+   "sha256": "200415ce12a1676241d666f7124cfd39216c8bccb1ea7d8e4515b488d3321242"
+  },
+  "data/youtube-ed114.json": {
+   "bytes": 1875,
+   "md5": "c15dfef34a3c71fc841b5ab1db3a632f",
+   "sha256": "896d381f07a465a52b0e6b156fae342c30a8e1ccdfc09913faa3484dc1f14094"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 136847,
+   "md5": "4c6dce8c941488604e6eb6cad065ea03",
+   "sha256": "e1657c803ce86b310d1ae7a80e58b36458fa937a34ee991b87b57bb41d666f48"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 97025,
+   "md5": "9cfa3d7cfb52d0d32f5a91dbfd29d32f",
+   "sha256": "13a164a974b5530f8cb8f49c6ac44b026b58e77fcbb4076955a6be7a35b64823"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 66583,
+   "md5": "b9aedd4b185210c6f1987351a954d993",
+   "sha256": "29b5801f1fcd72e5cf0e115167d4e20242822d079fd77b73a4ccd993e9db4f95"
+  }
+ },
+ "seconds": 32.0,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "32.000000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.000000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-24-ed114-simakan-next-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-24-ed114-simakan-next-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-24-ed114-simakan-next-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 889939,
+  "md5": "a5675c8a88afa2ca74b66b8ad242705a",
+  "sha256": "8bee904acc6b6c1a6c2ac9297f45dea0d4891cdbe9a8d9b8bb13c35c7cb1747c"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.0
+ },
+ "voice_log_tail": "cover: voice 3.84s → beat 4.31s\nclaim: voice 5.50s → beat 5.93s\ntake: voice 3.65s → beat 4.14s\nturn: voice 5.44s → beat 6.0s\nnext: voice 4.14s → beat 4.52s\nend: voice 5.61s → beat 6.1s\nPLAN OK build/beats.voiced.json — 6 beats, 31.0s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-24-ed114-simakan-next.mp4 — 31.00s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-24-ed114-simakan-next-thumb-9x16.png, ND-2026-12-24-ed114-simakan-next-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-24-ed114-simakan-next-voiced.mp4 — 32.00s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.2 dBFS\n"
+}

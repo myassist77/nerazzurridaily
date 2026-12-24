@@ -1,0 +1,124 @@
+{
+ "edition": 114,
+ "date": "2026-12-24",
+ "slug": "simakan-next",
+ "hook": "Inter sold Palacios. Now buy Simakan.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-114/",
+ "edition_json_sha256": "aee94f67cd65c51a117a7890bdc847caef23ae095de1110428fb39b1437e6bf9",
+ "brevo": {
+  "campaign_id": 103,
+  "status": "sent",
+  "sent": "2026-12-24T05:57:26-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-24-ed114-simakan-next-voiced.mp4",
+  "seconds": 32.0,
+  "beats": 6,
+  "bytes": 1523923,
+  "md5": "5575cccfc2dfac640facd0384db6476b",
+  "sha256": "51551deba92951e877499a72681be52cafec0f367aab574a54e60894e14f8800",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "32.000000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.0
+  }
+ },
+ "stories": [
+  {
+   "story": "Estudiantes buy Tomás Palacios outright; fee not published",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 23"
+  },
+  {
+   "story": "Inter have talked to Simakan's representatives; Al-Nassr want to keep him; Le Normand another option; Palacios sale brings about €6.5 million",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport · Dec 24"
+  },
+  {
+   "story": "Dimarco's scans wait until Dec 28",
+   "register": "REPORTED",
+   "source": "Sky Sport Italia via FCInterNews · Dec 23"
+  },
+  {
+   "story": "Eight January games; Juventus tickets on sale",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 23"
+  }
+ ],
+ "youtube_title": "Palacios is gone for good. Corriere says Inter want Simakan. Yes or no?",
+ "pinned_question": "Simakan or Le Normand — who should Inter sign in January?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51579419211",
+  "built_at_utc": "2026-12-24T11:55:52+00:00",
+  "seconds": 32.0,
+  "beats": 6,
+  "files": {
+   "assets/video/ed114.mp4": {
+    "bytes": 1376923,
+    "md5": "1dbfc1470d8ccfb24081c659e1121a05",
+    "sha256": "b45773c6f7d6fe2d7358161190ea8bee811c3f143dfecc37457379fb39b59483"
+   },
+   "assets/video/ed114-thumb.png": {
+    "bytes": 66583,
+    "md5": "b9aedd4b185210c6f1987351a954d993",
+    "sha256": "29b5801f1fcd72e5cf0e115167d4e20242822d079fd77b73a4ccd993e9db4f95"
+   },
+   "assets/video/ed114-thumb-9x16.png": {
+    "bytes": 97025,
+    "md5": "9cfa3d7cfb52d0d32f5a91dbfd29d32f",
+    "sha256": "13a164a974b5530f8cb8f49c6ac44b026b58e77fcbb4076955a6be7a35b64823"
+   },
+   "data/tiktok-ed114.json": {
+    "bytes": 679,
+    "md5": "73a781b11a10933d74bb686365c9075c",
+    "sha256": "200415ce12a1676241d666f7124cfd39216c8bccb1ea7d8e4515b488d3321242"
+   },
+   "data/youtube-ed114.json": {
+    "bytes": 1875,
+    "md5": "c15dfef34a3c71fc841b5ab1db3a632f",
+    "sha256": "896d381f07a465a52b0e6b156fae342c30a8e1ccdfc09913faa3484dc1f14094"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 136847,
+    "md5": "4c6dce8c941488604e6eb6cad065ea03",
+    "sha256": "e1657c803ce86b310d1ae7a80e58b36458fa937a34ee991b87b57bb41d666f48"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 97025,
+    "md5": "9cfa3d7cfb52d0d32f5a91dbfd29d32f",
+    "sha256": "13a164a974b5530f8cb8f49c6ac44b026b58e77fcbb4076955a6be7a35b64823"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 66583,
+    "md5": "b9aedd4b185210c6f1987351a954d993",
+    "sha256": "29b5801f1fcd72e5cf0e115167d4e20242822d079fd77b73a4ccd993e9db4f95"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 31.0
+  },
+  "passed": true
+ }
+}

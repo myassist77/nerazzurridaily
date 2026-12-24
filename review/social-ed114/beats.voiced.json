@@ -1,0 +1,134 @@
+{
+ "n": 114,
+ "date": "2026-12-24",
+ "slug": "simakan-next",
+ "thumbnail": {
+  "style": "number",
+  "top": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "PALACIOS",
+    "SOLD."
+   ]
+  },
+  "bottom": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · CORRIERE DELLO SPORT",
+   "lines": [
+    "NEXT:",
+    "SIMAKAN?"
+   ]
+  },
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · CORRIERE DELLO SPORT",
+   "big": "6.5",
+   "lines_a": [
+    "MILLION EUROS",
+    "FOR PALACIOS."
+   ],
+   "lines_b": [
+    "NEXT:",
+    "SIMAKAN?"
+   ],
+   "pill": "CONFIRMED · PALACIOS SOLD FOR GOOD",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.31,
+   "eyebrow": "EDITION NO. 114 · DECEMBER 24",
+   "lines": [
+    "INTER SOLD PALACIOS.",
+    "NOW BUY SIMAKAN."
+   ],
+   "vo": "[Inter] just sold [Palacios] for good. Now go get [Simakan]."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 5.93,
+   "kicker": "CONFIRMED · INTER.IT · DEC 23",
+   "lines": [
+    "PALACIOS JOINS",
+    "ESTUDIANTES",
+    "FOR GOOD"
+   ],
+   "sub": [
+    "ESTUDIANTES USED THEIR OPTION TO BUY",
+    "INTER DID NOT PUBLISH THE FEE"
+   ],
+   "vo": "[Inter] confirmed it. [Estudiantes] used their option to buy [Tomás Palacios] outright."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.14,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "ONE CENTER BACK",
+    "GONE. JANUARY",
+    "NEEDS ANOTHER."
+   ],
+   "vo": "One center back gone. January has to bring another one."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.0,
+   "kicker": "REPORTED · CORRIERE DELLO SPORT · DEC 24",
+   "lines": [
+    "INTER HAVE",
+    "TALKED TO",
+    "SIMAKAN’S CAMP"
+   ],
+   "sub": [
+    "AL-NASSR WANT TO KEEP HIM",
+    "OTHER OPTION: LE NORMAND, ATLÉTICO"
+   ],
+   "vo": "[Corriere dello Sport] says [Inter] talked to [Simakan]'s people. [Al-Nassr] want to keep him."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.52,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 6.1,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "[Simakan] or [Le Normand]? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 31.0
+ }
+}
