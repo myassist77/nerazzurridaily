@@ -1,8 +1,8 @@
 {
  "n": 114,
- "built_at_utc": "2026-12-24T10:39:40+00:00",
- "run_id": "51567419339",
- "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51567419339",
+ "built_at_utc": "2026-12-24T10:43:27+00:00",
+ "run_id": "51568059534",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51568059534",
  "passed": true,
  "steps": {
   "mast": "success",
@@ -10,12 +10,12 @@
   "checks": "success"
  },
  "files_md5": {
-  "p/edition-114/index.html": "5025ac3fc13d5f9d38fdcc9cb5724ac3",
+  "p/edition-114/index.html": "779d4fdf68bfef4d38505fe47370cb47",
   "assets/mast/edition-114.png": "d883f8f2e313bd5bf88757e5ccd9866c",
-  "data/edition-114.json": "3001d86df34ac949701fa8700de1846a",
+  "data/edition-114.json": "f6b87ec659a591fb4a05da752c086cd8",
   "index.html": "5cbe4e860496186d57da5efb97fde460",
   "subscribe/index.html": "7a33e5061bc025105028901dfe78c8e6",
-  "fixtures/index.html": "f25886042b229d275ef690556b0db3f3",
+  "fixtures/index.html": "3c0a742ac8bae4a6a1ac97b415147fe8",
   "feed.xml": "8021e7b52fd9aedb48cbf041787f0b94",
   "sitemap.xml": "006f695b5370998ede9ea0ce73053712"
  },
@@ -152,8 +152,8 @@
   }
  },
  "email": {
-  "md5": "d99ea44699a5b7a9310642e3cb86a441",
-  "chars": 23868,
-  "bytes": 23978
+  "md5": "8002e95af5d0c554285487723e167091",
+  "chars": 23898,
+  "bytes": 24008
  }
 }
