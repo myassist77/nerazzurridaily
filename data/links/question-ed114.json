@@ -1,0 +1,21 @@
+{
+ "n": 114,
+ "date": "2026-12-24",
+ "question": "Simakan or Le Normand — who should Inter sign in January?",
+ "channels": {
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmy1tjcxu0wnxpc08whm1dvec",
+   "posted_at_utc": "2026-12-24T17:11:00Z",
+   "error": "Postiz still shows state QUEUE at 17:16 UTC (read twice, 4 min apart)"
+  },
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n5glajzyw42a",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n5glajzyw42a",
+   "posted_at_utc": "2026-12-24T17:11:43Z"
+  }
+ }
+}
