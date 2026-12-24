@@ -2,63 +2,65 @@
 
 Written by the Search agent on Thursdays from Google Search Console (web search, data state "all"). Rewritten every week; the last four weeks' summary lines are kept at the bottom.
 
-## Week of Dec 10 to Dec 16, 2026 (review of Dec 17)
+## Week of Dec 17 to Dec 23, 2026 (review of Dec 24)
 
-**This week in one line:** 1 click and 141 impressions at average position 27.8, against 1 click and 220 impressions at 31.2 the week before (Dec 3 to 9): clicks level, impressions down 79 (36%).
+**This week in one line:** 0 clicks and 354 impressions at average position 27.1, against 1 click and 141 impressions at 27.8 the week before (Dec 10 to 16): one click fewer, impressions up 213 (two and a half times).
 
-Google marks Dec 16 as incomplete (11 impressions so far), so the week can still grow by a handful. By day: 39, 19, 11, 20, 16, 25, 11. The week before reads 1 click and 220 impressions, as it did a week ago.
+Google marks Dec 23 as incomplete (63 impressions so far), so the week can still grow. By day: 21, 55, 35, 35, 37, 108, 63. The week before still reads 1 click and 141 impressions. It is the most impressions in a week since the reviews began, and the first week with no click.
 
-**The one thing that explains the week:** Google still holds its Nov 16 copies of /injuries/, /results/ and the US TV guide, 31 days old. The /injuries/ rewrite (injuries and suspensions by player, live since Dec 14) has not been seen by Google, so it cannot be judged, and the page it replaced keeps sinking: 14 impressions at position 25.5, from 121 at 5.8 four weeks ago.
+**The one thing that explains the week:** Google came back. On Dec 21 it fetched /injuries/, /results/ and the US TV guide for the first time since Nov 16, so it has now seen the /injuries/ rewrite (live since Dec 14). The day after, Super Cup day, /injuries/ was shown 27 times at position 10.1; it had 14 impressions in the whole week before. The two-week reading of the rewrite runs from Dec 21, so it can be judged on Jan 4.
 
-**Still open before Tue, Dec 22 (blocker of Dec 10, escalated twice; needs a chat session):** the Super Cup match page is still the old file. /match/inter-vs-lazio-2026-12-22/ is live, indexed (Google's copy: Dec 3), out of the sitemap, and still says "Inter play at home". It had the week's only match page impression (Dec 11, position 11). Five days are left.
+**The Super Cup page was not repaired (blocker of Dec 10).** The final was played on Dec 22 and lost. /match/inter-vs-lazio-2026-12-22/ is still the old file: it says "Inter play at home", gives no result, and is out of the sitemap. It was shown twice at position 4 on the day of the match, with no click. /results/ carries the result correctly.
 
 What moved:
-- The home page is level and took the week's click: 45 impressions at position 15.0 (42 at 16.3). The click was on Dec 10, on the club's nickname (30 impressions at 13.8 on the home page this week).
-- /injuries/ fell again: 14 at 25.5 (35 at 14.7). Only two searches were disclosed for it this week, at positions 58 and 76. None of the injury searches where it stood on page one in November was shown this week.
-- /results/ 9 at 34.0 (16 at 24.6), the US TV guide 2 at 30.0 (14 at 23.1), /fixtures/ 2 at 41.0 (5 at 25.6).
-- The transfer news page 8 at 56.1 (25 at 55.7): shown a third as often, still on page six.
-- The editions: 64 impressions over 29 editions at 33.9 (85 over 37 at 45.8). Fewer, but better placed: 12 of the 29 stood on page one. Edition 99 (the Dortmund matchday morning) had 9 at position 10; Google hides the searches.
-- Match pages: 1 impression (5 the week before). Torino was played on Dec 13 with no impression on its page that week; Google's copy of it was from Nov 24.
+- The home page almost tripled: 130 impressions at position 14.5 (45 at 15.0), no click. 71 of them are the club's nickname, where the home page now stands at 11.0, the edge of page one (30 at 13.8 a week ago).
+- /injuries/ is back: 48 at 13.5 (14 at 25.5). Before the fetch it had 8 impressions at about 9 on Dec 17 and 18, then 4 at 36 on Dec 20; after it, 27 at 10.1 on Dec 22.
+- /results/ 18 at 17.1 (9 at 34.0), 12 of them on Super Cup day at 15.6. /fixtures/ 14 at 27.1 (2 at 41.0). The US TV guide 9 at 36.9 (2 at 30.0).
+- The Champions League page, live since Dec 20 and fetched on Dec 21, was shown 4 times at position 4.2 in its first two days: position 1 for "champions league inter" and 11 for "inter champions league".
+- The transfer news page 30 at 56.0 (8 at 56.1): shown more, still on page six, except for three "newsnow" searches at positions 5 to 9.
+- The editions: 112 impressions over 35 editions at 47.1 (64 over 29 at 33.9). 12 of the 35 stood on page one, the same number as last week; the extra impressions are old editions far down for club-name and news searches.
+- Match pages: 3 impressions over two pages at 5.0 (1 at 11.0): the Super Cup page twice, and the Jan 6 Lazio page once at position 7, its first.
 
 ## By page group
 
 | Page group | Clicks | Impressions | Avg position | Week before (clicks / impressions / position) |
 |---|---|---|---|---|
-| Home | 1 | 45 | 15.0 | 0 / 42 / 16.3 |
-| Editions (/p/, 29 of them) | 0 | 64 | 33.9 | 1 / 85 / 45.8 |
-| /fixtures/ | 0 | 2 | 41.0 | 0 / 5 / 25.6 |
-| /results/ | 0 | 9 | 34.0 | 0 / 16 / 24.6 |
-| /injuries/ | 0 | 14 | 25.5 | 0 / 35 / 14.7 |
-| US TV guide | 0 | 2 | 30.0 | 0 / 14 / 23.1 |
-| /match/ pages (1 of them) | 0 | 1 | 11.0 | 0 / 5 / 5.6 |
-| Transfer news | 0 | 8 | 56.1 | 0 / 25 / 55.7 |
-| **All (Google's own total)** | **1** | **141** | **27.8** | **1 / 220 / 31.2** |
+| Home | 0 | 130 | 14.5 | 1 / 45 / 15.0 |
+| Editions (/p/, 35 of them) | 0 | 112 | 47.1 | 0 / 64 / 33.9 |
+| /fixtures/ | 0 | 14 | 27.1 | 0 / 2 / 41.0 |
+| /results/ | 0 | 18 | 17.1 | 0 / 9 / 34.0 |
+| /injuries/ | 0 | 48 | 13.5 | 0 / 14 / 25.5 |
+| US TV guide | 0 | 9 | 36.9 | 0 / 2 / 30.0 |
+| /match/ pages (2 of them) | 0 | 3 | 5.0 | 0 / 1 / 11.0 |
+| Transfer news | 0 | 30 | 56.0 | 0 / 8 / 56.1 |
+| Champions League page (new) | 0 | 4 | 4.2 | not live |
+| **All (Google's own total)** | **0** | **354** | **27.1** | **1 / 141 / 27.8** |
 
-The rows add up to 145, not 141: when two of our pages appear in one search, each page gets the impression and the total counts it once.
+The rows add up to 368, not 354: when two of our pages appear in one search, each page gets the impression and the total counts it once.
 
-- Over the last 28 days (Nov 19 to Dec 16) the site has 6 clicks and 813 impressions at position 22.5. The search pages have 406 of the impressions and none of the clicks: /injuries/ 208, /results/ 81, the transfer page 52, the US TV guide 40, /fixtures/ 14, match pages 11 over five pages. The one click /injuries/ had is now older than 28 days.
-- The six clicks: the home page 4, edition 31 one, edition 79 one. Both editions lead with Inter Women (a draw in Vienna, a defeat at Real Madrid). See the proposal.
+- Over the last 28 days (Nov 26 to Dec 23) the site has 4 clicks and 947 impressions at position 27.4. The search pages have 373 of the impressions and none of the clicks: /injuries/ 135, the transfer page 82, /results/ 80, the US TV guide 35, /fixtures/ 25, match pages 12 over five pages, the Champions League page 4.
+- The four clicks: the home page 3, edition 31 one (an Inter Women match report).
 
 ## Against last week's expectations
 
-- "The Juventus match page is no longer unknown to Google": yes. Fetched on Dec 11, within hours of the resubmission, and indexed.
-- "The Super Cup match page is rebuilt with the right venue before Dec 22": not yet. See the top of this review.
-- "Google fetches /injuries/ again after the build": no. Its copy is still from Nov 16. The build itself went live on Dec 14, three days later than planned.
-- "The Lead decides whether the player pages go to the Builder": decided on Dec 14. Held until the /injuries/ rewrite has been judged. That judgement waits on Google's fetch, so the hold has no end date yet.
+- "Google fetches /injuries/ again so the Dec 14 rewrite can start to be judged": yes, on Dec 21, with /results/ and the US TV guide the same day.
+- "The Parma match page is no longer unknown to Google": yes. Fetched on Dec 17, hours after the resubmission, and indexed.
+- "The Super Cup match page is corrected before Dec 22": no. See the top of this review.
+- "The Lead decides whether the Inter Women page goes to the Builder": no decision is recorded. The build queue is unchanged and has no ready item for the Builder's run of Dec 25.
 
-## Index status (inspected Dec 17)
+## Index status (inspected Dec 24)
 
-The three next matches with a page in the sitemap and the four reference pages:
+The three next matches and the four reference pages:
 
 | Page | Status | Last fetched by Google |
 |---|---|---|
-| /match/lecce-vs-inter-2026-12-18/ | Indexed | Dec 3 |
 | /match/inter-vs-sassuolo-2027-01-03/ | Indexed | Dec 9 |
 | /match/lazio-vs-inter-2027-01-06/ | Indexed | Dec 9 |
-| /fixtures/ | Indexed | Dec 11 (was Nov 22) |
-| /results/ | Indexed | Nov 16 |
-| /injuries/ | Indexed | Nov 16 |
-| /how-to-watch-inter-milan-in-the-usa/ | Indexed | Nov 16 |
+| /match/inter-vs-juventus-2027-01-10/ | Indexed | Dec 11 |
+| /fixtures/ | Indexed | Dec 11 |
+| /results/ | Indexed | Dec 21 (was Nov 16) |
+| /injuries/ | Indexed | Dec 21 (was Nov 16) |
+| /how-to-watch-inter-milan-in-the-usa/ | Indexed | Dec 21 (was Nov 16) |
 
 7 of 7 indexed. None of the seven is "unknown to Google".
 
@@ -66,103 +68,107 @@ Also inspected:
 
 | Page | Status | Last fetched by Google |
 |---|---|---|
-| /match/inter-vs-lazio-2026-12-22/ (Super Cup; out of the sitemap, old copy live) | Indexed | Dec 3 |
-| /match/inter-vs-juventus-2027-01-10/ | Indexed (was unknown) | Dec 11 |
-| /match/parma-vs-inter-2027-01-15/ (new in the sitemap) | URL is unknown to Google | never |
-| /match/inter-vs-torino-2026-12-13/ (played) | Indexed | Nov 24 |
-| /inter-milan-transfer-news/ | Indexed | Nov 24 |
-| Home page | Indexed | Dec 7 |
-| /p/edition-99/ | Indexed | Dec 9 |
+| /match/parma-vs-inter-2027-01-15/ | Indexed (was unknown) | Dec 17 |
+| /match/inter-vs-liverpool-2027-01-19/ (new in the sitemap) | Discovered, not indexed yet | never |
+| /match/inter-vs-venezia-2027-01-23/ (new in the sitemap) | URL is unknown to Google | never |
+| /inter-milan-champions-league/ (live Dec 20) | Indexed | Dec 21 |
+| /inter-milan-transfer-news/ | Indexed | Dec 22 (was Nov 24) |
+| Home page | Indexed | Dec 23 |
+| /match/lecce-vs-inter-2026-12-18/ (played) | Indexed | Dec 3 |
+| /match/inter-vs-lazio-2026-12-22/ (Super Cup; played, old copy live) | Indexed | Dec 3 |
 
-The sitemap was resubmitted on Dec 17 and Google accepted it. The seven pages the review is told to inspect did not call for it; the Parma page, the fifth match ahead, did.
+The sitemap was resubmitted on Dec 24 and Google accepted it. The seven pages the review is told to inspect did not call for it; the Venezia page, the sixth match ahead, did.
 
 What the inspections show:
-- New addresses are fetched within a day and indexed (Juventus on Dec 11, as Lecce, Sassuolo and Lazio before it). Nothing new has been left out since Dec 3.
-- One held page was fetched again: /fixtures/ on Dec 11, two days after the sitemap dates were repaired. It is the first return to a reference page since Nov 22. One page is not a pattern, but it is the first sign the repair works.
-- The other three reference pages are untouched since Nov 16, and they are the three that keep falling. The home page has not been fetched since Dec 7.
-- A fact for the open blocker of Dec 14 (links from the home page and the editions to the search pages): those links are already there. Today's home page and editions 60, 99, 104 and 107 each link to /fixtures/, /results/, /injuries/ and the US TV guide twice, in the bar at the top and in the footer. Google fetched edition 99 on Dec 9 with those links in it and still did not return to the three pages. More links of the same kind are unlikely to change that; the sitemap dates look like the better lead.
-- Sitemap dates this morning: 10 of 138 addresses carry today's date (29 did before the repair): the next five match pages, /fixtures/, /injuries/, the US TV guide and today's edition among them.
-- The event markup error is unchanged: "location" is missing on every away match (Lecce, Lazio), on the Super Cup page and so on /fixtures/. Home matches pass (Sassuolo, Juventus, Torino).
+- Google returned to pages it already held. /results/, /injuries/ and the US TV guide on Dec 21, the transfer page on Dec 22, the home page on Dec 23. That is every reference page but /fixtures/ (Dec 11) inside two weeks of the sitemap date repair of Dec 9. The repair is the likeliest cause; nothing else changed for those pages.
+- New addresses are still fetched fast: Parma the day it was resubmitted, the Champions League page the day after it went live.
+- Played match pages are not fetched again. Google's copies of the Lecce and Super Cup pages are from Dec 3, before either match, so it has not seen a result on them. The same was true of Torino a week ago.
+- Sitemap dates this morning: 13 of 148 addresses carry today's date (the six upcoming match pages, the reference pages, the home page and today's edition among them).
+- The event markup error is unchanged: "location" is missing on every away match (Lazio, Parma, Lecce), on the Super Cup page and so on /fixtures/. Home matches pass (Sassuolo, Juventus).
 
 ## Queries close to page one (last 28 days, average position 5 to 20)
 
-124 searches had an impression in the 28 days (111 a week ago); 26 of them stand between 5 and 20. Only 37 searches were disclosed for this week alone.
+148 searches had an impression in the 28 days (124 a week ago); 29 of them stand between 5 and 20. 75 searches were disclosed for this week alone (37 a week ago).
 
 Injury searches, all landing on /injuries/:
 
 | Query | Impressions | Position | This week |
 |---|---|---|---|
-| inter milan injuries | 14 | 9.7 | not shown |
-| inter milan injury list | 3 | 6.3 | not shown |
-| inter milan players injury update today | 2 | 6.0 | not shown |
-| inter milan injury | 1 | 9.0 | not shown |
-| inter milan injury update | 1 | 9.0 | not shown |
+| inter injuries | 3 | 8.3 | all 3, at 8.3 |
+| inter milan injury list | 1 | 8.0 | not shown |
 | a long "availability report" search | 1 | 10.0 | not shown |
 
-Above position 5 over the 28 days, none shown this week: the two "injuries and suspensions" searches (2 each, position 1), "inter injury update" (2, position 1), "inter milan injured players" (1, position 1), "inter milan injuries and return dates" (1, position 1), a Spanish search for injured Inter players (1, position 2). Fallen out of the band: "inter milan injury list and return date" (2, now 21.5), "inter injury list" (2, at 33.5), "inter injury players" (2, at 48).
+Outside the band but moving: "inter milan injuries" stands at 35.3 over the 28 days and was shown once this week at position 8. Two new searches at position 1 this week, one impression each: "inter milan defenders" and "inter milan squad today". Still far out: "inter milan injury list and return date" (2, at 21.5), "inter injury list" (2, at 33.5), "inter injury players" (2, at 48).
 
-What would move them: nothing we can build. The page that answers them has been live since Dec 14 with the title "Inter Milan injuries and suspensions by player, <date>", the words of the searches at position 1. It counts from the day Google fetches it. Judge it two weeks after that fetch.
+What would move them: nothing new to build. Google has held the rewritten page for three days and it is back on page one on the day people search for it. Leave it alone until Jan 4.
 
-The newsletter's own name and the club's nickname, all landing on the home page: the nickname itself (123 impressions on the home page at 13.3; 149 at 19.8 over all our pages, and the week's click), five misspellings of it (23 impressions, positions 7 to 10), "daily inter" (3, position 5), "inter daily" (3, position 9), "internazionale newsletter" (1, position 9), two longer nickname searches (1 each, positions 12 and 13). Same verdict as the last four weeks: nothing worth building.
+The newsletter's own name and the club's nickname, all landing on the home page: the nickname itself (200 impressions at 18.6 over all our pages; 71 on the home page this week at 11.0), seven misspellings of it (40 impressions, positions 7 to 11), "the nerazzurri" (1, position 9), "nerazzurri society" (1, position 13), "daily inter" (2, position 5.5), "inter daily" (2, position 8.5), "internazionale newsletter" (1, position 9). The home page is one or two places from page one for the nickname and the week's 130 impressions brought no click: people who type the nickname alone are not looking for a newsletter. Nothing worth building.
 
-Player searches, each landing on an old edition because no page of ours is about a player (the same three as last week, none shown this week):
+The new Champions League page: "inter champions league" (1, position 11), with "champions league inter" at position 1 above the band. Two days of data; it needs no change.
 
-| Query (names left out) | Impressions | Position | Lands on |
+The transfer page, for searches that name a news aggregator: three spellings of "newsnow inter milan" (9 impressions, positions 5 to 6.6). People who search for that aggregator want that aggregator. Nothing to build.
+
+Inter Women, on morning-after editions (see the proposal):
+
+| Query | Impressions | Position | Lands on |
 |---|---|---|---|
-| a midfielder's full name | 1 | 9 | edition 40 |
-| a defender's surname alone | 1 | 14 | edition 28 |
-| a wing-back's full name with "inter milan" | 1 | 15 | edition 39 |
+| inter vs arsenal | 2 | 5.0 | edition 107 (both this week) |
+| inter milan vs arsenal | 2 | 8.0 | edition 107 (both this week) |
+| inter women vs torino women | 1 | 11.0 | edition 27 |
 
-Others between 5 and 20: the bare "inter milan" on /injuries/ and /results/ (3, position 5.7); the Italian "who has beaten Inter in the league this season" on /results/ (2, position 7); "inter schedule" on /fixtures/ (1, position 10, new this week); "inter women vs torino women" on edition 27 (1, position 11, new this week); "inter board" on an edition (1, position 6); "news now inter milan" on the transfer page (1, position 5).
+Player searches, each landing on an old edition because no page of ours is about a player (the same three as the last two weeks, none shown this week): a midfielder's full name (1, position 9, edition 40), a defender's surname alone (1, position 14, edition 28), a wing-back's full name with "inter milan" (1, position 15, edition 39).
 
-Above position 5, small but on target: /results/ for "inter results 2026" and "milan result" (1 each, position 1), for the bare "inter" (2, position 4) and for an Indonesian search for Inter's last match (1, position 3); the transfer page for two "newsnow" searches (3 impressions, positions 3 and 3.5); edition 102 for a search that pasted a whole sentence about five players returning to training (1, position 4).
+Others between 5 and 20: the Italian "who has beaten Inter in the league this season" on /results/ (2, position 7); "inter board" on an edition (1, position 6); a search that pasted a whole sentence about players returning to training before the Super Cup, on edition 102 (4, position 5.0, three of them this week).
 
 Queries no page of ours is built for:
-- Inter Women: five searches in the 28 days (a league match against Torino at position 11, the Real Madrid match in three spellings at 60 to 68, "inter milan women" at 87). All landed on a morning-after edition. This is what the proposal below is for.
-- The player searches above, and five more outside the band (three injury searches by player at 68 to 76, two by surname at 50 and 91). The player pages proposed on Dec 10 would answer them; that proposal is held by the Lead and is not repeated here.
-- Searches for a played match by the two clubs' names: 23 spellings over five matches (Udinese, Bologna, Venezia, Atalanta, the derby), 42 impressions, positions 38 to 97, every one landing on the morning-after edition and not on the match page. At these positions a better match page would not reach page one. Nothing proposed.
-- Two standings searches (positions 44 and 67). The editions hold no league table.
-- "inter milan news", "transfer news", "news now" and the like (about 60 impressions, positions 43 to 86): every large outlet competes for them. Not worth a page.
+- Inter Women: nine searches and 19 impressions in the 28 days, most of them this week. Besides the three in the table: "inter women" (7, at 75), "inter milan women" (3, at 77), the Real Madrid match in three spellings (60 to 68), the Arsenal match with the club's full name (73). All land on dated editions.
+- The player searches above, and three injury searches by player name at 68 to 76. The player pages proposed on Dec 10 would answer them; that proposal is held by the Lead and is not repeated here.
+- Searches for a played match by the two clubs' names: about 75 impressions over six matches (Udinese alone 33, Bologna 16, the derby 10, Atalanta 9), positions 38 to 91, every one landing on the morning-after edition and not on the match page. Too far down for a better match page to reach page one. Nothing proposed.
+- "Inter schedule" and "Internazionale fixtures" on /fixtures/ (8 impressions, positions 30 to 51). The page exists; it ranks low. Its last fetch was Dec 11.
+- "inter milan news", "transfer news" and the like (about 90 impressions, positions 40 to 76): every large outlet competes for them. Not worth a page.
 
 ## Match searches (last 28 days, pages under /match/)
 
-Still one: "what time eastern", 1 impression at position 2, on the Super Cup page (/match/inter-vs-lazio-2026-12-22/), the page with the wrong copy. The other 10 match page impressions in the 28 days (the Super Cup page 3 more, Torino 3, Dortmund 2, Frosinone 1, Como 1) came from searches Google does not disclose. No match page was shown for a search naming the two clubs.
+Still one disclosed: "what time eastern", 1 impression at position 2, on the Super Cup page. The other 11 match page impressions in the 28 days (the Super Cup page 5 more, Torino 3, Dortmund 1, Frosinone 1, the Jan 6 Lazio page 1) came from searches Google does not disclose. The five pages average position 5.3: when a match page is shown, it is shown high. No match page was shown for a search naming the two clubs.
 
-## Proposal: one Inter Women page
+## Proposal: one Inter Women page (second week, with this week's evidence)
 
 A new page at /inter-women/: everything the editions have printed about the women's team this season, newest first, with the fixtures the editions list for them.
 
 What it holds, all taken from data/edition-*.json:
 1. At the top, the next Inter Women match where the newest edition lists one (opponent, competition, date, kickoff in Eastern time first), from the fixtures and scoreboard rows the build already marks as women's.
-2. "Results and reports": every item whose headline names Inter Women or the women's team and whose text carries a score, newest first: headline, the paragraphs as printed, the source line, the date, a link to its edition.
-3. "News": the other items that name them (contracts, tickets, call-ups, previews), same form.
+2. "Results and reports": every item whose headline names Inter Women and whose text carries a score, newest first: headline, the paragraphs as printed, the source line, the date, a link to its edition.
+3. "News": the other items that name them (contracts, tickets, call-ups, previews, the cup draw), same form.
 4. A title in the searchers' words, 60 characters at most, for example "Inter Women: results, fixtures and news, <date>".
 
-Queries that justify it: the five Inter Women searches above, and where the clicks are. The four editions that lead with Inter Women (27, 31, 71, 79) have 22 impressions and 2 clicks in the 28 days; the four search pages have 343 impressions and none. This week those four editions were shown 8 times, 5 of them on page one (edition 31 three times at position 3.7, edition 71 twice at 4.5; edition 27 once at 11), with no page built for the subject. Few sites cover this team in English, which is why a dated morning email can rank for it; the numbers are small and the case rests on position and click rate, not volume.
+Queries that justify it:
+- The nine Inter Women searches above. The head terms ("inter women", "inter milan women", 10 impressions) sit at position 75 because the only pages we have for them are dated emails; the match searches sit at 5, 8 and 11 for the same reason in reverse, since few sites report these matches in English.
+- The only click an edition has had in 28 days was on an Inter Women match report (edition 31). The search pages have 373 impressions and no click in the same 28 days.
+- New this week: the Champions League page shows what a dedicated address does. Two days after it went live it stood at position 1 and 11 for its two head searches, where no edition had ever ranked for them.
 
-Built from: the item headlines, paragraphs and source lines, and the women's fixture rows, in the edition data. Measured today: 51 items name Inter Women in the headline (31 in the last 60 days, 11 in the last 30), every one under CONFIRMED, 28 of them with a score in the text. The build already tells women's matches apart (the "women" flag in tools/nd_evergreen.py) in order to leave them out of the other pages.
+Built from: the item headlines, paragraphs and source lines, and the women's fixture rows, in the edition data. Measured today in editions 10 to 114: 42 items name Inter Women in the headline (23 in the last 60 days, 6 in the last 30), every one under CONFIRMED, 23 of them with a score in the text; the newest is from Dec 21 (the cup quarterfinal place). Last week's count of 51 used a wider match. The build already tells women's matches apart (the "women" flag in tools/nd_evergreen.py) in order to leave them out of the other pages.
 
-Why it is not a thin page: it opens with 51 dated, sourced items and nothing else gathers them. /fixtures/, /results/, /injuries/ and the match pages leave the women's team out on purpose, and the Champions League page in the queue is men's only by the owner's decision. The editions scatter these items over 98 mornings.
+Why it is not a thin page: it opens with 42 dated, sourced items that no page of ours gathers. /fixtures/, /results/, /injuries/, the match pages and the Champions League page leave the women's team out on purpose.
 
-Why this and not something else: it is a new address, and new addresses are the one thing Google fetches from us within a day. Every change to a page Google already holds has waited a month.
+Why this and not something else: every other group of searches near page one is either answered by a page that Google has only just fetched again (/injuries/, /results/), is the newsletter's own name, or belongs to the held player pages.
 
 Risks for the Builder to settle:
-- No results table unless every row can be read from the data without guessing. Only 7 headlines carry the score; the rest have it in the paragraphs. If a clean table cannot be built, the dated items are the page, and that is enough.
-- Fixtures: the editions list a women's match only some mornings (5 fixture rows in the season). Show the next match only when the newest edition lists one; never carry an old listing forward. The Super Cup page shows what a carried-forward listing does.
+- No results table unless every row can be read from the data without guessing. If a clean table cannot be built, the dated items are the page.
+- Fixtures: show the next match only when the newest edition lists one; never carry an old listing forward. The Super Cup page shows what a carried-forward listing does.
 - Men's pages stay men's only. Nothing from this page is added to /results/, /fixtures/ or the match pages.
-- The team went out of Europe on Dec 16, so from now the page is fed by the league and the cup only. Expect one or two new items a week.
-- It queues behind the Champions League page (Fri, Dec 18), so Dec 25 at the earliest. A first reading is possible two weeks after it goes live.
+- The team went out of Europe on Dec 16, so the page is fed by the league and the cup only: one or two new items a week.
+- The build queue has no ready item, so the Builder's run of Dec 25 can take it only if it appends it that day; otherwise Jan 1. A first reading is possible two weeks after it goes live.
 
 Not proposed, for the Lead to decide:
-- The Super Cup page (top of this review): a chat session, before Dec 22.
-- The player pages (Dec 10 proposal) stay held. The condition for lifting the hold, judging the /injuries/ rewrite, depends on a fetch Google has not made in 31 days. If /injuries/ is still on its Nov 16 copy at the Dec 24 review, the hold needs a date of its own.
-- The blocker of Dec 14 asks for links that already exist (see the index section). It may be closed or reworded.
-- The missing "location" on away and neutral matches needs each ground, which the editions print for some matches (in the result line) but do not hold as a field.
+- The Super Cup page: the match is over, the blocker of Dec 10 is still open and the page is still wrong. What is left to fix is the rule (a match with no venue in the edition gets no page, and its old copy stays live); the same will happen to the next neutral-ground match. It fits the Builder's file (tools/nd_evergreen.py).
+- The hold on the player pages now has a date: /injuries/ was fetched on Dec 21, so the rewrite can be judged on Jan 4.
+- The blocker of Dec 14 (links so that Google re-reads the search pages) has been overtaken: Google re-read them on Dec 21 without new links. It may be closed.
+- The missing "location" on away and neutral matches needs each ground, which the editions do not hold as a field.
 
 ## Summary lines (last four weeks)
 
+- Dec 17 to 23, 2026: 0 clicks, 354 impressions, position 27.1 (week before: 1 / 141 / 27.8). Google fetched /injuries/, /results/ and the US TV guide on Dec 21, the first time since Nov 16: /injuries/ 48 at 13.5 (14 at 25.5), with 27 at 10.1 on Super Cup day; home 130 at 14.5 (45), /results/ 18, /fixtures/ 14, transfer page 30; editions 112 over 35. Champions League page live Dec 20: 4 at 4.2. 7 of 7 inspected pages indexed; sitemap resubmitted for the Venezia page. Super Cup page never repaired; the final was played Dec 22. Proposal: one Inter Women page (second week).
 - Dec 10 to 16, 2026: 1 click, 141 impressions, position 27.8 (week before: 1 / 220 / 31.2). Home level at 45 with the click; /injuries/ fell to 14 at 25.5 (35 at 14.7), /results/ 9, the US TV guide 2, transfer page 8 (25); editions 64 over 29. Google still holds its Nov 16 copies of /injuries/, /results/ and the TV guide, so the Dec 14 /injuries/ rewrite is unseen; /fixtures/ was fetched again on Dec 11. 7 of 7 inspected pages indexed; sitemap resubmitted for the Parma page. Super Cup page still wrong. Proposal: one Inter Women page.
 - Dec 3 to 9, 2026: 1 click, 220 impressions, position 31.2 (week before: 2 / 232 / 23.9). Home fell to 42 impressions (82), /results/ to 16 at 24.6 (37 at 13.8), the US TV guide to position 23.1 (7.6); /injuries/ level at 35; editions 85 and the click. First disclosed match search ("what time eastern", position 2) on the Super Cup page, which dropped out of the build on Dec 10 with a wrong copy left live. 7 of 7 inspected pages indexed; sitemap resubmitted for the Juventus page. Proposal: one page per player.
 - Nov 26 to Dec 2, 2026: 2 clicks, 232 impressions, position 23.9 (week before: 2 / 220 / 8.7). /injuries/ fell to 38 impressions at 15.1 (was 121 at 5.8); Google's copy of it is from Nov 16. Home 82 and both clicks, /results/ 37, editions 54, transfer page first 19 at position 50. 7 of 7 inspected pages indexed; sitemap resubmitted for two later match pages unknown to Google. Proposal: injuries and suspensions by player on /injuries/ (third week).
 - Nov 19 to 25, 2026: 2 clicks, 220 impressions, position 8.7 (week before: 1 / 95 / 9.3). /injuries/ 121 impressions at 5.8, no click; /results/ 19, US TV guide 14, first 2 match page impressions. 6 of 7 inspected pages indexed; sitemap resubmitted for the Stuttgart page. Proposal: injuries and suspensions by player on /injuries/, with a title in the searchers' words.
-- Nov 12 to 18, 2026: 1 click, 95 impressions, position 9.3 (week before: 1 / 132 / 10.4). /injuries/ 1 click, 36 impressions at 7.1 in its first week. 5 of 7 inspected pages indexed. Proposal: who-is-out list by player on /injuries/.
