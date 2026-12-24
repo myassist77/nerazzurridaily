@@ -1,0 +1,159 @@
+{
+ "n": 114,
+ "built_at_utc": "2026-12-24T10:39:40+00:00",
+ "run_id": "51567419339",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51567419339",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-114/index.html": "5025ac3fc13d5f9d38fdcc9cb5724ac3",
+  "assets/mast/edition-114.png": "d883f8f2e313bd5bf88757e5ccd9866c",
+  "data/edition-114.json": "3001d86df34ac949701fa8700de1846a",
+  "index.html": "5cbe4e860496186d57da5efb97fde460",
+  "subscribe/index.html": "7a33e5061bc025105028901dfe78c8e6",
+  "fixtures/index.html": "f25886042b229d275ef690556b0db3f3",
+  "feed.xml": "8021e7b52fd9aedb48cbf041787f0b94",
+  "sitemap.xml": "006f695b5370998ede9ea0ce73053712"
+ },
+ "title": "Estudiantes keep Palacios for good — Dimarco waits",
+ "date": "2026-12-24",
+ "masthead": {
+  "bytes": 6375,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 114,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 340,
+   "read_seconds": 86,
+   "avg_sentence_words": 15.3,
+   "flesch_reading_ease": 56.5,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 24"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2026/12/24-153502710/linter_prepara_laffondo_per_simakan_ma_lal-nassr_fa_muro",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/estudiantes-riscatta-palacios-inter-effetti-benefici-immediati-bilancio-1026226",
+    "https://www.fcinternews.it/focus/i-sky-i-pinetina-lavora-carlos-augusto-dimarco-esami-ripresa-1026195",
+    "https://www.inter.it/it/notizie/biglietti-inter-juventus-serie-a-2026-27",
+    "https://www.inter.it/it/notizie/inter-calendario-biglietti-gennaio-2027-serie-a-champions-league",
+    "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/it/notizie/tomas-palacios-cessione-inter-estudiantes",
+    "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-matches/",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=114",
+    "https://www.nerazzurridaily.com/go/email/?ed=114&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=114",
+    "https://www.nerazzurridaily.com/go/vote/?ed=114&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=114&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-114/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "d99ea44699a5b7a9310642e3cb86a441",
+  "chars": 23868,
+  "bytes": 23978
+ }
+}
