@@ -1,0 +1,158 @@
+{
+ "n": 115,
+ "built_at_utc": "2026-12-25T10:40:28+00:00",
+ "run_id": "51771896695",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51771896695",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-115/index.html": "11b58d7062202b0f78cc25fba87d0bfb",
+  "assets/mast/edition-115.png": "73a5ac5fcc2060646af8671bf0511ba3",
+  "data/edition-115.json": "682aac4aaeb4ad4d34e35a635808ee1c",
+  "index.html": "b8063d969f6cb6e482a8b8c49b5ee077",
+  "subscribe/index.html": "ae236285bb0975380919fb8caf7a33c6",
+  "fixtures/index.html": "f7b5896a6130207e42b4211d6a19e0bb",
+  "feed.xml": "6acfc15fa60b67ef6820f1888e73d602",
+  "sitemap.xml": "3ec426b852c9ea601d1e96a626fb39c4"
+ },
+ "title": "Calhanoglu’s new contract could come in January",
+ "date": "2026-12-25",
+ "masthead": {
+  "bytes": 6014,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 115,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 278,
+   "read_seconds": 70,
+   "avg_sentence_words": 13.3,
+   "flesch_reading_ease": 55.2,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 25"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinter1908.it/calciomercato/mercato-inter/inter-operazione-traguardo-si-chiude-gennaio/",
+    "https://www.fcinternews.it/focus/i-sky-i-calhanoglu-rinnovo-siamo-firma-gennaio-1026264",
+    "https://www.fcinternews.it/rassegna/i-gds-i-emergenza-infortuni-14-giocatori-box-70-partite-saltate-dimarco-1026242",
+    "https://www.inter.it/it/notizie/inter-calendario-biglietti-gennaio-2027-serie-a-champions-league",
+    "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/it/notizie/natale-auguri-inter-felice-natalino-internazionale-morning-club-podcast",
+    "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-matches/",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=115",
+    "https://www.nerazzurridaily.com/go/email/?ed=115&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=115",
+    "https://www.nerazzurridaily.com/go/vote/?ed=115&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=115&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-115/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "4b054ffacac835885f86220c7d8a4617",
+  "chars": 22437,
+  "bytes": 22550
+ }
+}
