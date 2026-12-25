@@ -1,0 +1,134 @@
+{
+ "n": 115,
+ "date": "2026-12-25",
+ "slug": "calhanoglu-deal",
+ "thumbnail": {
+  "style": "number",
+  "top": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · SKY SPORT ITALIA",
+   "lines": [
+    "NEW DEAL",
+    "IN JANUARY?"
+   ]
+  },
+  "bottom": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT",
+   "lines": [
+    "FOURTEEN",
+    "INJURED"
+   ]
+  },
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT",
+   "big": "14",
+   "lines_a": [
+    "INTER PLAYERS",
+    "INJURED THIS SEASON."
+   ],
+   "lines_b": [
+    "KEEP",
+    "CALHANOGLU?"
+   ],
+   "pill": "REPORTED · SKY: NEW DEAL IN JANUARY",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 3.65,
+   "eyebrow": "EDITION NO. 115 · DECEMBER 25",
+   "lines": [
+    "INTER MUST KEEP",
+    "CALHANOGLU."
+   ],
+   "vo": "[Inter] have to keep [Hakan Çalhanoğlu]. Sign him now."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 7.62,
+   "kicker": "REPORTED · SKY SPORT ITALIA · DEC 24",
+   "lines": [
+    "INTER READY TO",
+    "AGREE A NEW DEAL",
+    "IN JANUARY"
+   ],
+   "sub": [
+    "HIS CONTRACT ENDS JUNE 30, 2027",
+    "DESPITE HIS MUSCLE PROBLEMS"
+   ],
+   "vo": "[Sky Sport Italia] says [Inter] want a new deal with [Çalhanoğlu] in January, despite his muscle problems."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.14,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "THE MIDFIELD",
+    "STILL RUNS",
+    "THROUGH HIM."
+   ],
+   "vo": "Muscle problems or not, the midfield still runs through him."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 7.08,
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT · DEC 24",
+   "lines": [
+    "FOURTEEN",
+    "PLAYERS INJURED",
+    "THIS SEASON"
+   ],
+   "sub": [
+    "EIGHT AT THIS POINT LAST SEASON",
+    "DIMARCO AT HIGH RISK FOR SASSUOLO"
+   ],
+   "vo": "[La Gazzetta dello Sport] counts fourteen injured players this season. [Federico Dimarco] may miss [Sassuolo]."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.52,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 6.36,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Keep [Çalhanoğlu] or let him go? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 33.37
+ }
+}

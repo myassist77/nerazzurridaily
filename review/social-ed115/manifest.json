@@ -1,0 +1,120 @@
+{
+ "edition": 115,
+ "date": "2026-12-25",
+ "slug": "calhanoglu-deal",
+ "hook": "Inter must keep Calhanoglu.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-115/",
+ "edition_json_sha256": "7403778e2f69045b436846f7e11f1ded855ea325aa9313f916031ecab6349526",
+ "brevo": {
+  "campaign_id": 104,
+  "status": "sent",
+  "sent": "2026-12-25T05:54:04-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-25-ed115-calhanoglu-deal-voiced.mp4",
+  "seconds": 34.4,
+  "beats": 6,
+  "bytes": 1541885,
+  "md5": "bc6d8a209d4dcf385099ba58e5aa67d6",
+  "sha256": "42ce0730e136a5fa500f28f77febc4ff312e248d7d8715ba7d102df874df7cb0",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "34.370000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.37
+  }
+ },
+ "stories": [
+  {
+   "story": "Inter ready to agree a new Calhanoglu contract in January despite muscle problems; deal ends June 30, 2027; nothing announced",
+   "register": "REPORTED",
+   "source": "Sky Sport Italia via FCInterNews · Dec 24"
+  },
+  {
+   "story": "Fourteen players injured this season (eight last season), 70 games missed; Dimarco at high risk for Sassuolo, scans Dec 28",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 24"
+  },
+  {
+   "story": "Christmas story of former defender Felice Natalino",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 25"
+  }
+ ],
+ "youtube_title": "Sky says Inter want a new Calhanoglu deal. Keep him or let him go?",
+ "pinned_question": "Keep Calhanoglu or let him go — what should Inter do in January?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "thumbnail_note": "number figure (14) taken from the turn story — the lead story has no figure of three characters or fewer",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51780764089",
+  "built_at_utc": "2026-12-25T11:54:23+00:00",
+  "seconds": 34.4,
+  "beats": 6,
+  "files": {
+   "assets/video/ed115.mp4": {
+    "bytes": 1404895,
+    "md5": "ecad18664ab94363c8e80d9d066d1547",
+    "sha256": "ea9dcf85f8d112d8a30eb77b61a1998947791c2bb29f167188286e77b0b75850"
+   },
+   "assets/video/ed115-thumb.png": {
+    "bytes": 58392,
+    "md5": "5170f62903186d847f535034563ab84f",
+    "sha256": "ed59ec6e6ff1ee04c9cf4883c84fdc58f98c6a90f5da58618a149a907fcb5783"
+   },
+   "assets/video/ed115-thumb-9x16.png": {
+    "bytes": 79792,
+    "md5": "ff83abe55bf9eecff55f406172de1abc",
+    "sha256": "9a84c0ad94199f62b023d5e793badda543d86e2050efe8d6928a117260a4a023"
+   },
+   "data/tiktok-ed115.json": {
+    "bytes": 693,
+    "md5": "8db70a1994ae48628151a8e7b404dcf3",
+    "sha256": "abded1800da4e5f13f943f61d91b75a136e58250e4dbd5b04ef8c7d961deb96e"
+   },
+   "data/youtube-ed115.json": {
+    "bytes": 1806,
+    "md5": "d809efc0f488e418bd6d6789fa352c21",
+    "sha256": "3b4ffbeabf35e3408121d1520e2e489b7777ed763a2b450d79afa21268481364"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 129983,
+    "md5": "20ace576288b8161a22e4cf54b9b1b16",
+    "sha256": "8577381cc5acc8f7091abd4476751048ae040d3d8676d4c1898c844e9864a23e"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 79792,
+    "md5": "ff83abe55bf9eecff55f406172de1abc",
+    "sha256": "9a84c0ad94199f62b023d5e793badda543d86e2050efe8d6928a117260a4a023"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 58392,
+    "md5": "5170f62903186d847f535034563ab84f",
+    "sha256": "ed59ec6e6ff1ee04c9cf4883c84fdc58f98c6a90f5da58618a149a907fcb5783"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.37
+  },
+  "passed": true
+ }
+}
