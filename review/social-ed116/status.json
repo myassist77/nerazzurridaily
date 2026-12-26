@@ -1,0 +1,96 @@
+{
+ "job": "ed116",
+ "kind": "daily",
+ "name": "ND-2026-12-26-ed116-keep-calhanoglu",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-26T11:55:16+00:00",
+ "run_id": "51943784515",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51943784515",
+ "files": {
+  "assets/video/ed116.mp4": {
+   "bytes": 1492100,
+   "md5": "dd1440048c98070df483865796a76ee8",
+   "sha256": "f2a9c78d0fa013a8b562c061f333f42261cd3e0757a0a6321c80a42e277eb8b2"
+  },
+  "assets/video/ed116-thumb.png": {
+   "bytes": 61539,
+   "md5": "ffb176de817f8d5e9d5510074e5847a3",
+   "sha256": "346c03af2c09524d608a46fa59d05774ce7ad19f3eb6bcc8a16fd3e957133ed4"
+  },
+  "assets/video/ed116-thumb-9x16.png": {
+   "bytes": 85786,
+   "md5": "d92e23faee99e33fd2f3cf15aa87426b",
+   "sha256": "05785c025e36ae5c20931bf2ee3cee6412208c78244321ac4c1a68599a547ca7"
+  },
+  "data/tiktok-ed116.json": {
+   "bytes": 733,
+   "md5": "8446ee5a5138a3983e4de783b24894a2",
+   "sha256": "99e10c3a77f28041665b34d6a2eb1365b4b17d4d9150796900d93fdd51a34771"
+  },
+  "data/youtube-ed116.json": {
+   "bytes": 1803,
+   "md5": "8feff103885872d912ab1c726b6b4a1b",
+   "sha256": "4516dea6828b97dc7034aa144e3d907ff93223d4b6ed1ea8c7ab08fdd761b0f1"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 123937,
+   "md5": "708b7130dda9964ed94ac3da3aab415d",
+   "sha256": "4b7814ee5fba23249191e1665518e3788cacd4a5b195578363c0cf17c83ebbc5"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 85786,
+   "md5": "d92e23faee99e33fd2f3cf15aa87426b",
+   "sha256": "05785c025e36ae5c20931bf2ee3cee6412208c78244321ac4c1a68599a547ca7"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 61539,
+   "md5": "ffb176de817f8d5e9d5510074e5847a3",
+   "sha256": "346c03af2c09524d608a46fa59d05774ce7ad19f3eb6bcc8a16fd3e957133ed4"
+  }
+ },
+ "seconds": 36.89,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "36.866667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "36.890000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-26-ed116-keep-calhanoglu-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-26-ed116-keep-calhanoglu-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-26-ed116-keep-calhanoglu-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 933810,
+  "md5": "3c2550f59c76557585e67063d7794149",
+  "sha256": "525a2b34cf782485d7da5d0c46f464721dfcf5d1eb9eec473a601a461234e57a"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 35.89
+ },
+ "voice_log_tail": "cover: voice 3.99s → beat 4.44s\nclaim: voice 6.04s → beat 6.51s\ntake: voice 4.63s → beat 5.08s\nturn: voice 7.62s → beat 8.15s\nnext: voice 4.16s → beat 4.52s\nend: voice 6.74s → beat 7.19s\nPLAN OK build/beats.voiced.json — 6 beats, 35.89s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-26-ed116-keep-calhanoglu.mp4 — 35.87s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-26-ed116-keep-calhanoglu-thumb-9x16.png, ND-2026-12-26-ed116-keep-calhanoglu-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-26-ed116-keep-calhanoglu-voiced.mp4 — 36.89s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.1 dBFS\n"
+}

@@ -1,0 +1,133 @@
+{
+ "n": 116,
+ "date": "2026-12-26",
+ "slug": "keep-calhanoglu",
+ "thumbnail": {
+  "style": "number",
+  "top": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · SKY SPORT ITALIA",
+   "lines": [
+    "INTER WANT TO",
+    "KEEP CALHANOGLU"
+   ]
+  },
+  "bottom": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · FCINTERNEWS",
+   "lines": [
+    "NEW DEAL",
+    "TO 2029?"
+   ]
+  },
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · SKY SPORT ITALIA",
+   "big": "3",
+   "lines_a": [
+    "DEFENDERS LEFT",
+    "IN THE SUMMER."
+   ],
+   "lines_b": [
+    "NOW KEEP",
+    "CALHANOGLU?"
+   ],
+   "pill": "REPORTED · FCINTERNEWS: DEAL TO 2029",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.44,
+   "eyebrow": "EDITION NO. 116 · DECEMBER 26",
+   "lines": [
+    "INTER ARE RIGHT",
+    "TO KEEP",
+    "CALHANOGLU."
+   ],
+   "vo": "[Inter] are right to keep [Hakan Çalhanoğlu]. Now get it signed."
+  },
+  {
+   "id": "claim",
+   "kind": "quote",
+   "register": "CONFIRMED",
+   "duration": 6.51,
+   "kicker": "CONFIRMED · SKY SPORT ITALIA · DEC 25",
+   "lines": [
+    "c'è la volontà di proseguire con lui"
+   ],
+   "sub": [
+    "— THE WISH IS TO CARRY ON WITH HIM",
+    "GIUSEPPE MAROTTA, INTER PRESIDENT"
+   ],
+   "vo": "[Giuseppe Marotta] told [Sky Sport Italia] that [Inter] clearly want to carry on with [Çalhanoğlu]."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 5.08,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "NO ONE RUNS",
+    "THIS MIDFIELD",
+    "LIKE HIM."
+   ],
+   "vo": "Nobody runs this midfield like him. Letting him walk was never an option."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 8.15,
+   "kicker": "REPORTED · FCINTERNEWS · DEC 26",
+   "lines": [
+    "A DEAL TO 2029",
+    "IS DOWN TO",
+    "THE DETAILS"
+   ],
+   "sub": [
+    "LOWER FIXED SALARY, PLUS BONUSES",
+    "THE SITE GIVES NO FIGURES"
+   ],
+   "vo": "[FC Inter News] says a deal to twenty twenty-nine is down to the details, with a lower fixed salary."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.52,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.19,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Should [Çalhanoğlu] sign to twenty twenty-nine? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 35.89
+ }
+}

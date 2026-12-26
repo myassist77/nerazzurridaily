@@ -1,0 +1,125 @@
+{
+ "edition": 116,
+ "date": "2026-12-26",
+ "slug": "keep-calhanoglu",
+ "hook": "Inter are right to keep Calhanoglu.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-116/",
+ "edition_json_sha256": "31becc01f989c629c79115a5e1242388eb7b3eb99432a4e074ed82a968fce5b7",
+ "brevo": {
+  "campaign_id": 105,
+  "status": "sent",
+  "sent": "2026-12-26T05:52:17-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-26-ed116-keep-calhanoglu-voiced.mp4",
+  "seconds": 36.89,
+  "beats": 6,
+  "bytes": 1654287,
+  "md5": "06a3796477ad6bf3f25fdbc7ead398e5",
+  "sha256": "d2740ddf7c2b88f21630a9c944672175e61b0d45c3a1cce24a3f0341684ace01",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "36.890000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 35.89
+  }
+ },
+ "stories": [
+  {
+   "story": "Marotta: Inter want to carry on with Calhanoglu",
+   "register": "CONFIRMED",
+   "source": "Sky Sport Italia · Dec 25"
+  },
+  {
+   "story": "New Calhanoglu deal to 2029 down to the details; lower fixed salary plus bonuses; no figures",
+   "register": "REPORTED",
+   "source": "FCInterNews · Dec 26"
+  },
+  {
+   "story": "Marotta: Inter cannot concede so many goals; Acerbi, de Vrij, Darmian left in summer",
+   "register": "CONFIRMED",
+   "source": "Sky Sport Italia · Dec 25"
+  },
+  {
+   "story": "Spence has not yet repaid ~€35M fee; Chivu still backs him",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 25"
+  }
+ ],
+ "youtube_title": "Marotta says Inter want Calhanoglu. Should they give him a deal to 2029?",
+ "pinned_question": "Should Calhanoglu sign to 2029 — yes or no?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "thumbnail_note": "number figure (3 defenders left in the summer) from Marotta's confirmed defense remarks — the lead story's only figure (2029) is four characters",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51943784515",
+  "built_at_utc": "2026-12-26T11:55:16+00:00",
+  "seconds": 36.89,
+  "beats": 6,
+  "files": {
+   "assets/video/ed116.mp4": {
+    "bytes": 1492100,
+    "md5": "dd1440048c98070df483865796a76ee8",
+    "sha256": "f2a9c78d0fa013a8b562c061f333f42261cd3e0757a0a6321c80a42e277eb8b2"
+   },
+   "assets/video/ed116-thumb.png": {
+    "bytes": 61539,
+    "md5": "ffb176de817f8d5e9d5510074e5847a3",
+    "sha256": "346c03af2c09524d608a46fa59d05774ce7ad19f3eb6bcc8a16fd3e957133ed4"
+   },
+   "assets/video/ed116-thumb-9x16.png": {
+    "bytes": 85786,
+    "md5": "d92e23faee99e33fd2f3cf15aa87426b",
+    "sha256": "05785c025e36ae5c20931bf2ee3cee6412208c78244321ac4c1a68599a547ca7"
+   },
+   "data/tiktok-ed116.json": {
+    "bytes": 733,
+    "md5": "8446ee5a5138a3983e4de783b24894a2",
+    "sha256": "99e10c3a77f28041665b34d6a2eb1365b4b17d4d9150796900d93fdd51a34771"
+   },
+   "data/youtube-ed116.json": {
+    "bytes": 1803,
+    "md5": "8feff103885872d912ab1c726b6b4a1b",
+    "sha256": "4516dea6828b97dc7034aa144e3d907ff93223d4b6ed1ea8c7ab08fdd761b0f1"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 123937,
+    "md5": "708b7130dda9964ed94ac3da3aab415d",
+    "sha256": "4b7814ee5fba23249191e1665518e3788cacd4a5b195578363c0cf17c83ebbc5"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 85786,
+    "md5": "d92e23faee99e33fd2f3cf15aa87426b",
+    "sha256": "05785c025e36ae5c20931bf2ee3cee6412208c78244321ac4c1a68599a547ca7"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 61539,
+    "md5": "ffb176de817f8d5e9d5510074e5847a3",
+    "sha256": "346c03af2c09524d608a46fa59d05774ce7ad19f3eb6bcc8a16fd3e957133ed4"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 35.89
+  },
+  "passed": true
+ }
+}
