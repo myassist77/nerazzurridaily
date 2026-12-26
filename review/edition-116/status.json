@@ -1,0 +1,158 @@
+{
+ "n": 116,
+ "built_at_utc": "2026-12-26T10:39:54+00:00",
+ "run_id": "51935887668",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/51935887668",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-116/index.html": "37186bd62708bb3ab5089ed398b0f846",
+  "assets/mast/edition-116.png": "c7bbd822ba0f5cb36f6029d76ffd9c56",
+  "data/edition-116.json": "cddb689868e7b2eababaf04f14ece397",
+  "index.html": "fead7050986222391107fdc2db15c53a",
+  "subscribe/index.html": "eb80792717bd7824f2cc58340c5979ae",
+  "fixtures/index.html": "818a417acb9edf6aa1a530178647ec79",
+  "feed.xml": "857520b6adcd35737780787a68c23fca",
+  "sitemap.xml": "2e6c3b5a10cc746e0042fc70e0b652a1"
+ },
+ "title": "Marotta: Inter want to keep Calhanoglu",
+ "date": "2026-12-26",
+ "masthead": {
+  "bytes": 6650,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 116,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 455,
+   "read_seconds": 115,
+   "avg_sentence_words": 17.0,
+   "flesch_reading_ease": 57.0,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 26"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calciomercato/2026/12/25/marotta-intere-calhanoglu-calciomercato-intervista",
+    "https://sport.sky.it/calciomercato/video/2026/12/25/marotta-calhanoglu-rinnovo-intervista-1149675",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/in-primo-piano/calhanoglu-infortuni-dettagli-rinnovo-2029-1026309",
+    "https://www.fcinternews.it/in-primo-piano/marotta-difesa-cambiamento-importante-possiamo-correggere-1026315",
+    "https://www.fcinternews.it/news/i-gds-i-spence-35-motivi-convince-chivu-insiste-1026310",
+    "https://www.inter.it/it/notizie/inter-calendario-biglietti-gennaio-2027-serie-a-champions-league",
+    "https://www.inter.it/it/notizie/lautaro-martinez-inter-napoli-2018-internazionale-morning-club-podcast",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=116",
+    "https://www.nerazzurridaily.com/go/email/?ed=116&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=116",
+    "https://www.nerazzurridaily.com/go/vote/?ed=116&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=116&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-116/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "c77f5bbd0fb6a0ae9571998de674d144",
+  "chars": 25172,
+  "bytes": 25333
+ }
+}
