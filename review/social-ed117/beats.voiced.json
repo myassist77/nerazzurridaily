@@ -1,0 +1,142 @@
+{
+ "n": 117,
+ "date": "2026-12-27",
+ "slug": "one-of-ten",
+ "sunday_scorecard": true,
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · SKY ITALIA · DEC 25",
+   "big": "1",
+   "lines_a": [
+    "OF 10 INTER",
+    "REPORTS CONFIRMED"
+   ],
+   "lines_b": [
+    "NINE ARE",
+    "STILL OPEN"
+   ],
+   "pill": "REPORTED · DONNARUMMA NEXT SUMMER?",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 5.06,
+   "eyebrow": "EDITION NO. 117 · DECEMBER 27",
+   "lines": [
+    "INTER PAPERS:",
+    "TEN CLAIMS.",
+    "ONE CONFIRMED."
+   ],
+   "vo": "Ten [Inter] reports this week. The club confirmed one. Here's the score."
+  },
+  {
+   "id": "calhanoglu",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 5.93,
+   "kicker": "CONFIRMED · SKY SPORT ITALIA · DEC 25",
+   "lines": [
+    "INTER WANT",
+    "TO KEEP",
+    "CALHANOGLU"
+   ],
+   "sub": [
+    "SKY REPORTED IT DEC 24 · MAROTTA SAID IT",
+    "THE NEW CONTRACT ITSELF · STILL OPEN"
+   ],
+   "vo": "Sky Sport [Italia] said [Inter] want to keep [Calhanoglu]. [Marotta] confirmed it on camera."
+  },
+  {
+   "id": "dimarco",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.74,
+   "kicker": "REPORTED · SKY SPORT ITALIA · DEC 23",
+   "lines": [
+    "DIMARCO'S",
+    "SCANS WAIT",
+    "TILL DEC 28"
+   ],
+   "sub": [
+    "THIGH PROBLEM IN THE SUPER CUP FINAL",
+    "NO CLUB UPDATE · STILL OPEN"
+   ],
+   "vo": "Sky Sport [Italia] says [Dimarco]'s thigh scans wait until December twenty-eighth. Still open."
+  },
+  {
+   "id": "donnarumma",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.15,
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT · DEC 27",
+   "lines": [
+    "DONNARUMMA",
+    "TO INTER",
+    "NEXT SUMMER?"
+   ],
+   "sub": [
+    "ABOUT €10M A YEAR AFTER TAX, PLUS BONUSES",
+    "STILL OPEN"
+   ],
+   "vo": "[La Gazzetta dello Sport] says [Inter] are weighing [Gianluigi Donnarumma] for the summer. Open."
+  },
+  {
+   "id": "tally",
+   "kind": "stat",
+   "register": "NEUTRAL",
+   "duration": 4.97,
+   "kicker": "THE WEEK IN REPORTS",
+   "number": 1,
+   "suffix": "/10",
+   "lines": [
+    "INTER REPORTS",
+    "CONFIRMED"
+   ],
+   "sub": [
+    "NINE STILL OPEN · NONE DENIED",
+    "EDITIONS NO. 111 TO NO. 117"
+   ],
+   "vo": "Ten [Inter] reports. One confirmed, nine still open, none denied."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.38,
+   "kicker": "NEXT UP",
+   "lines": [
+    "SASSUOLO",
+    "SERIE A"
+   ],
+   "sub_top": "SUN, JAN 3 · HOME",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 5.61,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Would you sign [Donnarumma]? Tell me in the comments, at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 38.84
+ }
+}

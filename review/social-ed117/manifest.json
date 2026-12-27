@@ -1,0 +1,129 @@
+{
+ "edition": 117,
+ "date": "2026-12-27",
+ "slug": "one-of-ten",
+ "format": "sunday_scorecard",
+ "hook": "Ten Inter reports. One confirmed.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-117/",
+ "edition_json_sha256": "452eb3e7ec12e8fef65919b72717c24236b11c9a0383792185aac9e5687240a1",
+ "brevo": {
+  "campaign_id": 106,
+  "status": "sent",
+  "sent": "2026-12-27T05:54:45-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-27-ed117-one-of-ten-voiced.mp4",
+  "seconds": 39.84,
+  "beats": 7,
+  "bytes": 1747110,
+  "md5": "2f5037ad848b933101c0f386e2e53edb",
+  "sha256": "624d211ea593eb783ddc7e0fc1b7c17d0b58919d436fd6327d55280f3aa7f6ee",
+  "audio": {
+   "desc": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 39.84
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 38.84
+  }
+ },
+ "stories": [
+  {
+   "register": "CONFIRMED",
+   "story": "Inter want to keep Calhanoglu",
+   "source": "Sky Sport Italia (Marotta)",
+   "date": "2026-12-25"
+  },
+  {
+   "register": "REPORTED",
+   "story": "Dimarco's scans wait until Dec 28",
+   "source": "Sky Sport Italia via FCInterNews",
+   "date": "2026-12-23",
+   "status": "STILL OPEN"
+  },
+  {
+   "register": "REPORTED",
+   "story": "Inter weigh a summer move for Donnarumma",
+   "source": "Gazzetta dello Sport via Calciomercato",
+   "date": "2026-12-27",
+   "status": "STILL OPEN"
+  },
+  {
+   "register": "NEUTRAL",
+   "story": "Tally: 1 of 10 reports confirmed, 9 open, none denied",
+   "source": "editions No. 111–117"
+  }
+ ],
+ "youtube_title": "Ten Inter reports, one confirmed. Would you sign Donnarumma?",
+ "pinned_question": "Would you sign Donnarumma next summer?",
+ "next_fixture": "Sassuolo (home), Serie A, Sun, Jan 3, 6:30 AM ET / 12:30 CET, Paramount+",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "thumbnail_style": "number",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52104794171",
+  "built_at_utc": "2026-12-27T11:58:33+00:00",
+  "seconds": 39.84,
+  "beats": 7,
+  "files": {
+   "assets/video/ed117.mp4": {
+    "bytes": 1607404,
+    "md5": "54f2b0c501c38db93f63badd02e8737a",
+    "sha256": "242f23a80be2a9aaad1538e421cf0855553bfcbd8ecdfecb4a4aebe5303a12d8"
+   },
+   "assets/video/ed117-thumb.png": {
+    "bytes": 48232,
+    "md5": "4a26af2550bf1d81f0bfd72e5157774c",
+    "sha256": "9a7bcd6d2783231bf0f5babbda21eb8759a1cd414a820b300cb85eecc979559c"
+   },
+   "assets/video/ed117-thumb-9x16.png": {
+    "bytes": 67928,
+    "md5": "4f069058ddb32bfb88795e30fc059afe",
+    "sha256": "a18a05f5679807ead967379d72d13959ae2bec524d52155eb8aa6bcd9588b69b"
+   },
+   "data/tiktok-ed117.json": {
+    "bytes": 817,
+    "md5": "f56a0569b6e953f0c263e464cc5091bf",
+    "sha256": "5061a5b7b6f69bbf848a10e4f85c638c27f9b198e727aa92178a09b30572d887"
+   },
+   "data/youtube-ed117.json": {
+    "bytes": 1768,
+    "md5": "a5d965f10d699fa3c8db701e8572cbdc",
+    "sha256": "0d7b0dbf619fcb7be474cd9252cde53ef71a4b5c2303890f5d2e196f4e6b1634"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 152228,
+    "md5": "63a5ae9efdab1a8240bc6912ef5dd76a",
+    "sha256": "1cf6d7127c631ea00fe174688f0720b4d15be8edd07da22047124667f5efcbef"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 67928,
+    "md5": "4f069058ddb32bfb88795e30fc059afe",
+    "sha256": "a18a05f5679807ead967379d72d13959ae2bec524d52155eb8aa6bcd9588b69b"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 48232,
+    "md5": "4a26af2550bf1d81f0bfd72e5157774c",
+    "sha256": "9a7bcd6d2783231bf0f5babbda21eb8759a1cd414a820b300cb85eecc979559c"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 38.84
+  },
+  "passed": true
+ }
+}
