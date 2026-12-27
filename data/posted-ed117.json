@@ -6,11 +6,11 @@
   "youtube": {
     "post_id": "cmy5tydrt0o92oy07ijkma2qv",
     "posted_at_utc": "2026-12-27T12:34:01Z",
-    "state": "SUBMITTED",
-    "video_id": null,
-    "url": null,
-    "privacy": null,
+    "state": "PUBLISHED",
+    "video_id": "Pdhiy5iY6Yk",
+    "url": "https://www.youtube.com/shorts/Pdhiy5iY6Yk",
+    "privacy": "public",
     "comment": null
   },
-  "updated_at_utc": "2026-12-27T12:34:19Z"
+  "updated_at_utc": "2026-12-27T12:37:59Z"
 }
