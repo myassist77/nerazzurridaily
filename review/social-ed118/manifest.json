@@ -1,0 +1,125 @@
+{
+ "edition": 118,
+ "date": "2026-12-28",
+ "slug": "buy-a-defender",
+ "hook": "Inter's window opens today. Buy a defender.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-118/",
+ "edition_json_sha256": "15455c792be6beb926aa091e5e4e4f0a20ca27926f4af6e310b1fd40fedf27dc",
+ "brevo": {
+  "campaign_id": 107,
+  "status": "sent",
+  "sent": "2026-12-28T05:59:28-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-28-ed118-buy-a-defender-voiced.mp4",
+  "seconds": 34.23,
+  "beats": 6,
+  "bytes": 1602787,
+  "md5": "313b35995d9ad29b0b480a9d65c0ba17",
+  "sha256": "4d237422ac2b36b8167088fd3f7fcc5f644f45413c3d1fc03e7ade37f7a8e154",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "34.190000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.19
+  }
+ },
+ "stories": [
+  {
+   "story": "Inter want a central defender; Simakan and Le Normand named; Al Nassr reluctant",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport via FCInterNews · Dec 28"
+  },
+  {
+   "story": "A player must leave too; Stones and Luis Henrique first in line; Stanković loan",
+   "register": "REPORTED",
+   "source": "Corriere dello Sport via FCInterNews · Dec 28"
+  },
+  {
+   "story": "Dimarco MRI today; in doubt for Sassuolo and Lazio",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 28"
+  },
+  {
+   "story": "Players visit Milan children's wards",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 27"
+  }
+ ],
+ "youtube_title": "Corriere says Inter want a defender. Simakan or Le Normand?",
+ "pinned_question": "Simakan or Le Normand — who should Inter sign?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "thumbnail_note": "2 defenders named by Corriere dello Sport (Simakan, Le Normand)",
+ "drafts": {
+  "facebook": true,
+  "reddit": true
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52289193603",
+  "built_at_utc": "2026-12-28T11:54:37+00:00",
+  "seconds": 34.23,
+  "beats": 6,
+  "files": {
+   "assets/video/ed118.mp4": {
+    "bytes": 1437824,
+    "md5": "168abdd81b7411f85dd4e3a519884d4e",
+    "sha256": "35495217f9e0b4a6137583aeae442f02eb1a2efd9a8a391b157e48caf0f5d83c"
+   },
+   "assets/video/ed118-thumb.png": {
+    "bytes": 63560,
+    "md5": "0e2931c2a25bdd0d379fd9e646ff9d79",
+    "sha256": "bb3ebff8b04173e1070375a90d947f222e1a6a172a9a8cd63d67ea5db50ba942"
+   },
+   "assets/video/ed118-thumb-9x16.png": {
+    "bytes": 81665,
+    "md5": "c2b11bcfa6bad0216710eb5e4c996af8",
+    "sha256": "ce2a222e27a6a387e3001eb67138db05f90d3a3d07b38f5b05d09a8a86e66e9e"
+   },
+   "data/tiktok-ed118.json": {
+    "bytes": 778,
+    "md5": "07f16d33865a0cdfd0fdaa88e7725bd2",
+    "sha256": "8cf6614f5dbb22368e2add978484d779e38e760f09d50cd6c850cf388bbb82ae"
+   },
+   "data/youtube-ed118.json": {
+    "bytes": 1821,
+    "md5": "0e64243027c80abe6c57d3e82945f8e8",
+    "sha256": "33cee79a1984ee1ac198fc620f86488f6f2d8b1d349dbf6532b6abbb4628ca11"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 125418,
+    "md5": "03e5f435c25e9adc8a13950b75e33e97",
+    "sha256": "8bc02c2be0ecd1c93b16af366f95ab0b6a8b6e9acb2f8116a9e63251e417911a"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 81665,
+    "md5": "c2b11bcfa6bad0216710eb5e4c996af8",
+    "sha256": "ce2a222e27a6a387e3001eb67138db05f90d3a3d07b38f5b05d09a8a86e66e9e"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 63560,
+    "md5": "0e2931c2a25bdd0d379fd9e646ff9d79",
+    "sha256": "bb3ebff8b04173e1070375a90d947f222e1a6a172a9a8cd63d67ea5db50ba942"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 33.19
+  },
+  "passed": true
+ }
+}
