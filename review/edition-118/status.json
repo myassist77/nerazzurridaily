@@ -1,8 +1,8 @@
 {
  "n": 118,
- "built_at_utc": "2026-12-28T10:41:31+00:00",
- "run_id": "52277887592",
- "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52277887592",
+ "built_at_utc": "2026-12-28T10:45:15+00:00",
+ "run_id": "52278470421",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52278470421",
  "passed": true,
  "steps": {
   "mast": "success",
@@ -10,14 +10,14 @@
   "checks": "success"
  },
  "files_md5": {
-  "p/edition-118/index.html": "dd55ddb8cc7236e6f11acfaa03ca30b5",
+  "p/edition-118/index.html": "2f12e1c9d44c4fefbbf8960a7a79e92f",
   "assets/mast/edition-118.png": "150860a67566ada3135ee8b8b7ceaeb2",
-  "data/edition-118.json": "fa2f138e6a0522bc7845fa4b0483a92f",
+  "data/edition-118.json": "587ac741831d6c7bd879c1dab6d2aa8f",
   "index.html": "234c912a397f98cf85ead8826eb179d4",
   "subscribe/index.html": "b77457ed08064baab776ec7544dcfc9a",
-  "fixtures/index.html": "a09464b825fadf233d657fd3284b2b4f",
+  "fixtures/index.html": "9d298cddc2d214b783813b440428197a",
   "feed.xml": "ea3456a06da136874220fa42f12ac962",
-  "sitemap.xml": "f0410a538c1f197b55dfcbe8b9c9152a"
+  "sitemap.xml": "935981cee64641a24cf2f164321d0ad2"
  },
  "title": "Inter back at work as Dimarco has a scan",
  "date": "2026-12-28",
@@ -152,8 +152,8 @@
   }
  },
  "email": {
-  "md5": "e405614fedb41f6af2f71d0bd3c87e51",
-  "chars": 23387,
-  "bytes": 23511
+  "md5": "9d8f6bbdc8dd75b970194ce79b0183c0",
+  "chars": 23417,
+  "bytes": 23541
  }
 }
