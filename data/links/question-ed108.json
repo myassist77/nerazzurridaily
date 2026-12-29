@@ -11,10 +11,10 @@
    "posted_at_utc": "2026-12-18T17:11:58Z"
   },
   "facebook": {
-   "state": "UNKNOWN",
+   "state": "PUBLISHED",
    "route": "postiz",
    "post_id": "cmxt8w5hv083lp507b2pq1ya8",
-   "error": "Postiz still showed state QUEUE on both reads, last at 2026-12-18T17:16Z"
+   "rechecked_at_utc": "2026-12-29T14:00:00Z"
   }
  }
 }

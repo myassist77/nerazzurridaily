@@ -4,11 +4,11 @@
  "question": "Simakan or Le Normand — who should Inter sign in January?",
  "channels": {
   "facebook": {
-   "state": "UNKNOWN",
+   "state": "PUBLISHED",
    "route": "postiz",
    "post_id": "cmy1tjcxu0wnxpc08whm1dvec",
    "posted_at_utc": "2026-12-24T17:11:00Z",
-   "error": "Postiz still shows state QUEUE at 17:16 UTC (read twice, 4 min apart)"
+   "rechecked_at_utc": "2026-12-29T14:00:00Z"
   },
   "bluesky": {
    "state": "PUBLISHED",
