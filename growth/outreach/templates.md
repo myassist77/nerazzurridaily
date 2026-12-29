@@ -67,3 +67,6 @@ If it is not for you, no reply needed and we will not write again.
 Forza Inter,
 Nerazzurri Daily Support Team
 nerazzurridaily.com
+
+## E. One line a reply may add (owner's decision, Dec 29, 2026)
+When an English-language Inter fan channel or podcast has written back to us (a yes, or a question), the answer may end with ONE extra sentence, once per partner: "If you know other English-language Inter channels or podcasts who might like the same swap, we would be glad if you passed this note on." Never name a channel that has not written to us, never ask for an address, and never send this as a message of its own. Why: the owner chose on Dec 29, 2026 to reach the fan channels that print no contact address through an introduction, in place of a signed-in browser session.
