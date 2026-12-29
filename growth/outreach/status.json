@@ -1,13 +1,13 @@
 {
  "mode": "all",
  "waiting_for_password": false,
- "last_run_utc": "2026-12-29T18:17:03Z",
+ "last_run_utc": "2026-12-29T21:24:52Z",
  "error": null,
  "selftest_ok": true,
  "selftest_utc": "2026-11-14T23:10:06Z",
  "sent_total": 9,
  "inbound_total": 4,
- "new_inbound_this_run": 1,
- "sent_this_run": 1,
+ "new_inbound_this_run": 0,
+ "sent_this_run": 0,
  "skipped_this_run": {}
 }
