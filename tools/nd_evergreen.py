@@ -502,11 +502,11 @@ def render_watch(R, count, first_iso):
 def match_path(r):
     """'match/atalanta-vs-inter-2026-11-22'. Home side first, as people type it."""
     opp = re.sub(r'[^a-z0-9]+', '-', _clean(r['name']).lower()).strip('-')
-    pair = f'inter-vs-{opp}' if r.get('venue') == 'HOME' else f'{opp}-vs-inter'
+    pair = f'{opp}-vs-inter' if r.get('venue') == 'AWAY' else f'inter-vs-{opp}'   # no venue listed (a final on neutral ground): Inter first
     return f"match/{pair}-{r['date'].isoformat()}"
 
 def _matchable(r):
-    return bool(r.get('date') and r.get('name') and not r.get('women') and r.get('venue') in ('HOME', 'AWAY'))
+    return bool(r.get('date') and r.get('name') and not r.get('women') and r.get('venue') in ('HOME', 'AWAY', None))   # None = no venue listed (Dec 29, 2026: the Super Cup page had dropped out)
 
 def match_rows(eds):
     """Upcoming men's matches from the latest edition (the listing that stands today) plus every earlier dated match
@@ -571,7 +571,7 @@ def _form_block(R, r, res, played, latest, rows):
 
 def render_match(R, r, eds, res, inj, count, nxt=None, rows=None):
     latest = eds[-1]; today = datetime.date.fromisoformat(latest['date']); played = r['date'] < today
-    home, away = ('Inter', r['name']) if r['venue'] == 'HOME' else (r['name'], 'Inter')
+    home, away = (r['name'], 'Inter') if r['venue'] == 'AWAY' else ('Inter', r['name'])
     pair = f'{home} vs {away}'; comp = comp_name(r['comp']) if r['comp'] else ''; day = _day(r['date'])
     path = match_path(r); et = _clean(r['et_text']); cet = _clean(r['cet'])
     tv = ', '.join(r['tv'])
@@ -579,7 +579,7 @@ def render_match(R, r, eds, res, inj, count, nxt=None, rows=None):
     when = (f'{day}' + (f' in {_the(comp)}' if comp else '') + (f', kickoff {et}' if et else '') + (f' ({cet} in Milan)' if cet else ''))
     tv_s = (f'US listing: {tv}.' if tv else ('No US listing was printed for it.' if played else 'No US listing has been published yet.'))
     desc = f'{pair}, {when}. {tv_s} Kickoff times for every US time zone, from Nerazzurri Daily.'
-    where = 'at San Siro' if (r['venue'] == 'HOME' and r['comp'] in ('SERIE A', 'CHAMPIONS LEAGUE', 'COPPA ITALIA')) else ('at home' if r['venue'] == 'HOME' else f'away at {r["name"]}')
+    where = 'at San Siro' if (r['venue'] == 'HOME' and r['comp'] in ('SERIE A', 'CHAMPIONS LEAGUE', 'COPPA ITALIA')) else ('at home' if r['venue'] == 'HOME' else (f'away at {r["name"]}' if r['venue'] == 'AWAY' else f'against {r["name"]}'))
     lede = (f'Inter {"played" if played else "play"} {where} on {when}. {tv_s} '
             f'Taken from <a href="/p/edition-{r["n"]}/">edition No. {r["n"]}</a>, the last morning this match was listed.')
     first = _sec(R, 'Kickoff', 'EASTERN TIME FIRST, MILAN SECOND') + f'<div class="in"><table class="sb"><tbody>{_row(R, r)}</tbody></table></div>'
@@ -607,7 +607,7 @@ def render_match(R, r, eds, res, inj, count, nxt=None, rows=None):
                  + '<br>'.join(('REPORTED' if it['rep'] else 'CONFIRMED') + f' · {re.sub(r"<[^>]+>", "", it["h3"])} · <a href="/p/edition-{it["n"]}/">{R.esc(R.shortdate(it["date"]))}</a>' for it in inj[:3])
                  + ' · <a href="/injuries/">The full injury log →</a></p>')
     if nxt:
-        nh, na = ('Inter', nxt['name']) if nxt['venue'] == 'HOME' else (nxt['name'], 'Inter')
+        nh, na = (nxt['name'], 'Inter') if nxt['venue'] == 'AWAY' else ('Inter', nxt['name'])
         rest += _sec(R, 'After this') + f'<p class="ev-p"><a href="/{match_path(nxt)}/">{R.esc(nh)} vs {R.esc(na)}, {_day(nxt["date"])} →</a></p>'
     rest += (_sec(R, 'Quick answers') + '<div class="ev-faq">' + ''.join(f'<h3>{R.esc(q)}</h3><p class="ev-p">{R.esc(a)}</p>' for q, a in faq) + '</div>'
              + '<p class="fx-note">Where this comes from: the kickoff and the US listing are the ones printed in Nerazzurri Daily, which takes them from the club and the league. '
@@ -625,7 +625,7 @@ def match_links(R, rows):
     """A line of links to the match pages of the given rows (for /fixtures/ and the US TV guide)."""
     rows = [r for r in rows if _matchable(r)]
     if not rows: return ''
-    def nm(r): return f'Inter vs {r["name"]}' if r['venue'] == 'HOME' else f'{r["name"]} vs Inter'
+    def nm(r): return f'{r["name"]} vs Inter' if r['venue'] == 'AWAY' else f'Inter vs {r["name"]}'
     return ('<p class="fx-note">Match pages, with the kickoff in every US time zone: '
             + ' &middot; '.join(f'<a href="/{match_path(r)}/">{R.esc(nm(r))}</a>' for r in rows) + '</p>')
 

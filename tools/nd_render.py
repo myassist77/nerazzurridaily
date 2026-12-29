@@ -218,11 +218,6 @@ DOORS = {'yt': '/subscribe/', 'tt': '/', 'wa': '/', 'copy': '/', 'x': '/', 'forw
          'bsky': '/', 'th': '/',   # Bluesky and Threads (Nov 14, 2026)
          'vote': '/thanks/'}       # the one-tap reader question in each email (Nov 14, 2026): /go/vote/?ed=N&v=yes|no
 
-# Owner's choice, Dec 9, 2026: for two weeks (Dec 10-23, until midnight ET Dec 24) every social door lands on
-# /subscribe/ whatever its to= says, so signups by source show which channel converts. Ends by itself; delete after.
-SUBSCRIBE_TEST_DOORS = ('yt', 'tt', 'fb', 'bsky', 'th')
-SUBSCRIBE_TEST_JS = '/*subscribe-test Dec 10-23 2026*/if(Date.now()<Date.UTC(2026,11,24,5))to="/subscribe/";'
-
 def door_url(channel, n=None, to=None, variant=None):
     q = []
     if n: q.append(f'ed={n}')
@@ -234,7 +229,7 @@ def render_door(channel):
     default = DOORS[channel]
     desc = 'Inter Milan in English, every morning, in 90 seconds \u2014 what the club has confirmed, kept apart from what the papers are only reporting. Free.'
     pre = ('<script>(function(){var q=new URLSearchParams(location.search),to=q.get("to")||%s,ed=(q.get("ed")||"").replace(/\\D/g,""),v=(q.get("v")||"").replace(/[^a-z0-9-]/gi,"");'
-           'if(!/^\\/(?!\\/)[A-Za-z0-9_\\-./?=&%%]*$/.test(to))to=%s;' + (SUBSCRIBE_TEST_JS if channel in SUBSCRIBE_TEST_DOORS else '') + 'window.__to=to;'
+           'if(!/^\\/(?!\\/)[A-Za-z0-9_\\-./?=&%%]*$/.test(to))to=%s;window.__to=to;'
            'try{history.replaceState(null,"",location.pathname+(ed?"ed"+ed+"/":"")+(v?v+"/":""));}catch(e){}})();</script>\n') % (json.dumps(default), json.dumps(default))
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>Nerazzurri Daily</title><meta name="robots" content="noindex,nofollow">'
@@ -545,7 +540,7 @@ def render_page(d):
     body = (f'<body><div class="sheet">\n<div class="top"><a class="wm" href="/">NERAZZURRI <b>DAILY</b></a><span class="util"><span class="ux">Edition No. {n} · {shortdate(d["date"])} · </span><a href="#subscribe">Subscribe</a></span></div>' + nav() +
             f'<h1 class="sr">{esc(title)}</h1><img class="mast" src="/assets/mast/edition-{n:02d}.png" alt="{esc(alt)}">'
             + page_blocks(d) +
-            '<div class="foot">Fan-made. Not affiliated with FC Internazionale Milano.<br>\n<a href="#subscribe">Subscribe</a> &middot; <a href="/">All editions</a> &middot; <a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; <a href="/how-to-watch-inter-milan-in-the-usa/">Watch in the US</a> &middot; ' + SOCIAL_FOOT + '</div>\n</div>\n'
+            '<div class="foot">Fan-made. Not affiliated with FC Internazionale Milano.<br>\n<a href="#subscribe">Subscribe</a> &middot; <a href="/">All editions</a> &middot; <a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; <a href="/how-to-watch-inter-milan-in-the-usa/">Watch in the US</a> &middot; <a href="/inter-milan-champions-league/">Champions League</a> &middot; <a href="/inter-milan-transfer-news/">Transfer news</a> &middot; <a href="/inter-women/">Inter Women</a> &middot; ' + SOCIAL_FOOT + '</div>\n</div>\n'
             + STICK + HOME_FORM_JS + PN_JS + SHARE_JS + '\n</body></html>\n')
     return require_signup_form(head + body, f'p/edition-{n}/index.html')
 
@@ -751,7 +746,7 @@ def render_fixtures(count, first_iso):
             f'<p class="fx-note">Dates are the league\u2019s weekend windows ({esc(season["source"])}); the exact day and the Eastern kickoff appear above once Serie A sets them. '
             f'The pink dot marks the derby, Juventus and Napoli. HOME is San Siro.</p>'
             + cta_band().replace('class="ctaband"', 'class="ctaband end"') +
-            '<div class="foot">Fan-made. Not affiliated with FC Internazionale Milano.<br>\n<a href="#subscribe">Subscribe</a> &middot; <a href="/">All editions</a> &middot; <a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; <a href="/how-to-watch-inter-milan-in-the-usa/">Watch in the US</a> &middot; ' + SOCIAL_FOOT + '</div>\n'
+            '<div class="foot">Fan-made. Not affiliated with FC Internazionale Milano.<br>\n<a href="#subscribe">Subscribe</a> &middot; <a href="/">All editions</a> &middot; <a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; <a href="/how-to-watch-inter-milan-in-the-usa/">Watch in the US</a> &middot; <a href="/inter-milan-champions-league/">Champions League</a> &middot; <a href="/inter-milan-transfer-news/">Transfer news</a> &middot; <a href="/inter-women/">Inter Women</a> &middot; ' + SOCIAL_FOOT + '</div>\n'
             '</div>\n' + STICK + HOME_FORM_JS + '\n</body></html>\n')
     return require_signup_form(require_beacon(page, 'fixtures/index.html'), 'fixtures/index.html')
 
@@ -797,7 +792,7 @@ def build_index():
             f'<div class="who"><div class="mk">ND</div><div><b>{esc(WHO_HEAD)}</b><p>{esc(WHO)}</p></div></div>\n'
             f'<div class="idx compact"><h2>Every edition</h2><p class="sub">Every morning since No. 1 \u2014 sorted into what is confirmed and what is only reported.</p><ul>{lis}</ul></div>'
             + cta_band().replace('class="ctaband"', 'class="ctaband end"') +
-            '<div class="foot">Fan-made. Not affiliated with FC Internazionale Milano.<br>\n<a href="#subscribe">Subscribe</a> &middot; <a href="./">All editions</a> &middot; <a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; <a href="/how-to-watch-inter-milan-in-the-usa/">Watch in the US</a> &middot; ' + SOCIAL_FOOT + '</div>\n</div>\n' + HOME_FORM_JS + '\n</body></html>\n')
+            '<div class="foot">Fan-made. Not affiliated with FC Internazionale Milano.<br>\n<a href="#subscribe">Subscribe</a> &middot; <a href="./">All editions</a> &middot; <a href="/fixtures/">Fixtures</a> &middot; <a href="/results/">Results</a> &middot; <a href="/injuries/">Injuries</a> &middot; <a href="/how-to-watch-inter-milan-in-the-usa/">Watch in the US</a> &middot; <a href="/inter-milan-champions-league/">Champions League</a> &middot; <a href="/inter-milan-transfer-news/">Transfer news</a> &middot; <a href="/inter-women/">Inter Women</a> &middot; ' + SOCIAL_FOOT + '</div>\n</div>\n' + HOME_FORM_JS + '\n</body></html>\n')
     require_beacon(page, 'index.html')  # checked BEFORE open(): open('w') truncates the live file
     require_signup_form(page, 'index.html')
     open('index.html', 'w', encoding='utf-8').write(page)
