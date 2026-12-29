@@ -1,0 +1,158 @@
+{
+ "n": 119,
+ "built_at_utc": "2026-12-29T10:41:28+00:00",
+ "run_id": "52503095390",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52503095390",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-119/index.html": "bec76db579d033bfeb837bd0a81170b4",
+  "assets/mast/edition-119.png": "e010bff792aaa9bae7b764ab803015b2",
+  "data/edition-119.json": "e18b5f9510e6b48052567adbded799a8",
+  "index.html": "e70fade3ca7ec0ebf66348d13c6ab6b7",
+  "subscribe/index.html": "4ea6c1eca7e2fca9f43d578bd2db8835",
+  "fixtures/index.html": "b6c71b6e87f2c0478835c6f7b0855782",
+  "feed.xml": "91a73ef3d0266bde86cdd1a8d6a601ed",
+  "sitemap.xml": "e85623e97ec9678abb165fca5b1d7d57"
+ },
+ "title": "Dimarco strains a thigh; Gazzetta says Donnarumma is keen",
+ "date": "2026-12-29",
+ "masthead": {
+  "bytes": 5977,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 119,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 396,
+   "read_seconds": 100,
+   "avg_sentence_words": 16.4,
+   "flesch_reading_ease": 59.6,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 29"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/gds-cambiano-gerarchie-porta-provedel-titolare-inter-sassuolo-1026522",
+    "https://www.fcinternews.it/focus/i-gds-i-dimarco-punta-derby-italia-carlos-lazio-inter-spence-lh-sassuolo-1026523",
+    "https://www.fcinternews.it/in-primo-piano/i-gds-i-inter-donnarumma-si-fiducia-crescita-ostacolo-ingaggio-1026520",
+    "https://www.inter.it/en/news/federico-dimarco-injury-condition-december-2026",
+    "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/en/news/inter-schedule-tickets-january-2027-serie-a-champions-league",
+    "https://www.inter.it/it/notizie/inter-campus-brasile-camocim-dicembre-2026",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=119",
+    "https://www.nerazzurridaily.com/go/email/?ed=119&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=119",
+    "https://www.nerazzurridaily.com/go/vote/?ed=119&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=119&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-119/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "19088b34fd6a3b95ba584e57046a7673",
+  "chars": 23947,
+  "bytes": 24052
+ }
+}
