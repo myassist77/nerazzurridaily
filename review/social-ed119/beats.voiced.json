@@ -1,0 +1,119 @@
+{
+ "n": 119,
+ "date": "2026-12-29",
+ "slug": "spence-on-the-left",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT",
+   "big": "2",
+   "lines_a": [
+    "MATCHES OUT",
+    "FOR DIMARCO"
+   ],
+   "lines_b": [
+    "BACK FOR",
+    "JUVENTUS?"
+   ],
+   "pill": "REPORTED · DONNARUMMA KEEN",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.57,
+   "eyebrow": "EDITION NO. 119 · DECEMBER 29",
+   "lines": [
+    "INTER LOSE DIMARCO.",
+    "SPENCE MUST",
+    "OWN THE LEFT."
+   ],
+   "vo": "[Inter] lose [Dimarco] for now. Djed Spence has to own the left."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 5.16,
+   "kicker": "CONFIRMED · INTER.IT · DEC 28",
+   "lines": [
+    "DIMARCO HAS",
+    "A RIGHT",
+    "THIGH STRAIN"
+   ],
+   "sub": [
+    "ADDUCTOR STRAIN · TESTS AT HUMANITAS",
+    "NO RETURN DATE GIVEN"
+   ],
+   "vo": "[Inter] say [Dimarco] has a strained right thigh, and they give no return date."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 3.67,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "SPENCE HAS",
+    "EARNED THIS",
+    "CHANCE."
+   ],
+   "vo": "Spence has earned this chance. Give him the left side."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 7.02,
+   "kicker": "REPORTED · GAZZETTA DELLO SPORT · DEC 29",
+   "lines": [
+    "OUT FOR",
+    "SASSUOLO",
+    "AND LAZIO"
+   ],
+   "sub": [
+    "THE AIM: BACK FOR JUVENTUS, JAN 10",
+    "SPENCE OR LUIS HENRIQUE ON THE LEFT"
+   ],
+   "vo": "[La Gazzetta dello Sport] says he misses [Sassuolo] and [Lazio], aiming for [Juventus] on January tenth."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.52,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.7,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Who plays left wing-back, Spence or [Luis Henrique]? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 32.64
+ }
+}

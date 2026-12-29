@@ -1,0 +1,130 @@
+{
+ "edition": 119,
+ "date": "2026-12-29",
+ "slug": "spence-on-the-left",
+ "hook": "Inter lose Dimarco. Spence must own the left.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-119/",
+ "edition_json_sha256": "9024ac85dcb7e223e3cdc85b9fd6f53cafa0a0f2370ff8689afddba10a07aef4",
+ "brevo": {
+  "campaign_id": 108,
+  "status": "sent",
+  "sent": "2026-12-29T05:54:28-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-29-ed119-spence-on-the-left-voiced.mp4",
+  "seconds": 33.67,
+  "beats": 6,
+  "bytes": 1607028,
+  "md5": "a9c3e7d83ad31cacf6b0d7f344b6b034",
+  "sha256": "63597cf54bda71a999615df88fba914709f767668b3a71f79598c0f43ac8b425",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "33.640000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.64
+  }
+ },
+ "stories": [
+  {
+   "story": "Dimarco right thigh (adductor) strain; no return date",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 28"
+  },
+  {
+   "story": "Dimarco misses Sassuolo and Lazio, aims for Juventus; Spence or Luis Henrique on the left",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 29"
+  },
+  {
+   "story": "Provedel to start against Sassuolo",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 29"
+  },
+  {
+   "story": "Donnarumma open to a summer move to Inter",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 29"
+  },
+  {
+   "story": "Inter Campus ten years in Camocim, Brazil",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 28"
+  }
+ ],
+ "youtube_title": "No return date for Dimarco. Spence or Luis Henrique on Inter's left?",
+ "pinned_question": "Spence or Luis Henrique — who should start on Inter's left against Sassuolo?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "thumbnail_note": "2 matches Dimarco misses per Gazzetta (Sassuolo, Lazio)",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52514950491",
+  "built_at_utc": "2026-12-29T11:56:33+00:00",
+  "seconds": 33.67,
+  "beats": 6,
+  "files": {
+   "assets/video/ed119.mp4": {
+    "bytes": 1439794,
+    "md5": "4fa160d5a0e4bb5f528d9a5bd8c39f20",
+    "sha256": "9f7c32322a5eece689ea2a61d8a3a7a1814b58c0180a82f14848a53816fd2d04"
+   },
+   "assets/video/ed119-thumb.png": {
+    "bytes": 64158,
+    "md5": "98c1a322e395d5bb2fc8bf9e73019c81",
+    "sha256": "f99d64329881297cad33b4b458f3b6cbdaeda9d78bf7b0d22ee10033c2d4f9c7"
+   },
+   "assets/video/ed119-thumb-9x16.png": {
+    "bytes": 87831,
+    "md5": "81fe6d0f1f9f5db970d3abbce2fc0b92",
+    "sha256": "567a9929b0f60e2c87cfc036655444f6e01e3210b2332322f9e13d088dfe943a"
+   },
+   "data/tiktok-ed119.json": {
+    "bytes": 784,
+    "md5": "29826cbb277f22fd5dd1944598357e42",
+    "sha256": "05a4654e94dfe18d4a0720a93664e102db7773184e2a79e9b829d909e40588bc"
+   },
+   "data/youtube-ed119.json": {
+    "bytes": 1939,
+    "md5": "ef39d966cbf74d867f72fb1d55d2b6d0",
+    "sha256": "b843714a23be67fb4a00f1c44039aad43d2586b825f23cbca57ea7513b1445b8"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 130272,
+    "md5": "377556d37bbb5d6b9dddaa320bc4b9d6",
+    "sha256": "219bf6d981937914dd0edef402f64d1ecfe4a6d5adafdf79052ecaa52b311bcd"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 87831,
+    "md5": "81fe6d0f1f9f5db970d3abbce2fc0b92",
+    "sha256": "567a9929b0f60e2c87cfc036655444f6e01e3210b2332322f9e13d088dfe943a"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 64158,
+    "md5": "98c1a322e395d5bb2fc8bf9e73019c81",
+    "sha256": "f99d64329881297cad33b4b458f3b6cbdaeda9d78bf7b0d22ee10033c2d4f9c7"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.64
+  },
+  "passed": true
+ }
+}
