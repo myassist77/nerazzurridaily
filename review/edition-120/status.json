@@ -1,0 +1,158 @@
+{
+ "n": 120,
+ "built_at_utc": "2026-12-30T10:41:06+00:00",
+ "run_id": "52732768518",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52732768518",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-120/index.html": "d266c18f0cd1ff0ccf0a4ef6ebfac8be",
+  "assets/mast/edition-120.png": "d0874680a2cd64abea05e446aac1985f",
+  "data/edition-120.json": "c5c13ef33933f758c148f9cda015ea6f",
+  "index.html": "25f8742d09ac29d5b636c36c9b7663e4",
+  "subscribe/index.html": "21693dda0dbdfb5278c2a2b16c7b5c2b",
+  "fixtures/index.html": "4b778023ed1057e3ba93acc0264aaa37",
+  "feed.xml": "cc12d9b757b6da8be619eaebf91016f2",
+  "sitemap.xml": "7817e9a17c61b6cdb268f236c77b73ce"
+ },
+ "title": "Gazzetta says Calhanoglu is about to sign a new deal",
+ "date": "2026-12-30",
+ "masthead": {
+  "bytes": 6387,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 120,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 465,
+   "read_seconds": 117,
+   "avg_sentence_words": 17.3,
+   "flesch_reading_ease": 58.1,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 30"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/i-gds-i-normand-atletico-prestito-coppola-mina-1026598",
+    "https://www.fcinternews.it/in-primo-piano/i-gds-i-inter-calhanoglu-finalizzera-rinnovo-prossime-ore-dettagli-1026595",
+    "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/it/notizie/inter-calendario-biglietti-gennaio-2027-serie-a-champions-league",
+    "https://www.inter.it/it/notizie/inter-u23-catania-guida-biglietti-serie-c-2026-27",
+    "https://www.inter.it/it/notizie/inter-women-ritiro-malta-gennaio-2027",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@InterJectionsPodcast",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=120",
+    "https://www.nerazzurridaily.com/go/email/?ed=120&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=120",
+    "https://www.nerazzurridaily.com/go/vote/?ed=120&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=120&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-120/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "692bf78d5c9fc6290a85688ed94e4765",
+  "chars": 24438,
+  "bytes": 24565
+ }
+}
