@@ -726,5 +726,12 @@
   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n5vo2v5ao52y",
   "posted_at_utc": "2026-12-30T17:12:10Z",
   "attempts": 1
+ },
+ "ed120-debate": {
+  "state": "PUBLISHED",
+  "uri": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n5w46eq4n62a",
+  "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n5w46eq4n62a",
+  "posted_at_utc": "2026-12-30T21:24:40Z",
+  "attempts": 1
  }
 }
