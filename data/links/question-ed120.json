@@ -1,0 +1,21 @@
+{
+ "n": 120,
+ "date": "2026-12-30",
+ "question": "Calhanoglu's new two-year deal: yes or no?",
+ "channels": {
+  "bluesky": {
+   "state": "PUBLISHED",
+   "route": "repo",
+   "post_id": "at://did:plc:cqmhtmzyxdkm64ijvdddywbg/app.bsky.feed.post/3n5vo2v5ao52y",
+   "url": "https://bsky.app/profile/nerazzurridaily.com/post/3n5vo2v5ao52y",
+   "posted_at_utc": "2026-12-30T17:12:10Z"
+  },
+  "facebook": {
+   "state": "UNKNOWN",
+   "route": "postiz",
+   "post_id": "cmyae6pm50bcblm077a65oyym",
+   "posted_at_utc": "2026-12-30T17:12:00Z",
+   "error": "Postiz still shows the post in state QUEUE about 5 minutes after it was sent (two reads)"
+  }
+ }
+}
