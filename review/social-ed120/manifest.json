@@ -1,0 +1,125 @@
+{
+ "edition": 120,
+ "date": "2026-12-30",
+ "slug": "calhanoglu-new-deal",
+ "hook": "Calhanoglu on less pay? Inter win.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-120/",
+ "edition_json_sha256": "d4496a9a07bb50ff5d14ecf7b525b613a1fb7f8a42ff666585f0f875439896aa",
+ "brevo": {
+  "campaign_id": 109,
+  "status": "sent",
+  "sent": "2026-12-30T05:54:06-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-30-ed120-calhanoglu-new-deal-voiced.mp4",
+  "seconds": 33.87,
+  "beats": 6,
+  "bytes": 1627805,
+  "md5": "5b926ff5b71ad65f0fc416afa26dfc63",
+  "sha256": "5fccaf4abd52ab820da667b8895ff94d282bf4ce86e3ef594723deeed70253b3",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "33.820000"
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.82
+  }
+ },
+ "stories": [
+  {
+   "story": "Calhanoglu about to sign a two-year deal; lower fixed pay, more with bonuses, about 40% less without",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 30"
+  },
+  {
+   "story": "Atlético turn down Inter's loan offer for Le Normand, want €25 million; Coppola a target",
+   "register": "REPORTED",
+   "source": "Gazzetta dello Sport via FCInterNews · Dec 30"
+  },
+  {
+   "story": "Inter Women training camp in Malta, Jan 5–10",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 29"
+  },
+  {
+   "story": "Inter U23 restart vs Catania, Jan 3",
+   "register": "CONFIRMED",
+   "source": "Inter.it · Dec 29"
+  }
+ ],
+ "youtube_title": "Gazzetta says Calhanoglu takes less fixed pay. Good deal for Inter?",
+ "pinned_question": "Calhanoglu's new two-year deal: yes or no?",
+ "next_fixture": "Sassuolo (home) · Serie A matchday 17 · Sun, Jan 3 · 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "thumbnail_note": "2 — the two-year deal Gazzetta reports for Calhanoglu (40% tried first; it collided with the text on the 16:9)",
+ "drafts": {
+  "facebook": true,
+  "reddit": false
+ },
+ "prompt_hash_check": "not run — the stored prompt text is not available as a file in this session",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52744444297",
+  "built_at_utc": "2026-12-30T11:56:13+00:00",
+  "seconds": 33.87,
+  "beats": 6,
+  "files": {
+   "assets/video/ed120.mp4": {
+    "bytes": 1459644,
+    "md5": "cdba23bd750e963078e9e1390f12b3ae",
+    "sha256": "f01973053d04ce03c995f90790e04cd86169edaeff0edfabddf37d49d9204235"
+   },
+   "assets/video/ed120-thumb.png": {
+    "bytes": 62717,
+    "md5": "3485409e02a8bf8fe3b2eb4763e0a286",
+    "sha256": "b747a3b23309edeed0e320fdab22cb3bfe7db4f86f1473c21caccdab81ee8201"
+   },
+   "assets/video/ed120-thumb-9x16.png": {
+    "bytes": 85491,
+    "md5": "0764f244c7fba51786704ebf822cb137",
+    "sha256": "eee15f25a630e01a76c92148c92a2b8c5f50e672d8b38ab6df2f7bff6f5a40c2"
+   },
+   "data/tiktok-ed120.json": {
+    "bytes": 780,
+    "md5": "6fc0aed68e23593871b14190734ec5e5",
+    "sha256": "1e8f45fcac77b68b742343d8ac94c8afcd0b0aeca127ea9bf4db954c10a819ec"
+   },
+   "data/youtube-ed120.json": {
+    "bytes": 1761,
+    "md5": "452cdea9261f281ccae988bce5dcc4e6",
+    "sha256": "271f4738606e16bd1628a5a31efefb9ef7b0d0fe27000447e7e7bdf9138a03a2"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 129292,
+    "md5": "119c7b245cb12c44fe302400a105821f",
+    "sha256": "c40db00b1f099d4e6349c85b7667bfa1eb3316bd835536d443b14e1b8bad7bd2"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 85491,
+    "md5": "0764f244c7fba51786704ebf822cb137",
+    "sha256": "eee15f25a630e01a76c92148c92a2b8c5f50e672d8b38ab6df2f7bff6f5a40c2"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 62717,
+    "md5": "3485409e02a8bf8fe3b2eb4763e0a286",
+    "sha256": "b747a3b23309edeed0e320fdab22cb3bfe7db4f86f1473c21caccdab81ee8201"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 32.82
+  },
+  "passed": true
+ }
+}
