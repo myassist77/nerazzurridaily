@@ -12,10 +12,11 @@
     "post_id": "cmya4a0a504wul3081o3lr21k",
     "posted_at_utc": "2026-12-30T12:34:30Z",
     "state": "PUBLISHED",
-    "video_id": null,
-    "url": null,
+    "video_id": "K6jjrv1GNws",
+    "url": "https://www.youtube.com/shorts/K6jjrv1GNws",
     "privacy": null,
-    "comment": "unknown"
+    "comment": "unknown",
+    "video_id_source": "postiz notice"
   },
   "updated_at_utc": "2026-12-30T12:37:52Z"
 }
