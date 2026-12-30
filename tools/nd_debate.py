@@ -69,7 +69,7 @@ CSS = FONT_CSS + f"""
 .tag .kt{{overflow:hidden;white-space:nowrap}}
 .big{{font-family:Anton;font-size:172px;line-height:1.0;text-transform:uppercase;letter-spacing:.005em}}
 .big.tight{{font-size:140px}} .big.xtight{{font-size:112px}}
-.mask{{overflow:hidden;padding:0 .04em}} .mask>span{{display:inline-block;will-change:transform;white-space:nowrap}}
+.mask{{overflow:hidden;padding:.12em .04em 0;margin-top:-.12em}} .mask>span{{display:inline-block;will-change:transform;white-space:nowrap}}
 .wm{{font-family:Anton;font-size:44px;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;color:#fff}} .wm b{{color:{LBLUE};font-weight:400}}
 .rows{{width:100%;text-align:left}}
 .row{{display:flex;align-items:baseline;gap:34px;padding:26px 0;border-bottom:2px solid rgba(255,255,255,.14);position:relative;overflow:hidden}}

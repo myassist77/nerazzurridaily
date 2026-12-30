@@ -70,6 +70,8 @@ FIX = {
     # Inter's keepers: the Italian G2P read Martínez as "mar-TEE-nets" and stressed pro-VE-del (Dec 18, 2026)
     "Martínez": "martˈines", "Josep Martínez": "ʒuzˈɛp martˈines",
     "Provedel": "provedˈɛl", "Ivan Provedel": "ˈivan provedˈɛl",
+    # Spanish: the Italian G2P would read the z of Suárez as "ts" (THE DEBATE D15, Dec 30, 2026)
+    "Suárez": "swˈares", "Luis Suárez": "lwˈis swˈares",
 }
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
