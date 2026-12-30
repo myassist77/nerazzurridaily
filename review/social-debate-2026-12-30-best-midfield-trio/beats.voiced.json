@@ -1,0 +1,129 @@
+{
+ "beats": [
+  {
+   "id": "b1",
+   "kind": "hook",
+   "eyebrow": "THE DEBATE · NO. 15",
+   "lines": [
+    "INTER'S",
+    "BEST",
+    "MIDFIELD?"
+   ],
+   "sub": "three trios · one winner",
+   "duration": 2.86,
+   "vo": "Best [Inter] midfield ever. Pick one."
+  },
+  {
+   "id": "b2",
+   "kind": "text",
+   "kicker": "THE CONTENDERS · THREE TRIOS",
+   "lines": [
+    "1965",
+    "2010",
+    "2024"
+   ],
+   "sub": [
+    "Suárez · Mazzola · Corso",
+    "Cambiasso · Sneijder · Zanetti",
+    "Barella · Çalhanoğlu · Mkhitaryan"
+   ],
+   "duration": 3.35,
+   "vo": "The [Grande Inter], the treble, or the second star."
+  },
+  {
+   "id": "b3",
+   "kind": "card",
+   "kicker": "THE CASE · 1965",
+   "number": 17,
+   "suffix": "",
+   "label": "Mazzola's Serie A goals · capocannoniere",
+   "name": "Suárez · Mazzola · Corso",
+   "facts": [
+    "Suárez · 1960 Ballon d'Or",
+    "Corso · God's left foot",
+    "Scudetto + European Cup + Intercontinental"
+   ],
+   "source": "inter.it Hall of Fame · player archive",
+   "duration": 5.72,
+   "vo": "[Mazzola] top scored [Serie A]. [Suárez], a [Ballon d'Or]. [Corso], God's left foot."
+  },
+  {
+   "id": "b4",
+   "kind": "card",
+   "kicker": "THE COUNTER · 2010",
+   "number": 5,
+   "suffix": "",
+   "label": "trophies in 2010 · the treble and two more",
+   "name": "Cambiasso · Sneijder · Zanetti",
+   "facts": [
+    "Sneijder · UEFA midfielder of the year",
+    "Cambiasso · 430 games, 15 trophies",
+    "Zanetti · 858 games, the captain"
+   ],
+   "source": "inter.it Hall of Fame · uefa.com",
+   "duration": 7.06,
+   "vo": "The counter: five trophies in twenty ten. [Sneijder], Europe's best midfielder. [Zanetti]. [Cambiasso]."
+  },
+  {
+   "id": "b5",
+   "kind": "card",
+   "kicker": "THE WILDCARD · 2024",
+   "number": 94,
+   "suffix": "",
+   "label": "points · the second-star Scudetto",
+   "name": "Barella · Çalhanoğlu · Mkhitaryan",
+   "facts": [
+    "Çalhanoğlu · 13 Serie A goals",
+    "Mkhitaryan · 2 goals, 8 assists",
+    "Clinched in the derby · 19 points clear"
+   ],
+   "source": "inter.it · May 29, 2024",
+   "duration": 4.78,
+   "vo": "The wildcard: ninety-four points, and thirteen goals from [Çalhanoğlu]."
+  },
+  {
+   "id": "b6",
+   "kind": "verdict",
+   "stamp": "OUR PICK",
+   "name": "Suárez · Mazzola · Corso",
+   "lines": [
+    "Europe twice, the world twice —",
+    "and a 17-goal midfielder"
+   ],
+   "duration": 5.95,
+   "vo": "Our pick: [Suárez], [Mazzola], [Corso]. Two European Cups and a [capocannoniere]."
+  },
+  {
+   "id": "b7",
+   "kind": "end",
+   "lines": [
+    "YOUR",
+    "PICK?"
+   ],
+   "ask": "reply in the comments",
+   "duration": 5.98,
+   "vo": "Your pick? Reply below. [Inter] press in English at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   "BEST MIDFIELD?"
+  ],
+  "left": {
+   "name": "1965",
+   "era": "Suárez, Mazzola, Corso: Europe x2"
+  },
+  "right": {
+   "name": "2010",
+   "era": "Cambiasso, Sneijder, Zanetti: treble"
+  }
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 35.7
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "job": "debate-2026-12-30-best-midfield-trio",
+ "kind": "debate",
+ "name": "debate-2026-12-30-best-midfield-trio",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-30T17:36:05+00:00",
+ "run_id": "52803493405",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52803493405",
+ "files": {
+  "assets/video/debate-2026-12-30-best-midfield-trio.mp4": {
+   "bytes": 2723135,
+   "md5": "6698881fac7c0a773e30e0222a72b211",
+   "sha256": "4c8f44c4b8aed59b32f51f512e737e691c79f083b6bfc5da68b5d0c141c700d5"
+  },
+  "assets/video/debate-2026-12-30-best-midfield-trio-thumb.png": {
+   "bytes": 309372,
+   "md5": "9e36214cec23fd043e9ffe0b46b82b66",
+   "sha256": "a7716cb6a549826f3250c3bf785ba14eb65605979e8c6c506d3f3e6a65438d79"
+  },
+  "assets/video/debate-2026-12-30-best-midfield-trio-thumb-9x16.png": {
+   "bytes": 620966,
+   "md5": "ff48b0c14f9596cbf5f3e4f72f22fe76",
+   "sha256": "e526ea05b2bd10cac81633f4b1c74d155dcd0fdfb08cd345d67cd142661e009e"
+  },
+  "data/tiktok-debate-2026-12-30-best-midfield-trio.json": {
+   "bytes": 865,
+   "md5": "4d1f0d391831c87414011e076edf4c25",
+   "sha256": "3c8ad12b68bff43cb3bfc80c9e5201e8e65de71b915ba069fdc2a0ce332fe8c0"
+  },
+  "data/youtube-debate-2026-12-30-best-midfield-trio.json": {
+   "bytes": 2804,
+   "md5": "fdb2a1c28799a6cebc3e4f7bc55455d2",
+   "sha256": "c780899649b1fd90d0deed3fbf80ab642e6ef5e247cd58991382f75d5ba495b2"
+  },
+  "assets/qc/debate-contact.jpg": {
+   "bytes": 161977,
+   "md5": "a7e6441fe0a3ae2b81ac16540251aa97",
+   "sha256": "0fa8a444e68ebabbeb2dac3a5aba723b7d194bf8165dd665f54cd775416fc507"
+  }
+ },
+ "seconds": 36.7,
+ "beats": 7,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "36.666667"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "36.700000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/debate-2026-12-30-best-midfield-trio-voiced.mp4",
+  "thumb16": "build/pack/debate-2026-12-30-best-midfield-trio-thumb-16x9.png",
+  "thumb9": "build/pack/debate-2026-12-30-best-midfield-trio-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 2113548,
+  "md5": "e758060f133b330f46338797b811ccb8",
+  "sha256": "68931da1d36a2d63e5edc5366bac329ca62f38bbe8d1e0a318319c1c1197d45c"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 35.7
+ },
+ "voice_log_tail": "b1: voice 2.43s → beat 2.86s\nb2: voice 2.92s → beat 3.35s\nb3: voice 5.35s → beat 5.72s\nb4: voice 6.57s → beat 7.06s\nb5: voice 4.29s → beat 4.78s\nb6: voice 5.50s → beat 5.95s\nb7: voice 5.50s → beat 5.98s\nPLAN OK build/beats.voiced.json — 7 beats, 35.7s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/debate-2026-12-30-best-midfield-trio.mp4 — 35.67s, 7 beats, silent (voice is mixed on by nd_voice.py); stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: debate-2026-12-30-best-midfield-trio-thumb-9x16.png, debate-2026-12-30-best-midfield-trio-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/debate-2026-12-30-best-midfield-trio-voiced.mp4 — 36.70s, AAC 48 kHz stereo, I: -16.2 LUFS Peak: -3.7 dBFS\n"
+}
