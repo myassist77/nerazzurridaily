@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-30",
+ "k": 15,
+ "n": 120,
+ "channels": {
+  "facebook": {
+   "state": "PUBLISHED",
+   "route": "postiz",
+   "post_id": "cmyaj31mn0eikl308n1s6blz8",
+   "url": "https://platform.postiz.com/p/cmyaj31mn0eikl308n1s6blz8?share=true",
+   "posted_at_utc": "2026-12-30T19:28:00Z",
+   "checked_at_utc": "2026-12-30T19:32:30Z"
+  },
+  "bluesky": {
+   "state": "UNKNOWN",
+   "route": "repo",
+   "request": "data/links/bsky/ed120-debate.json",
+   "requested_at_utc": "2026-12-30T19:28:51Z",
+   "error": "no result from the bluesky-post workflow",
+   "note": "workflow run 52823657206 still queued at the last read",
+   "checked_at_utc": "2026-12-30T19:35:59Z"
+  }
+ }
+}
