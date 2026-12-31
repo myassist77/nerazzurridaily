@@ -11,11 +11,11 @@
    "posted_at_utc": "2026-12-30T17:12:10Z"
   },
   "facebook": {
-   "state": "UNKNOWN",
+   "state": "PUBLISHED",
    "route": "postiz",
    "post_id": "cmyae6pm50bcblm077a65oyym",
    "posted_at_utc": "2026-12-30T17:12:00Z",
-   "error": "Postiz still shows the post in state QUEUE about 5 minutes after it was sent (two reads)"
+   "rechecked_at_utc": "2026-12-31T14:21:16Z"
   }
  }
 }
