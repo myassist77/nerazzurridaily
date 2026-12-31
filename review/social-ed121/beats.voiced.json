@@ -1,0 +1,119 @@
+{
+ "n": 121,
+ "date": "2026-12-31",
+ "slug": "calhanoglu-no-deal-yet",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · SKY SPORT ITALIA",
+   "big": "2",
+   "lines_a": [
+    "YEAR DEAL FOR",
+    "CALHANOGLU?"
+   ],
+   "lines_b": [
+    "AGENT: NO",
+    "AGREEMENT YET"
+   ],
+   "pill": "CONFIRMED · BARELLA’S MONTH",
+   "pill_register": "CONFIRMED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 4.4,
+   "eyebrow": "EDITION NO. 121 · DECEMBER 31",
+   "lines": [
+    "CALHANOGLU",
+    "NOT SIGNED.",
+    "DON'T PANIC."
+   ],
+   "vo": "[Çalhanoğlu] has not signed yet. [Inter] fans, do not panic."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 7.21,
+   "kicker": "REPORTED · FABRIZIO ROMANO · DEC 30",
+   "lines": [
+    "CALHANOGLU'S",
+    "AGENT: NO",
+    "DEAL YET"
+   ],
+   "sub": [
+    "FINANCIAL TERMS NOT AGREED",
+    "TALKS ARE CONSTRUCTIVE"
+   ],
+   "vo": "His agent, [Gordon Stipic], told [Fabrizio Romano] there is no agreement yet, but the talks are constructive."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.42,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "CONSTRUCTIVE",
+    "MEANS CLOSE.",
+    "PAY HIM."
+   ],
+   "vo": "Constructive means close. Only the money is left, so pay him."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.57,
+   "kicker": "REPORTED · SKY SPORT ITALIA · DEC 30",
+   "lines": [
+    "ONE LAST",
+    "MEETING IN",
+    "EARLY JANUARY"
+   ],
+   "sub": [
+    "BOTH SIDES WANT IT TO BE THE LAST",
+    "TWO YEARS · CURRENT DEAL ENDS JUNE"
+   ],
+   "vo": "[Sky Sport Italia] says both sides want one last meeting in early January, on a two-year deal."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.52,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at home, January third, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.58,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Does [Çalhanoğlu] sign in January, yes or no? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.7
+ }
+}

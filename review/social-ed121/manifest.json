@@ -1,0 +1,127 @@
+{
+ "edition": 121,
+ "date": "2026-12-31",
+ "slug": "calhanoglu-no-deal-yet",
+ "hook": "Calhanoglu not signed. Don't panic.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-121/",
+ "edition_json_sha256": "4de4f6bdd1b8b413c437d431bea82346b5a1d7db421f5fe8b7af54350947fcfc",
+ "brevo": {
+  "campaign_id": 110,
+  "status": "sent",
+  "sent": "2026-12-31T05:53:20-05:00"
+ },
+ "local_render": {
+  "file": "ND-2026-12-31-ed121-calhanoglu-no-deal-yet-voiced.mp4",
+  "seconds": 35.7,
+  "beats": 6,
+  "bytes": 1622853,
+  "md5": "a36358da1de883b476f6eb1e46ac15d3",
+  "sha256": "e6c63ac137c1cc290ee9cd0cd9ecf7df31f5b4725f6b328fcc42effba0d45ea2",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 35.7
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.7
+  }
+ },
+ "stories": [
+  {
+   "register": "REPORTED",
+   "story": "Calhanoglu's agent says no agreement yet; talks constructive",
+   "source": "Fabrizio Romano via FCInterNews",
+   "date": "2026-12-30",
+   "printed_pink": true
+  },
+  {
+   "register": "REPORTED",
+   "story": "One more meeting expected early January, two-year deal",
+   "source": "Sky Sport Italia via FCInter1908",
+   "date": "2026-12-30",
+   "printed_pink": true
+  },
+  {
+   "register": "CONFIRMED",
+   "story": "Barella fans' Player of the Month for December (thumbnail pill)",
+   "source": "Inter.it",
+   "date": "2026-12-30"
+  }
+ ],
+ "youtube_title": "Calhanoglu's agent says no deal yet. Should Inter worry?",
+ "pinned_question": "Does Calhanoglu sign in January: yes or no?",
+ "next_fixture": "Inter vs Sassuolo (HOME), Sun, Jan 3, Serie A matchday 17, 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "static_fallback_used": false,
+ "drafts": {
+  "tiktok": true,
+  "youtube": true,
+  "facebook": true,
+  "reddit": false
+ },
+ "format": "daily six-beat short",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52959797910",
+  "built_at_utc": "2026-12-31T11:56:04+00:00",
+  "seconds": 35.7,
+  "beats": 6,
+  "files": {
+   "assets/video/ed121.mp4": {
+    "bytes": 1463390,
+    "md5": "aebdd1e00000f710accdc492e4f2604b",
+    "sha256": "7623fd1883520427789aa0f1f7dad6eb7ef4d662a6e46e98d2ae8de4129fcdd0"
+   },
+   "assets/video/ed121-thumb.png": {
+    "bytes": 60070,
+    "md5": "2ebc6dbee92770614937c3c460da76fa",
+    "sha256": "25c12cfcc69b07615ecea11bd7c0e39c6cbf5ef0a6e004f0dd88ea8fa141776e"
+   },
+   "assets/video/ed121-thumb-9x16.png": {
+    "bytes": 83879,
+    "md5": "536091b2779e8f4365e8982efe72e8fb",
+    "sha256": "a703f678cf724a77a905daf65954d65b313c91f1843fffc5bf7f54bdd4d19188"
+   },
+   "data/tiktok-ed121.json": {
+    "bytes": 766,
+    "md5": "0de860498fb4ff5a08d811ffd9f0b6e2",
+    "sha256": "0434a5d226d798db0c5f35d5432b4930cbd5a80f3449afc02786c4a84ef51b23"
+   },
+   "data/youtube-ed121.json": {
+    "bytes": 1760,
+    "md5": "f8d9f17056459838f7f11ef92d9bcbe6",
+    "sha256": "eddf274d1da3fe2b9ef0e5ff3d0ec5247a2f65cfcdffc5460493b61eb3f3498e"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 126501,
+    "md5": "1c07b5a30c5c884824af07d107f8f805",
+    "sha256": "2512e3bbdeca5000f1453e8bab06223fc7bde5e1aded01070aa6e8dad7bffcc8"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 83879,
+    "md5": "536091b2779e8f4365e8982efe72e8fb",
+    "sha256": "a703f678cf724a77a905daf65954d65b313c91f1843fffc5bf7f54bdd4d19188"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 60070,
+    "md5": "2ebc6dbee92770614937c3c460da76fa",
+    "sha256": "25c12cfcc69b07615ecea11bd7c0e39c6cbf5ef0a6e004f0dd88ea8fa141776e"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 34.7
+  },
+  "passed": true
+ }
+}

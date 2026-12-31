@@ -1,0 +1,96 @@
+{
+ "job": "ed121",
+ "kind": "daily",
+ "name": "ND-2026-12-31-ed121-calhanoglu-no-deal-yet",
+ "passed": true,
+ "steps": {
+  "voice": "success",
+  "render": "success",
+  "mix": "success",
+  "verify": "success"
+ },
+ "built_at_utc": "2026-12-31T11:56:04+00:00",
+ "run_id": "52959797910",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52959797910",
+ "files": {
+  "assets/video/ed121.mp4": {
+   "bytes": 1463390,
+   "md5": "aebdd1e00000f710accdc492e4f2604b",
+   "sha256": "7623fd1883520427789aa0f1f7dad6eb7ef4d662a6e46e98d2ae8de4129fcdd0"
+  },
+  "assets/video/ed121-thumb.png": {
+   "bytes": 60070,
+   "md5": "2ebc6dbee92770614937c3c460da76fa",
+   "sha256": "25c12cfcc69b07615ecea11bd7c0e39c6cbf5ef0a6e004f0dd88ea8fa141776e"
+  },
+  "assets/video/ed121-thumb-9x16.png": {
+   "bytes": 83879,
+   "md5": "536091b2779e8f4365e8982efe72e8fb",
+   "sha256": "a703f678cf724a77a905daf65954d65b313c91f1843fffc5bf7f54bdd4d19188"
+  },
+  "data/tiktok-ed121.json": {
+   "bytes": 766,
+   "md5": "0de860498fb4ff5a08d811ffd9f0b6e2",
+   "sha256": "0434a5d226d798db0c5f35d5432b4930cbd5a80f3449afc02786c4a84ef51b23"
+  },
+  "data/youtube-ed121.json": {
+   "bytes": 1760,
+   "md5": "f8d9f17056459838f7f11ef92d9bcbe6",
+   "sha256": "eddf274d1da3fe2b9ef0e5ff3d0ec5247a2f65cfcdffc5460493b61eb3f3498e"
+  },
+  "assets/qc/latest-contact.jpg": {
+   "bytes": 126501,
+   "md5": "1c07b5a30c5c884824af07d107f8f805",
+   "sha256": "2512e3bbdeca5000f1453e8bab06223fc7bde5e1aded01070aa6e8dad7bffcc8"
+  },
+  "assets/qc/latest-thumb-9x16.png": {
+   "bytes": 83879,
+   "md5": "536091b2779e8f4365e8982efe72e8fb",
+   "sha256": "a703f678cf724a77a905daf65954d65b313c91f1843fffc5bf7f54bdd4d19188"
+  },
+  "assets/qc/latest-thumb-16x9.png": {
+   "bytes": 60070,
+   "md5": "2ebc6dbee92770614937c3c460da76fa",
+   "sha256": "25c12cfcc69b07615ecea11bd7c0e39c6cbf5ef0a6e004f0dd88ea8fa141776e"
+  }
+ },
+ "seconds": 35.7,
+ "beats": 6,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "duration": "35.700000"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "sample_rate": "48000",
+   "channels": 2,
+   "duration": "35.700000"
+  }
+ ],
+ "src": {
+  "mp4": "build/pack/ND-2026-12-31-ed121-calhanoglu-no-deal-yet-voiced.mp4",
+  "thumb16": "build/pack/ND-2026-12-31-ed121-calhanoglu-no-deal-yet-thumb-16x9.png",
+  "thumb9": "build/pack/ND-2026-12-31-ed121-calhanoglu-no-deal-yet-thumb-9x16.png"
+ },
+ "silent_render": {
+  "bytes": 919625,
+  "md5": "f6bf8fbecefa28b7a430b4fab36d3261",
+  "sha256": "ddcb65ef3216d03eccd659477092f091e2003c86ed430eeb6fe4bdeb0ad0ce77"
+ },
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 34.7
+ },
+ "voice_log_tail": "cover: voice 3.93s → beat 4.4s\nclaim: voice 6.87s → beat 7.21s\ntake: voice 3.95s → beat 4.42s\nturn: voice 6.19s → beat 6.57s\nnext: voice 4.16s → beat 4.52s\nend: voice 7.13s → beat 7.58s\nPLAN OK build/beats.voiced.json — 6 beats, 34.7s\n",
+ "render_log_tail": "OK /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/ND-2026-12-31-ed121-calhanoglu-no-deal-yet.mp4 — 34.70s, 6 beats, silent; settled stills in /home/runner/work/nerazzurridaily/nerazzurridaily/build/pack/stills; thumbnails: ND-2026-12-31-ed121-calhanoglu-no-deal-yet-thumb-9x16.png, ND-2026-12-31-ed121-calhanoglu-no-deal-yet-thumb-16x9.png\n",
+ "mix_log_tail": "MIX OK build/pack/ND-2026-12-31-ed121-calhanoglu-no-deal-yet-voiced.mp4 — 35.70s, AAC 48 kHz stereo, I: -16.3 LUFS Peak: -4.2 dBFS\n"
+}
