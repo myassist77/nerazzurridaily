@@ -21,7 +21,18 @@
   "oneshot_trigger_id",
   "review_email_id",
   "prompt_hash",
-  "rubric_scores_json"
+  "rubric_scores_json",
+  "social_pack_at_utc",
+  "video_seconds",
+  "beats",
+  "thumbnail_style",
+  "slug",
+  "social_request_commit",
+  "social_workflow_run_url",
+  "static_fallback_used",
+  "yt_video_id",
+  "yt_url",
+  "yt_comment_id"
  ],
  "row": [
   "2026-12-31",
@@ -60,6 +71,17 @@
   null,
   "1a2cbbd98d4c4e1c",
   "not verified",
-  "[5,5,4,5,5,5,5]"
+  "[5,5,4,5,5,5,5]",
+  "2026-12-31T11:56:56Z",
+  35.7,
+  6,
+  "number",
+  "calhanoglu-no-deal-yet",
+  "57b25beb20ddd3cb75a79c22e5c38cafee6ffb4c",
+  "https://github.com/myassist77/nerazzurridaily/actions/runs/52959797910",
+  false,
+  "",
+  "",
+  ""
  ]
 }
