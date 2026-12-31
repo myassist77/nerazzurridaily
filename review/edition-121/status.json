@@ -1,0 +1,158 @@
+{
+ "n": 121,
+ "built_at_utc": "2026-12-31T10:40:47+00:00",
+ "run_id": "52949712237",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/52949712237",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-121/index.html": "e9284c3d58c2bff12f5e97a64e3334c6",
+  "assets/mast/edition-121.png": "afb140e33a1636be47eacfbd114cf723",
+  "data/edition-121.json": "42e464d2da9e98a20e68032e623292b0",
+  "index.html": "ad7ac14ed02dc187320ceca864dc6623",
+  "subscribe/index.html": "c6a9291dd4a4ac397ee9d3e837a2c880",
+  "fixtures/index.html": "6474904668dbbb8d75030c7ad1ba3488",
+  "feed.xml": "dae4710587ffec9cb8db6a2bee81468f",
+  "sitemap.xml": "d5f640f526d7a0c48fb6c5971823be48"
+ },
+ "title": "Calhanoglu’s agent says there is no deal yet",
+ "date": "2026-12-31",
+ "masthead": {
+  "bytes": 6223,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 121,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 31 words: “No match Inter 1–2 Lazio Sassuolo  HOME Nicolò Barella, Inter’s midfielder, won the club’s Player of the Month…”",
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 338,
+   "read_seconds": 85,
+   "avg_sentence_words": 16.8,
+   "flesch_reading_ease": 61.6,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "December 31"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinter1908.it/calciomercato/mercato-inter/sky-inter-calhanoglu-ci-siamo-nei-prossimi-giorni-lincontro-per-chiudere-il-rinnovo/",
+    "https://www.fcinternews.it/in-primo-piano/stipic-agente-calhanoglu-non-alcun-accordo-rinnovo-1026668",
+    "https://www.inter.it/en/news/betsson-player-of-the-month-nicolo-barella-december-2026",
+    "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/it/notizie/allenamento-inter-30-dicembre-2026",
+    "https://www.inter.it/it/notizie/inter-calendario-biglietti-gennaio-2027-serie-a-champions-league",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=121",
+    "https://www.nerazzurridaily.com/go/email/?ed=121&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=121",
+    "https://www.nerazzurridaily.com/go/vote/?ed=121&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=121&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-121/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "3db296825a2fdae0ec340df9ec595378",
+  "chars": 22466,
+  "bytes": 22597
+ }
+}
