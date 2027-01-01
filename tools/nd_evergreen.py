@@ -592,16 +592,26 @@ def render_match(R, r, eds, res, inj, count, nxt=None, rows=None):
     faq.append((f'What channel is {pair} on in the USA?',
                 (f'The US listing printed for {pair} is {tv}.' if tv else f'No US listing for {pair} has been published in the daily listings' + ('.' if played else ' yet; this page updates the morning one is.'))
                 + ' A broadcaster can move a match late, so check your provider on the day.'))
-    rest = ''
+    rest = ''; rp = None; h1 = f'{pair}: kickoff time and US TV.'
     if played:
         x = _result_for(r, res)
+        if x:   # growth build, Jan 1, 2027: a played match page leads with the printed result (tools/nd_growth_result.py); any failure keeps the page as it was
+            try:
+                import sys
+                import nd_growth_result as G
+                rp = G.words(sys.modules[__name__], R, r, x, eds, pair, day, comp, where, when); faq.insert(0, rp['faq'])
+            except Exception as e:
+                rp = None; print(f'nd_evergreen: /{path}/ result words skipped, kickoff page kept — {e!r}')
         rest += _sec(R, 'Result', day.upper())
         rest += (f'<div class="item ev-item"><div class="in"><h3>{x["h3"]}</h3>' + ''.join(f'<p>{p}</p>' for p in x['paras']) + (f'<p class="kick">{x["kicker"]}</p>' if x['kicker'] else '')
                  + f'<p class="go"><a href="/p/edition-{x["n"]}/">Read the edition that carried it, No. {x["n"]} →</a></p></div></div>' if x else
                  '<p class="ev-p">This match has been played. <a href="/results/">Every Inter result, with the scorers, is on the results page.</a></p>')
     else:
         rest += _sec(R, 'Where to watch in the US') + f'<p class="ev-p">{R.esc(tv_s)} <a href="/{WATCH}/">How to watch Inter in the USA, match by match →</a></p>'
-    rest += _form_block(R, r, res, played, latest, rows)
+    if rp:   # the Result section first, then the form line, then the kickoff and US TV block as the record of when and where it was shown
+        kick = _sec(R, 'Kickoff and US TV', 'AS LISTED BEFORE THE MATCH') + first.split('</div>', 1)[1] + f'<p class="ev-p">{R.esc(tv_s)}</p>'
+        first, rest, title, desc, h1, lede = rest + rp['others'], '', rp['title'], rp['desc'], rp['h1'], rp['lede']
+    rest += _form_block(R, r, res, played, latest, rows) + (kick if rp else '')
     if inj and not played:
         rest += (_sec(R, 'Injury news', 'FROM THE DAILY LOG') + '<p class="ev-p">'
                  + '<br>'.join(('REPORTED' if it['rep'] else 'CONFIRMED') + f' · {re.sub(r"<[^>]+>", "", it["h3"])} · <a href="/p/edition-{it["n"]}/">{R.esc(R.shortdate(it["date"]))}</a>' for it in inj[:3])
@@ -618,7 +628,7 @@ def render_match(R, r, eds, res, inj, count, nxt=None, rows=None):
     ev = None if played else _event(R, r)
     if ev:
         ev = dict(ev, url=f'{R.SITE}/{path}/'); ev['@context'] = 'https://schema.org'; lds.append(ev)
-    return _page(R, path, title, desc, f'{pair}: kickoff time and US TV.', lede, first, rest, count,
+    return _page(R, path, title, desc, h1, lede, first, rest, count,
                  'Every kickoff in your inbox', 'Free · one email a morning with the next match and where to watch it · unsubscribe any time', lds)
 
 def match_links(R, rows):
