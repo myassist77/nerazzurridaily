@@ -1,0 +1,116 @@
+{
+ "n": 122,
+ "date": "2027-01-01",
+ "slug": "goals-record",
+ "thumbnail": {
+  "style": "number",
+  "number": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "big": "127",
+   "lines_a": [
+    "GOALS IN 2026",
+    "A CLUB RECORD"
+   ],
+   "lines_b": [],
+   "pill": "REPORTED · DONNARUMMA PAY CUT",
+   "pill_register": "REPORTED"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 5.7,
+   "eyebrow": "EDITION NO. 122 · JANUARY 1",
+   "lines": [
+    "INTER'S BEST",
+    "ATTACK EVER:",
+    "127 GOALS"
+   ],
+   "vo": "[Inter] scored more goals in twenty twenty-six than ever. Best attack in club history."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 7.13,
+   "kicker": "CONFIRMED · INTER.IT · DEC 31",
+   "lines": [
+    "127 GOALS",
+    "IN 2026.",
+    "A CLUB RECORD"
+   ],
+   "sub": [
+    "ALL COMPETITIONS · CALENDAR YEAR",
+    "NINE MORE THAN 118 IN 2025"
+   ],
+   "vo": "[Inter] says it scored one hundred twenty-seven goals in twenty twenty-six, nine more than last year's record."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.8,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "THAT'S A",
+    "TITLE ATTACK.",
+    "KEEP SCORING."
+   ],
+   "vo": "That is a title attack. Keep scoring like this and the [Scudetto] follows."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "CONFIRMED",
+   "duration": 6.1,
+   "kicker": "CONFIRMED · INTER.IT · DEC 31",
+   "lines": [
+    "SERIE A: 102.",
+    "TWO SHORT OF",
+    "THE RECORD"
+   ],
+   "sub": [
+    "CLUB LEAGUE RECORD: 104, IN 2021",
+    "CHIVU: 38 WINS IN 54 GAMES"
+   ],
+   "vo": "But in [Serie A], one hundred two goals fell two short of the club record from twenty twenty-one."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.59,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at [San Siro], Sunday, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.92,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "Who scores [Inter]'s first goal of twenty twenty-seven? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 36.24
+ }
+}

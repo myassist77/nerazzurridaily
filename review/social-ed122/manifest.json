@@ -1,0 +1,126 @@
+{
+ "edition": 122,
+ "date": "2027-01-01",
+ "slug": "goals-record",
+ "hook": "Inter's best attack ever: 127 goals.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-122/",
+ "edition_json_sha256": "b85788a4db50599cd33b69faf3e62ffe6910c37ce3af3ccce1655b4041c19464",
+ "brevo": {
+  "campaign_id": 111,
+  "status": "sent",
+  "sent": "2027-01-01T05:54:26-05:00"
+ },
+ "local_render": {
+  "file": "ND-2027-01-01-ed122-goals-record-voiced.mp4",
+  "seconds": 37.27,
+  "beats": 6,
+  "bytes": 1704473,
+  "md5": "e1edd45f423201dc744d22ae5c70b73a",
+  "sha256": "15f712a5c9caab557ce1d8173afa1e20e325ee7179fdbdc23c58547d7aabd266",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 37.24
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 36.24
+  }
+ },
+ "stories": [
+  {
+   "register": "CONFIRMED",
+   "story": "Inter scored a club-record 127 goals in 2026 (nine more than 118 in 2025)",
+   "source": "Inter.it",
+   "date": "2026-12-31"
+  },
+  {
+   "register": "CONFIRMED",
+   "story": "102 Serie A goals, two short of the club league record of 104 (2021)",
+   "source": "Inter.it",
+   "date": "2026-12-31"
+  },
+  {
+   "register": "REPORTED",
+   "story": "Donnarumma would take a pay cut to return to Italy (thumbnail pill only)",
+   "source": "Gazzetta dello Sport via FCInterNews",
+   "date": "2026-12-31",
+   "printed_pink": true
+  }
+ ],
+ "youtube_title": "127 goals in 2026. Is this Inter's best attack ever?",
+ "pinned_question": "Who scores Inter's first goal of 2027?",
+ "next_fixture": "Inter vs Sassuolo (HOME), Sun, Jan 3, Serie A matchday 17, 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "number",
+ "static_fallback_used": false,
+ "drafts": {
+  "tiktok": true,
+  "youtube": true,
+  "facebook": true,
+  "reddit": false
+ },
+ "format": "daily six-beat short",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/53134707452",
+  "built_at_utc": "2027-01-01T11:56:07+00:00",
+  "seconds": 37.27,
+  "beats": 6,
+  "files": {
+   "assets/video/ed122.mp4": {
+    "bytes": 1522999,
+    "md5": "ad9beba91b02cb714bf3b441d65886a4",
+    "sha256": "3724d1b59003a7f2457a0fd5aa4b2ed980e9554310b2f33f222304d79381a8ba"
+   },
+   "assets/video/ed122-thumb.png": {
+    "bytes": 53785,
+    "md5": "6abaeb9f31ed0b823a40c12df0084e0b",
+    "sha256": "c8137351be3d53f2e903ab89ee111cf4c4c7ad5601e6d79cfc855edbf27d5dba"
+   },
+   "assets/video/ed122-thumb-9x16.png": {
+    "bytes": 78865,
+    "md5": "884b63555a6dedc78421ee01c6c84f76",
+    "sha256": "0216f8583f0f8ce4250411182b56d539ac016fbf5c7ef26ff4531c96932283d7"
+   },
+   "data/tiktok-ed122.json": {
+    "bytes": 599,
+    "md5": "8796fd298463238d1449c3ab44aa5e8a",
+    "sha256": "1bf443c36d6b7ba85120e82a6505a4a4a9e77bd31cc9ebb098c2847421d4f2b2"
+   },
+   "data/youtube-ed122.json": {
+    "bytes": 1714,
+    "md5": "9bcc298c09901994318ce90319b7fe5c",
+    "sha256": "64a411c9da341287f8ff20e126a3e9b95dd21ae5b4cdbbd511f6c47accbb2ce3"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 138945,
+    "md5": "daddee69ea185573d19a621c1c421820",
+    "sha256": "87b6e539be517cbca47e33430c3fbd780437a696a697ffd5a6b81b1d1ad124af"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 78865,
+    "md5": "884b63555a6dedc78421ee01c6c84f76",
+    "sha256": "0216f8583f0f8ce4250411182b56d539ac016fbf5c7ef26ff4531c96932283d7"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 53785,
+    "md5": "6abaeb9f31ed0b823a40c12df0084e0b",
+    "sha256": "c8137351be3d53f2e903ab89ee111cf4c4c7ad5601e6d79cfc855edbf27d5dba"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 36.24
+  },
+  "passed": true
+ }
+}
