@@ -1,0 +1,158 @@
+{
+ "n": 122,
+ "built_at_utc": "2027-01-01T10:41:12+00:00",
+ "run_id": "53126915536",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/53126915536",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-122/index.html": "6a5c846854d6d6aa31b5193bb91223d5",
+  "assets/mast/edition-122.png": "a331fcad8ea221b4aa02111e3afb1868",
+  "data/edition-122.json": "cc42e400b4fc27620dc3fa2bd4230f88",
+  "index.html": "d317b7e9cb22fe96f5e0b58374fbb564",
+  "subscribe/index.html": "9c488534efe409aebd4142d98f9da661",
+  "fixtures/index.html": "bc9a066785adfff9c5203a70aeba4acc",
+  "feed.xml": "38605a936c10d49c1ce408a0fe9f5fdd",
+  "sitemap.xml": "4dc07de0add3a932bb02afee8062001e"
+ },
+ "title": "Inter scored a club-record 127 goals in 2026",
+ "date": "2027-01-01",
+ "masthead": {
+  "bytes": 6286,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 122,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 375,
+   "read_seconds": 95,
+   "avg_sentence_words": 15.0,
+   "flesch_reading_ease": 59.4,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "January 1"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/focus/i-gds-i-donnarumma-inter-apre-strada-affare-portiere-taglia-ingaggio-1026677",
+    "https://www.fcinternews.it/focus/i-sky-i-inter-sassuolo-possibili-scelte-chivu-provedel-porta-tocca-sucic-1026711",
+    "https://www.inter.it/en/news/chivu-press-conference-announcement-inter-sassuolo-serie-a-26-27",
+    "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/en/news/inter-recap-numbers-year-2026",
+    "https://www.inter.it/en/news/inter-sassuolo-opposition-analysis-serie-a-2026-27",
+    "https://www.inter.it/en/news/inter-schedule-tickets-january-2027-serie-a-champions-league",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=122",
+    "https://www.nerazzurridaily.com/go/email/?ed=122&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=122",
+    "https://www.nerazzurridaily.com/go/vote/?ed=122&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=122&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-122/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "6acdd3c94970551aa4767bb0b9af190a",
+  "chars": 23781,
+  "bytes": 23902
+ }
+}
