@@ -1,0 +1,120 @@
+{
+ "n": 123,
+ "date": "2027-01-02",
+ "slug": "augusto-back",
+ "thumbnail": {
+  "style": "split",
+  "top": {
+   "register": "REPORTED",
+   "kicker": "REPORTED · CORRIERE DELLO SPORT",
+   "lines": [
+    "AUGUSTO",
+    "BACK?"
+   ]
+  },
+  "bottom": {
+   "register": "CONFIRMED",
+   "kicker": "CONFIRMED · INTER.IT",
+   "lines": [
+    "SASSUOLO",
+    "SUNDAY"
+   ],
+   "sub": "6:30 AM ET · SAN SIRO"
+  }
+ },
+ "beats": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "duration": 5.42,
+   "eyebrow": "EDITION NO. 123 · JANUARY 2",
+   "lines": [
+    "AUGUSTO BACK?",
+    "INTER'S LEFT",
+    "SIDE BREATHES"
+   ],
+   "vo": "If [Carlos Augusto] is really back, [Inter]'s left side can finally breathe."
+  },
+  {
+   "id": "claim",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.76,
+   "kicker": "REPORTED · CORRIERE DELLO SPORT · JAN 2",
+   "lines": [
+    "AUGUSTO",
+    "TRAINED WITH",
+    "THE SQUAD"
+   ],
+   "sub": [
+    "AFTER ABOUT A MONTH OUT · CALF STRAIN",
+    "AVAILABLE SUNDAY · NOT SURE TO START"
+   ],
+   "vo": "[Corriere dello Sport] says [Carlos Augusto] trained with the squad on Friday, after about a month out."
+  },
+  {
+   "id": "take",
+   "kind": "item",
+   "register": "NEUTRAL",
+   "duration": 4.84,
+   "kicker": "OUR TAKE",
+   "lines": [
+    "AVAILABLE",
+    "ISN'T STARTING.",
+    "EASE HIM IN."
+   ],
+   "vo": "Available is not starting. After a month out, ease him in off the bench."
+  },
+  {
+   "id": "turn",
+   "kind": "item",
+   "register": "REPORTED",
+   "duration": 6.3,
+   "kicker": "REPORTED · FCINTERNEWS · JAN 2",
+   "lines": [
+    "DIMARCO STILL",
+    "TRAINED APART",
+    "FROM THE GROUP"
+   ],
+   "sub": [
+    "THE LEFT WING-BACK"
+   ],
+   "vo": "The catch: [FCInterNews] says [Federico Dimarco] still trained apart from the group."
+  },
+  {
+   "id": "next",
+   "kind": "fixture",
+   "register": "NEUTRAL",
+   "duration": 4.59,
+   "kicker": "NEXT UP · SERIE A",
+   "lines": [
+    "SASSUOLO",
+    "AT HOME"
+   ],
+   "sub_top": "SUN, JAN 3 · SERIE A · MATCHDAY 17",
+   "big": "6:30 AM ET",
+   "sub": [
+    "12:30 CET · US TV: PARAMOUNT+"
+   ],
+   "vo": "Next, [Sassuolo] at [San Siro], Sunday, six thirty AM Eastern."
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "duration": 7.15,
+   "sub": [
+    "SUBSCRIBE TO THE FREE",
+    "DAILY NEWSLETTER"
+   ],
+   "vo": "[Augusto] or [Dimarco] on the left Sunday? Comment, then subscribe at [Nerazzurri] Daily dot com."
+  }
+ ],
+ "voice": {
+  "engine": "kokoro-v1.0-int8",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.15,
+  "tail": 0.3,
+  "total": 35.06
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "edition": 123,
+ "date": "2027-01-02",
+ "slug": "augusto-back",
+ "hook": "Augusto back? Inter's left side breathes.",
+ "source_page": "https://www.nerazzurridaily.com/p/edition-123/",
+ "edition_json_sha256": "bbbeabbb29108303849727af24278899f66914dd36fde02fa43c9640f423282f",
+ "brevo": {
+  "campaign_id": 112,
+  "status": "sent",
+  "sent": "2027-01-02T05:53:23-05:00"
+ },
+ "local_render": {
+  "file": "ND-2027-01-02-ed123-augusto-back-voiced.mp4",
+  "seconds": 36.07,
+  "beats": 6,
+  "bytes": 1635815,
+  "md5": "a76c60b3d6253d256d64eb11aa50bcd4",
+  "sha256": "550c92f2351833b9e680669132af81070aadb1c920bd7618ab0e434df517a281",
+  "audio": {
+   "content": "voiceover only — no music",
+   "codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "duration": 36.06
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 35.06
+  }
+ },
+ "stories": [
+  {
+   "register": "REPORTED",
+   "story": "Carlos Augusto trained with the squad on Friday after about a month out (calf strain); available Sunday, not certain to start",
+   "source": "Corriere dello Sport via FCInterNews",
+   "date": "2027-01-02",
+   "printed_pink": true
+  },
+  {
+   "register": "REPORTED",
+   "story": "Federico Dimarco still trained apart from the group",
+   "source": "FCInterNews",
+   "date": "2027-01-02",
+   "printed_pink": true
+  },
+  {
+   "register": "CONFIRMED",
+   "story": "Inter vs Sassuolo at San Siro Sunday (thumbnail bottom half and fixture beat)",
+   "source": "Inter.it",
+   "date": "2027-01-01"
+  }
+ ],
+ "youtube_title": "Corriere says Augusto is back. Should Inter start him vs Sassuolo?",
+ "pinned_question": "Augusto or Dimarco: who starts at left wing-back on Sunday?",
+ "next_fixture": "Inter vs Sassuolo (HOME), Sun, Jan 3, Serie A matchday 17, 6:30 AM ET · 12:30 CET · US TV: Paramount+",
+ "thumbnail_style": "split",
+ "thumbnail_note": "split cover — no figure in today's lead story",
+ "static_fallback_used": false,
+ "drafts": {
+  "tiktok": true,
+  "youtube": true,
+  "facebook": true,
+  "reddit": false
+ },
+ "format": "daily six-beat short",
+ "build": {
+  "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/53293560961",
+  "built_at_utc": "2027-01-02T11:55:20+00:00",
+  "seconds": 36.07,
+  "beats": 6,
+  "files": {
+   "assets/video/ed123.mp4": {
+    "bytes": 1476406,
+    "md5": "9db89890b15ec8fe3dced64c494e246f",
+    "sha256": "88136c79a786be32466c800d779eb81411d5be772c2c6d1c6d8e2dbbdf68fb17"
+   },
+   "assets/video/ed123-thumb.png": {
+    "bytes": 64863,
+    "md5": "af41466c0cb746397b62562ce6eba377",
+    "sha256": "c6ea2cd1501b5b7acae353262c7c41c035c49db46dbae1956e05e40bdf8fd192"
+   },
+   "assets/video/ed123-thumb-9x16.png": {
+    "bytes": 84415,
+    "md5": "b5168e2cf87abdd7cb0f04ec188c77ef",
+    "sha256": "d0cb4da7e015b41020949eff027c7b5d775099bfca3af18e2a2c73666c886fe9"
+   },
+   "data/tiktok-ed123.json": {
+    "bytes": 677,
+    "md5": "43b77ee61396d326691a12ea94e8ea84",
+    "sha256": "20b0d2bf61c74d780a11ddcafdff94e2d1f9394c66dbbff28c5eb31b4aff7dba"
+   },
+   "data/youtube-ed123.json": {
+    "bytes": 1877,
+    "md5": "b9714e0b4579bfd808cbb51bd2e5ce48",
+    "sha256": "9acb071ed6985aad1a9214a58366f201b94efd9ff44746d44c5722050b0530f3"
+   },
+   "assets/qc/latest-contact.jpg": {
+    "bytes": 128818,
+    "md5": "41dd885c691da959c5c9914563eea6d8",
+    "sha256": "4e3bb00730c45292ef30f50faf3cd15293ebdcacf0f1f9786de46d1aa59fdf7a"
+   },
+   "assets/qc/latest-thumb-9x16.png": {
+    "bytes": 84415,
+    "md5": "b5168e2cf87abdd7cb0f04ec188c77ef",
+    "sha256": "d0cb4da7e015b41020949eff027c7b5d775099bfca3af18e2a2c73666c886fe9"
+   },
+   "assets/qc/latest-thumb-16x9.png": {
+    "bytes": 64863,
+    "md5": "af41466c0cb746397b62562ce6eba377",
+    "sha256": "c6ea2cd1501b5b7acae353262c7c41c035c49db46dbae1956e05e40bdf8fd192"
+   }
+  },
+  "voice": {
+   "engine": "kokoro-v1.0-int8",
+   "voice": "am_michael",
+   "speed": 1.08,
+   "lead": 0.15,
+   "tail": 0.3,
+   "total": 35.06
+  },
+  "passed": true
+ }
+}
