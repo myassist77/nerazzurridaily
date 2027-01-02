@@ -5,17 +5,17 @@
   "tiktok": {
     "post_id": "cmyeelg3f02glqo063mfjks3u",
     "posted_at_utc": "2027-01-02T12:34:30Z",
-    "state": "SUBMITTED",
-    "url": null
+    "state": "PUBLISHED",
+    "url": "https://www.tiktok.com/@nerazzurridaily"
   },
   "youtube": {
     "post_id": "cmyeelptj02d5o6065v1seww3",
     "posted_at_utc": "2027-01-02T12:35:00Z",
-    "state": "SUBMITTED",
-    "video_id": null,
-    "url": null,
+    "state": "PUBLISHED",
+    "video_id": "xSDnlv0DA34",
+    "url": "https://www.youtube.com/shorts/xSDnlv0DA34",
     "privacy": null,
-    "comment": null
+    "comment": "unknown"
   },
-  "updated_at_utc": "2027-01-02T12:34:29Z"
+  "updated_at_utc": "2027-01-02T12:38:11Z"
 }
