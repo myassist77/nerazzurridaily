@@ -1,0 +1,161 @@
+{
+ "n": 123,
+ "built_at_utc": "2027-01-02T10:41:14+00:00",
+ "run_id": "53285905198",
+ "run_url": "https://github.com/myassist77/nerazzurridaily/actions/runs/53285905198",
+ "passed": true,
+ "steps": {
+  "mast": "success",
+  "controls": "success",
+  "checks": "success"
+ },
+ "files_md5": {
+  "p/edition-123/index.html": "4a2d01dc6a67fddc57dbdf6cf8603fac",
+  "assets/mast/edition-123.png": "741a3442996e3e1b2f313e230dc9d0ea",
+  "data/edition-123.json": "c5f983b78b325bb44280fff9de149698",
+  "index.html": "c5c33cf7ce1075012894c5397e698299",
+  "subscribe/index.html": "745dcc45c44721881d4efa3a2720ccd3",
+  "fixtures/index.html": "76b5d308a6ff37cb85177be86eb48b49",
+  "feed.xml": "39f9fa6c7878f97ac14fef314a0155c1",
+  "sitemap.xml": "574957fa9e2e8654f1aa99d79464929f"
+ },
+ "title": "Inter open 2027 against Sassuolo on Sunday",
+ "date": "2027-01-02",
+ "masthead": {
+  "bytes": 6546,
+  "lines": 2,
+  "colors": 7,
+  "fonts": {
+   "anton": true,
+   "mono": true
+  }
+ },
+ "controls": {
+  "n": 123,
+  "fails": [],
+  "warns": [],
+  "page-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 700,
+    "h": 382.8125,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "page-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11.52,
+   "A2": {
+    "pairs": 21,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 9.33
+   }
+  },
+  "email-700": {
+   "scrollWidth": 700,
+   "masthead": {
+    "w": 644,
+    "h": 352.1875,
+    "natural": 640,
+    "complete": true
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  },
+  "email-390": {
+   "scrollWidth": 390,
+   "masthead": {
+    "w": 390,
+    "h": 213.28125,
+    "natural": 640,
+    "complete": true
+   },
+   "A3": {
+    "masthead_width": 390,
+    "scale": 0.609,
+    "headline_px": 39.0,
+    "h3_px": 21,
+    "ratio": 1.86
+   },
+   "min_font_px": 11,
+   "A2": {
+    "pairs": 22,
+    "min_ratio": 4.57,
+    "min_pair_example": "Fan-made. Not affiliated with ",
+    "min_link_ratio": 8.3
+   }
+  }
+ },
+ "checks": {
+  "fails": [],
+  "warns": [
+   "sentences: 32 words: “ISAKSEN 29′ · ISAKSEN 56′ · SPENCE 76′ Sassuolo  HOME Lazio  AWAY Juventus  HOME Parma  AWAY Liverpool  HOME V…”"
+  ],
+  "info": {
+   "prose_words": 383,
+   "read_seconds": 97,
+   "avg_sentence_words": 16.0,
+   "flesch_reading_ease": 56.3,
+   "edition_from_masthead": null,
+   "dates": {
+    "today": "January 2"
+   },
+   "external_to_fetch": [
+    "https://bsky.app/profile/nerazzurridaily.com",
+    "https://sport.sky.it/calcio/serie-a/2026/12/29/arbitri-serie-a-designazioni-giornata-17",
+    "https://sport.sky.it/calcio/serie-a/2027/01/01/gattuso-lazio-fiorentina-conferenza-video",
+    "https://www.corrieredellosport.it/live/classifica-serie-a",
+    "https://www.facebook.com/nerazzurridaily",
+    "https://www.fcinternews.it/copertina/i-gds-i-normand-resta-lista-ghilardi-alternativa-frenata-mina-1026768",
+    "https://www.fcinternews.it/focus/allenamento-2027-inter-carlos-augusto-1026749",
+    "https://www.fcinternews.it/focus/i-cds-i-carlos-augusto-torna-disposizione-chivu-sorride-vista-tour-de-force-1026776",
+    "https://www.fcinternews.it/focus/i-corsera-i-aperta-trattativa-normand-serve-almeno-difensore-1026775",
+    "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27",
+    "https://www.inter.it/en/news/inter-schedule-tickets-january-2027-serie-a-champions-league",
+    "https://www.inter.it/it/notizie/inter-sassuolo-biglietti-info-stadio-serie-a-26-27",
+    "https://www.tiktok.com/@nerazzurridaily",
+    "https://www.youtube.com/@nerazzurridaily"
+   ],
+   "site_links": [
+    "https://www.nerazzurridaily.com/go/email/?ed=123",
+    "https://www.nerazzurridaily.com/go/email/?ed=123&to=/subscribe/",
+    "https://www.nerazzurridaily.com/go/forward/?ed=123",
+    "https://www.nerazzurridaily.com/go/vote/?ed=123&v=no",
+    "https://www.nerazzurridaily.com/go/vote/?ed=123&v=yes",
+    "https://www.nerazzurridaily.com/p/edition-123/"
+   ]
+  }
+ },
+ "email": {
+  "md5": "cb867d013a7e475e9271608ed67c6a1c",
+  "chars": 24984,
+  "bytes": 25119
+ }
+}
